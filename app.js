@@ -427,9 +427,23 @@ function getUpdatedPriceForGame(game) {
     const id = Number(game.id);
 
     // 1. Prioridad absoluta: Precios y ediciones modificados por el administrador desde el panel
+    const bf2Ov = (typeof window !== 'undefined' && window.BF2_PRICE_AND_EDITION_OVERRIDES)
+        ? (window.BF2_PRICE_AND_EDITION_OVERRIDES[nk] || window.BF2_PRICE_AND_EDITION_OVERRIDES[t] || null)
+        : null;
+
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
-        if (window.ADMIN_CUSTOM_PRICES[t]) return window.ADMIN_CUSTOM_PRICES[t];
-        if (nk && window.ADMIN_CUSTOM_PRICES[nk]) return window.ADMIN_CUSTOM_PRICES[nk];
+        const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
+        if (adminOv) {
+            if (adminOv.deleted === true || adminOv.manual_after_bf2 === true || !bf2Ov) {
+                return adminOv;
+            }
+            return { ...adminOv, ...bf2Ov };
+        }
+    }
+
+    // 2. Lista actualizada Black Friday 2 (Precios de lista en Primaria, Secundaria 72% y Ediciones agrupadas)
+    if (bf2Ov) {
+        return bf2Ov;
     }
 
     // GTA 6 (Standard Edition y Ultimate Edition)

@@ -214,10 +214,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 30000,
-        "priceSecondary": 20000,
-        "pricePrimaryPS4": 30000,
-        "priceSecondaryPS4": 20000,
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -228,7 +228,22 @@ let GAMES_DATA = [
         "size": "Aprox. 30 GB",
         "inStock": false,
         "availability": "sin_stock",
-        "isFeatured": true
+        "isFeatured": true,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            },
+            {
+                "key": "legendaria",
+                "name": "Edición Legendaria",
+                "pricePrimary": 77380,
+                "priceSecondary": 55700
+            }
+        ]
     },
     {
         "id": 9,
@@ -308,10 +323,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
+        "pricePrimaryPS4": 17066,
+        "priceSecondaryPS4": 12300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -356,10 +371,10 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "aventura",
-        "pricePrimary": 18000,
-        "priceSecondary": 10500,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
+        "pricePrimaryPS4": 17066,
+        "priceSecondaryPS4": 12300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -404,10 +419,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 12500,
-        "priceSecondary": 8200,
-        "pricePrimaryPS4": 12500,
-        "priceSecondaryPS4": 8200,
+        "pricePrimary": 10070,
+        "priceSecondary": 7300,
+        "pricePrimaryPS4": 10070,
+        "priceSecondaryPS4": 7300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -416,8 +431,8 @@ let GAMES_DATA = [
         "genre": "Aventura / Cooperativo / Plataformas",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true
     },
     {
@@ -428,10 +443,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 13500,
-        "priceSecondary": 8200,
-        "pricePrimaryPS4": 13500,
-        "priceSecondaryPS4": 8200,
+        "pricePrimary": 14310,
+        "priceSecondary": 10300,
+        "pricePrimaryPS4": 14310,
+        "priceSecondaryPS4": 10300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -440,8 +455,8 @@ let GAMES_DATA = [
         "genre": "Terror de supervivencia / Acción",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true
     },
     {
@@ -500,10 +515,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 9000,
-        "priceSecondary": 6800,
-        "pricePrimaryPS4": 9000,
-        "priceSecondaryPS4": 6800,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -524,10 +539,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 10500,
-        "priceSecondary": 8500,
-        "pricePrimaryPS4": 10500,
-        "priceSecondaryPS4": 8500,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -536,8 +551,8 @@ let GAMES_DATA = [
         "genre": "Aventura / Cooperativo / Acción",
         "languages": "Voces en Inglés, Textos en Español",
         "size": "Aprox. 22 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true
     },
     {
@@ -572,10 +587,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 6996,
+        "priceSecondary": 5000,
+        "pricePrimaryPS4": 6996,
+        "priceSecondaryPS4": 5000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -596,10 +611,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8500,
-        "priceSecondary": 6200,
-        "pricePrimaryPS4": 8500,
-        "priceSecondaryPS4": 6200,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -643,8 +658,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 28000,
-        "priceSecondary": 18000,
+        "pricePrimary": 25122,
+        "priceSecondary": 18100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -667,10 +682,10 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "accion",
-        "pricePrimary": 19000,
-        "priceSecondary": 9500,
-        "pricePrimaryPS4": 19000,
-        "priceSecondaryPS4": 9500,
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": 20670,
+        "priceSecondaryPS4": 14900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -786,10 +801,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 25000,
-        "priceSecondary": 18000,
-        "pricePrimaryPS4": 25000,
-        "priceSecondaryPS4": 18000,
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": 20670,
+        "priceSecondaryPS4": 14900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -810,10 +825,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8900,
-        "priceSecondary": 7000,
-        "pricePrimaryPS4": 8900,
-        "priceSecondaryPS4": 7000,
+        "pricePrimary": 7314,
+        "priceSecondary": 5300,
+        "pricePrimaryPS4": 7314,
+        "priceSecondaryPS4": 5300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -858,10 +873,10 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "accion",
-        "pricePrimary": 16500,
-        "priceSecondary": 9500,
-        "pricePrimaryPS4": 16500,
-        "priceSecondaryPS4": 9500,
+        "pricePrimary": 36676,
+        "priceSecondary": 26400,
+        "pricePrimaryPS4": 36676,
+        "priceSecondaryPS4": 26400,
         "isOffer": true,
         "oldPricePrimary": 30000,
         "discount": null,
@@ -870,29 +885,6 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Zombis / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 100 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 41,
-        "title": "UFC 6",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 49000,
-        "priceSecondary": 30000,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://gtygbsxaeqeaqdliduno.supabase.co/storage/v1/object/public/game-covers/covers/1792008720547_xbg1sb.webp",
-        "description": "Sintonizá toda la adrenalina y la brutalidad de las artes marciales mixtas con EA Sports UFC 6 para PlayStation 5. Sentí el impacto real de cada golpe, derribo y sumisión gracias a un sistema de físicas y animaciones de última generación. Entrá al Octágono con las estrellas más grandes del deporte, experimentá nuevos modos carrera y demostrá quién manda en la jaula con gráficos hiperrealistas diseñados exclusivamente para el potencial de la nueva generación.",
-        "genre": "Deortes, luchas",
-        "languages": "Español, Inglés",
-        "size": "50 GB",
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false
@@ -928,8 +920,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 30000,
-        "priceSecondary": 20000,
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -951,8 +943,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 35000,
-        "priceSecondary": 20000,
+        "pricePrimary": 34874,
+        "priceSecondary": 25100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -974,8 +966,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 38000,
-        "priceSecondary": 20000,
+        "pricePrimary": 39220,
+        "priceSecondary": 28200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -998,10 +990,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 49000,
-        "priceSecondary": 30000,
-        "pricePrimaryPS4": 49000,
-        "priceSecondaryPS4": 30000,
+        "pricePrimary": 48442,
+        "priceSecondary": 34900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1010,9 +1002,24 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Familiar / Superhéroes",
         "languages": "Español, Inglés",
         "size": "Aprox. 25 GB",
-        "inStock": false,
-        "availability": "sin_stock",
-        "isFeatured": false
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 48442,
+                "priceSecondary": 34900
+            },
+            {
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 62646,
+                "priceSecondary": 45100
+            }
+        ]
     },
     {
         "id": 49,
@@ -1045,8 +1052,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 9000,
-        "priceSecondary": 7000,
+        "pricePrimary": 9116,
+        "priceSecondary": 6600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -1068,8 +1075,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 32000,
-        "priceSecondary": 25000,
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -1080,9 +1087,24 @@ let GAMES_DATA = [
         "genre": "Carreras / Conducción / Mundo Abierto / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 110 GB",
-        "inStock": false,
-        "availability": "sin_stock",
-        "isFeatured": true
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": true,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 39220,
+                "priceSecondary": 28200
+            }
+        ]
     },
     {
         "id": 52,
@@ -1107,30 +1129,6 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": true
-    },
-    {
-        "id": 53,
-        "title": "Mafia: Edición Definitiva",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8500,
-        "priceSecondary": 6300,
-        "pricePrimaryPS4": 8500,
-        "priceSecondaryPS4": 6300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "mafia-definitive.jpg",
-        "description": "Primera parte de la saga Mafia reconstruida desde cero. Ascendé en los rangos de la familia criminal Salieri durante la era de la Ley Seca en Lost Heaven, Illinois. Un mundo criminal recreado con fidelidad histórica, tiroteos intensos y una narrativa cinematográfica de primer nivel.",
-        "genre": "Acción / Disparos / Historia / Cinemático",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 40 GB",
-        "inStock": false,
-        "availability": "sin_stock",
-        "isFeatured": false
     },
     {
         "id": 54,
@@ -1164,10 +1162,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 14500,
-        "priceSecondary": 8000,
-        "pricePrimaryPS4": 14500,
-        "priceSecondaryPS4": 8000,
+        "pricePrimary": 16112,
+        "priceSecondary": 11600,
+        "pricePrimaryPS4": 16112,
+        "priceSecondaryPS4": 11600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1212,10 +1210,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 10000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 10000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1295,30 +1293,6 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Cinemático / Narrativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 46 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 61,
-        "title": "Watch Dogs",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7500,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 7500,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "watch-dogs.jpg",
-        "description": "Controlá la ciudad de Chicago convertida en tu arma definitiva como Aiden Pearce, un hacker brillante en busca de justicia que puede hackear cámaras, semáforos y redes eléctricas.",
-        "genre": "Acción / Aventura / Mundo Abierto / Hackeo",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 25 GB",
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false
@@ -1428,8 +1402,8 @@ let GAMES_DATA = [
         "category": "rpg",
         "pricePrimary": 19000,
         "priceSecondary": 10000,
-        "pricePrimaryPS4": 19000,
-        "priceSecondaryPS4": 10000,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": true,
         "oldPricePrimary": 25000,
         "discount": "-24%",
@@ -1440,7 +1414,22 @@ let GAMES_DATA = [
         "size": "Aprox. 60 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": true
+        "isFeatured": true,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 19000,
+                "priceSecondary": 10000
+            },
+            {
+                "key": "ultimate_ps5",
+                "name": "Ultimate Edition (PS5)",
+                "pricePrimary": 37206,
+                "priceSecondary": 26800
+            }
+        ]
     },
     {
         "id": 67,
@@ -1498,10 +1487,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 8200,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 8200,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 9116,
+        "priceSecondary": 6600,
+        "pricePrimaryPS4": 9116,
+        "priceSecondaryPS4": 6600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1570,10 +1559,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 7800,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 7800,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1594,10 +1583,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 8200,
-        "priceSecondary": 6800,
-        "pricePrimaryPS4": 8200,
-        "priceSecondaryPS4": 6800,
+        "pricePrimary": 9646,
+        "priceSecondary": 6900,
+        "pricePrimaryPS4": 9646,
+        "priceSecondaryPS4": 6900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1618,10 +1607,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "estrategia",
-        "pricePrimary": 16000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 16000,
-        "priceSecondaryPS4": 10000,
+        "pricePrimary": 16112,
+        "priceSecondary": 11600,
+        "pricePrimaryPS4": 16112,
+        "priceSecondaryPS4": 11600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1714,10 +1703,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 10000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 10000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 6148,
+        "priceSecondary": 4400,
+        "pricePrimaryPS4": 6148,
+        "priceSecondaryPS4": 4400,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1945,30 +1934,6 @@ let GAMES_DATA = [
         "isFeatured": true
     },
     {
-        "id": 98,
-        "title": "Amnesia: Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/57300/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Amnesia: Collection. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 99,
         "title": "Atomic Heart - Gold Edition",
         "platforms": [
@@ -1976,10 +1941,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": 25550,
-        "priceSecondaryPS4": 15300,
+        "pricePrimary": 19398,
+        "priceSecondary": 14000,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1990,103 +1955,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 100,
-        "title": "Bendy and the Dark Revival",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Bendy and the Dark Revival. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 101,
-        "title": "Bendy and the Ink Machine",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/622650/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Bendy and the Ink Machine. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 102,
-        "title": "Berserk and the Band of the Hawk",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": 25550,
-        "priceSecondaryPS4": 15300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502280/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Berserk and the Band of the Hawk. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 103,
-        "title": "Blair Witch",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092660/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Blair Witch. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 19398,
+                "priceSecondary": 14000
+            },
+            {
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 34874,
+                "priceSecondary": 25100
+            }
+        ]
     },
     {
         "id": 104,
@@ -2105,30 +1989,6 @@ let GAMES_DATA = [
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Blasphemous + Blasphemous 2 Bundle. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 105,
-        "title": "Blasphemous",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8480,
-        "priceSecondary": 5100,
-        "pricePrimaryPS4": 8480,
-        "priceSecondaryPS4": 5100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Blasphemous. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -2161,30 +2021,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 107,
-        "title": "Borderlands 3 Next Level Bundle",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 4660,
-        "priceSecondary": 2800,
-        "pricePrimaryPS4": 4660,
-        "priceSecondaryPS4": 2800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Borderlands 3 Next Level Bundle. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 108,
         "title": "Borderlands 3: Ultimate Edition",
         "platforms": [
@@ -2192,10 +2028,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 20670,
-        "priceSecondary": 12400,
-        "pricePrimaryPS4": 20670,
-        "priceSecondaryPS4": 12400,
+        "pricePrimary": 4558,
+        "priceSecondary": 3300,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2206,7 +2042,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 4558,
+                "priceSecondary": 3300
+            },
+            {
+                "key": "super_deluxe",
+                "name": "Super Deluxe Edition",
+                "pricePrimary": 14310,
+                "priceSecondary": 10300
+            }
+        ]
     },
     {
         "id": 109,
@@ -2225,30 +2076,6 @@ let GAMES_DATA = [
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/729040/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Borderlands Legendary Collection. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 110,
-        "title": "Borderlands: The Handsome Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261640/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Borderlands: The Handsome Collection. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -2280,110 +2107,14 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 112,
-        "title": "Cult of the Lamb",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "aventura",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/header.jpg",
-        "description": "Embarcate en un viaje inolvidable con Cult of the Lamb. Narrativa cinemática emocionante, exploración profunda y personajes memorables.",
-        "genre": "Aventura / Acción / Cinemático",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 113,
-        "title": "Darksiders III Blades & Whip Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/606280/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Darksiders III Blades & Whip Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 114,
-        "title": "DEAD RISING 2",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45740/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en DEAD RISING 2. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 115,
-        "title": "Dead Rising 2 Off The Record",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/45770/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Dead Rising 2 Off The Record. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 116,
         "title": "Dead Space Digital Deluxe Edition",
         "platforms": [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 18020,
-        "priceSecondary": 10800,
+        "pricePrimary": 9116,
+        "priceSecondary": 6600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -2445,188 +2176,21 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 119,
-        "title": "Dragon Age™: Inquisition Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg",
-        "description": "Sumergite en una historia épica con Dragon Age™: Inquisition Deluxe Edition. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 120,
-        "title": "Evil West",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 17070,
-        "priceSecondary": 10200,
-        "pricePrimaryPS4": 17070,
-        "priceSecondaryPS4": 10200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1065310/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Evil West. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 121,
-        "title": "FOR HONOR™ STANDARD EDITION",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 6780,
-        "priceSecondary": 4100,
-        "pricePrimaryPS4": 6780,
-        "priceSecondaryPS4": 4100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/304390/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en FOR HONOR™ STANDARD EDITION. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 122,
-        "title": "Gotham Knights: Deluxe",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11020,
-        "priceSecondary": 6600,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496790/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Gotham Knights: Deluxe. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 123,
-        "title": "Jurassic World Evolution 2: Dominion Bundle",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 16000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 16000,
-        "priceSecondaryPS4": 10000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Jurassic World Evolution 2: Dominion Bundle. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 124,
         "title": "Jurassic World Evolution 3",
         "platforms": [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 16000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 16000,
-        "priceSecondaryPS4": 10000,
+        "pricePrimary": 44096,
+        "priceSecondary": 31700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/df39f8c59232633e8e01ab63313b095402bdd0d5/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Jurassic World Evolution 3. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 125,
-        "title": "Jurassic World Evolution Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 16000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 16000,
-        "priceSecondaryPS4": 10000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Jurassic World Evolution Deluxe Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 126,
-        "title": "Legacy of Kain™ Soul Reaver 1&2 Remastered",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 15690,
-        "priceSecondary": 9400,
-        "pricePrimaryPS4": 15690,
-        "priceSecondaryPS4": 9400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2521380/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Legacy of Kain™ Soul Reaver 1&2 Remastered. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -2714,10 +2278,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 57770,
-        "priceSecondary": 34700,
-        "pricePrimaryPS4": 57770,
-        "priceSecondaryPS4": 34700,
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": 29892,
+        "priceSecondaryPS4": 21500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2738,10 +2302,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 10000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 10000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 9646,
+        "priceSecondary": 6900,
+        "pricePrimaryPS4": 9646,
+        "priceSecondaryPS4": 6900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2803,30 +2367,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 134,
-        "title": "Marvel vs. Capcom: Infinite - Standard Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493840/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en Marvel vs. Capcom: Infinite - Standard Edition. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 135,
         "title": "Metro Exodus: Gold Edition",
         "platforms": [
@@ -2834,10 +2374,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
+        "pricePrimary": 5406,
+        "priceSecondary": 3900,
+        "pricePrimaryPS4": 5406,
+        "priceSecondaryPS4": 3900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2882,10 +2422,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
+        "pricePrimary": 7314,
+        "priceSecondary": 5300,
+        "pricePrimaryPS4": 7314,
+        "priceSecondaryPS4": 5300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2929,86 +2469,16 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
+        "pricePrimary": 18020,
+        "priceSecondary": 13000,
+        "pricePrimaryPS4": 18020,
+        "priceSecondaryPS4": 13000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118010/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Monster Hunter World: Iceborne Master Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 140,
-        "title": "MONSTER HUNTER: WORLD™",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con MONSTER HUNTER: WORLD™. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 141,
-        "title": "No More Room in Hell 2",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292000/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con No More Room in Hell 2. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 142,
-        "title": "Persona 5 Royal",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 19820,
-        "priceSecondary": 11900,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg",
-        "description": "Sumergite en una historia épica con Persona 5 Royal. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -3047,40 +2517,16 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
+        "pricePrimary": 11024,
+        "priceSecondary": 7900,
+        "pricePrimaryPS4": 11024,
+        "priceSecondaryPS4": 7900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262240/header.jpg",
         "description": "Viví una experiencia aterradora y llena de suspenso en Plants vs. Zombies: Battle for Neighborville™. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
         "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 145,
-        "title": "Prey: Digital Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480490/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Prey: Digital Deluxe Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -3164,8 +2610,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 6780,
-        "priceSecondary": 4100,
+        "pricePrimary": 6360,
+        "priceSecondary": 4600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3173,30 +2619,6 @@ let GAMES_DATA = [
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con RoboCop: Rogue City - Alex Murphy Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 150,
-        "title": "Saints Row: The Third Remastered",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 6780,
-        "priceSecondary": 4100,
-        "pricePrimaryPS4": 6780,
-        "priceSecondaryPS4": 4100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978300/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Saints Row: The Third Remastered. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -3222,78 +2644,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750920/header.jpg",
         "description": "Embarcate en un viaje inolvidable con Shadow of the Tomb Raider Definitive Edition. Narrativa cinemática emocionante, exploración profunda y personajes memorables.",
         "genre": "Aventura / Acción / Cinemático",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 152,
-        "title": "South Park: The Video Game Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con South Park: The Video Game Collection. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 153,
-        "title": "South Park™: The Fractured but Whole™ Gold Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 17070,
-        "priceSecondary": 10200,
-        "pricePrimaryPS4": 17070,
-        "priceSecondaryPS4": 10200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488790/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con South Park™: The Fractured but Whole™ Gold Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 154,
-        "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 18020,
-        "priceSecondary": 10800,
-        "pricePrimaryPS4": 18020,
-        "priceSecondaryPS4": 10800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659600/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Teenage Mutant Ninja Turtles: The Cowabunga Collection. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -3349,53 +2699,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 157,
-        "title": "Visage",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 19400,
-        "priceSecondary": 11600,
-        "pricePrimaryPS4": 19400,
-        "priceSecondaryPS4": 11600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594330/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Visage. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 158,
-        "title": "World War Z",
-        "platforms": [
-            "PS4"
-        ],
-        "category": "accion",
-        "pricePrimary": 9650,
-        "priceSecondary": 5800,
-        "pricePrimaryPS4": 9650,
-        "priceSecondaryPS4": 5800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con World War Z. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 159,
         "title": "World War Z: Aftermath Deluxe Edition",
         "platforms": [
@@ -3420,85 +2723,14 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 160,
-        "title": "World War Z: Aftermath",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2243210/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con World War Z: Aftermath. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 161,
-        "title": "Zombie Army 4: Dead War",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 9650,
-        "priceSecondary": 5800,
-        "pricePrimaryPS4": 9650,
-        "priceSecondaryPS4": 5800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Zombie Army 4: Dead War. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 162,
-        "title": "ASTRO BOT Rescue Mission VR",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/vulcan/img/rnd/202010/2716/XctlNDbp9eKmFiIR6JBuhKh4.png",
-        "description": "Disfrutá de la máxima acción y adrenalina con ASTRO BOT Rescue Mission VR. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 163,
         "title": "Avatar: Frontiers of Pandora™ Edición Desde las Cenizas",
         "platforms": [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3511,7 +2743,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 17066,
+                "priceSecondary": 12300
+            },
+            {
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            }
+        ]
     },
     {
         "id": 164,
@@ -3538,173 +2785,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 165,
-        "title": "Bluey: El Videojuego",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": 25550,
-        "priceSecondaryPS4": 15300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2078350/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Bluey: El Videojuego. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 166,
-        "title": "Bratz™: Flaunt Your Fashion",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2088340/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Bratz™: Flaunt Your Fashion. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 167,
-        "title": "Dakar 18",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 6150,
-        "priceSecondary": 3700,
-        "pricePrimaryPS4": 6150,
-        "priceSecondaryPS4": 3700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/767390/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Dakar 18. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 168,
-        "title": "Dakar Desert Rally",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1839940/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Dakar Desert Rally. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 169,
-        "title": "Dead Rising 4: Frank's Big Package",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/543460/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Dead Rising 4: Frank's Big Package. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 170,
-        "title": "DEATHLOOP",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con DEATHLOOP. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 171,
-        "title": "Deus Ex: Mankind Divided - Edición digital de lujo",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8900,
-        "priceSecondary": 5300,
-        "pricePrimaryPS4": 8900,
-        "priceSecondaryPS4": 5300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Deus Ex: Mankind Divided - Edición digital de lujo. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 172,
         "title": "DRAGON QUEST XI S: Ecos de un pasado perdido - Edición definitiva",
         "platforms": [
@@ -3722,126 +2802,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295510/header.jpg",
         "description": "Sumergite en una historia épica con DRAGON QUEST XI S: Ecos de un pasado perdido - Edición definitiva. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
         "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 173,
-        "title": "ENDER LILIES: Quietus of the Knights",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1369630/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con ENDER LILIES: Quietus of the Knights. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 174,
-        "title": "Everybody's Golf",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2730810/fc0dcea45adde5a32dcb1111192a68034c1e37c4/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en Everybody's Golf. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 175,
-        "title": "F1® Manager 2024 Edición Deluxe",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 13570,
-        "priceSecondary": 8100,
-        "pricePrimaryPS4": 13570,
-        "priceSecondaryPS4": 8100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2591280/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en F1® Manager 2024 Edición Deluxe. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 176,
-        "title": "Green Hell",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8480,
-        "priceSecondary": 5100,
-        "pricePrimaryPS4": 8480,
-        "priceSecondaryPS4": 5100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Green Hell. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 177,
-        "title": "GRID Legends Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307710/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en GRID Legends Deluxe Edition. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -3896,61 +2856,14 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 180,
-        "title": "Hi-Fi RUSH",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 15690,
-        "priceSecondary": 9400,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Hi-Fi RUSH. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 181,
-        "title": "Hunting Simulator 2",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135910/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Hunting Simulator 2. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 182,
         "title": "Indiana Jones and the Great Circle Premium Edition",
         "platforms": [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 48440,
-        "priceSecondary": 29100,
+        "pricePrimary": 43672,
+        "priceSecondary": 31400,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3959,78 +2872,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2677660/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Indiana Jones and the Great Circle Premium Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 183,
-        "title": "Inscryption",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "aventura",
-        "pricePrimary": 9120,
-        "priceSecondary": 5500,
-        "pricePrimaryPS4": 9120,
-        "priceSecondaryPS4": 5500,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg",
-        "description": "Embarcate en un viaje inolvidable con Inscryption. Narrativa cinemática emocionante, exploración profunda y personajes memorables.",
-        "genre": "Aventura / Acción / Cinemático",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 184,
-        "title": "Jak and Daxter Bundle",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 20670,
-        "priceSecondary": 12400,
-        "pricePrimaryPS4": 20670,
-        "priceSecondaryPS4": 12400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/cdn/UP9000/CUSA02522_00/cRdCagiPl89piUMkaaXz2QLilAopckPN.png",
-        "description": "Disfrutá de la máxima acción y adrenalina con Jak and Daxter Bundle. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 185,
-        "title": "JoJo's Bizarre Adventure: All-Star Battle R",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1372110/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en JoJo's Bizarre Adventure: All-Star Battle R. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -4062,30 +2903,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 187,
-        "title": "Just Cause 3",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/225540/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Just Cause 3. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 188,
         "title": "Just Cause 4 - Gold Edition",
         "platforms": [
@@ -4110,38 +2927,14 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 189,
-        "title": "Just Cause 4: Reloaded",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/517630/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Just Cause 4: Reloaded. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 190,
         "title": "Kingdom Come: Deliverance II Royal Edition",
         "platforms": [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 33500,
-        "priceSecondary": 20100,
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -4154,7 +2947,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "saga_bundle",
+                "name": "Saga Bundle",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            }
+        ]
     },
     {
         "id": 191,
@@ -4164,136 +2972,16 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 6784,
+        "priceSecondary": 4900,
+        "pricePrimaryPS4": 6784,
+        "priceSecondaryPS4": 4900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379430/header.jpg",
         "description": "Sumergite en una historia épica con Kingdom Come: Deliverance Royal Edition. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
         "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 192,
-        "title": "Knack™",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/cdn/UP9000/CUSA00068_00/F1mrq05QV9XXLKTtNpnKfIhOOTDicrDr.png",
-        "description": "Disfrutá de la máxima acción y adrenalina con Knack™. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 193,
-        "title": "Like a Dragon Gaiden: The Man Who Erased His Name Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 15900,
-        "priceSecondary": 9500,
-        "pricePrimaryPS4": 15900,
-        "priceSecondaryPS4": 9500,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2375550/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Like a Dragon Gaiden: The Man Who Erased His Name Deluxe Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 194,
-        "title": "Like a Dragon: Ishin!",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1805480/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Like a Dragon: Ishin!. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 195,
-        "title": "Lost Judgment Digital Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7210,
-        "priceSecondary": 4300,
-        "pricePrimaryPS4": 7210,
-        "priceSecondaryPS4": 4300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2058190/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Lost Judgment Digital Deluxe Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 196,
-        "title": "Mafia II: Definitive Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8500,
-        "priceSecondary": 6300,
-        "pricePrimaryPS4": 8500,
-        "priceSecondaryPS4": 6300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Mafia II: Definitive Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -4349,78 +3037,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 199,
-        "title": "Mass Effect™: Andromeda – Deluxe Recruit Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238000/header.jpg",
-        "description": "Sumergite en una historia épica con Mass Effect™: Andromeda – Deluxe Recruit Edition. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 200,
-        "title": "Matchpoint - Tennis Championships | Legends Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": 25550,
-        "priceSecondaryPS4": 15300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345760/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en Matchpoint - Tennis Championships | Legends Edition. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 201,
-        "title": "Mega Man X Legacy Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/743890/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Mega Man X Legacy Collection. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 202,
         "title": "Monster Hunter Rise + Sunbreak",
         "platforms": [
@@ -4428,10 +3044,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4442,127 +3058,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 203,
-        "title": "Monster Hunter Rise",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7100,
-        "priceSecondary": 4300,
-        "pricePrimaryPS4": 7100,
-        "priceSecondaryPS4": 4300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Monster Hunter Rise. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 204,
-        "title": "MotoGP™23",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2100160/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en MotoGP™23. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 205,
-        "title": "Moving Out",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/996770/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Moving Out. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 206,
-        "title": "Moving Out 2",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 9650,
-        "priceSecondary": 5800,
-        "pricePrimaryPS4": 9650,
-        "priceSecondaryPS4": 5800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Moving Out 2. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 207,
-        "title": "MXGP 2020 - The Official Motocross Videogame",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 5410,
-        "priceSecondary": 3200,
-        "pricePrimaryPS4": 5410,
-        "priceSecondaryPS4": 3200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259800/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en MXGP 2020 - The Official Motocross Videogame. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "rise_deluxe",
+                "name": "Rise Deluxe Edition",
+                "pricePrimary": 11872,
+                "priceSecondary": 8500
+            },
+            {
+                "key": "sunbreak_deluxe",
+                "name": "Rise + Sunbreak Deluxe",
+                "pricePrimary": 19398,
+                "priceSecondary": 14000
+            }
+        ]
     },
     {
         "id": 208,
@@ -4581,173 +3092,6 @@ let GAMES_DATA = [
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362050/e63898c933214573be0648eb652d327f893a0bdb/header.jpg",
         "description": "Combates espectaculares y acción sin descanso en MY HERO ACADEMIA: All’s Justice - Edición Ultimate. Dominá combos letales y enfrentá a rivales en intensos duelos.",
         "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 209,
-        "title": "MY HERO ACADEMIA: All’s Justice",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 37630,
-        "priceSecondary": 22600,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362050/e63898c933214573be0648eb652d327f893a0bdb/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en MY HERO ACADEMIA: All’s Justice. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 210,
-        "title": "OCTOPATH TRAVELER II",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": 25550,
-        "priceSecondaryPS4": 15300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg",
-        "description": "Sumergite en una historia épica con OCTOPATH TRAVELER II. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 211,
-        "title": "OKAMI HD",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "aventura",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/587620/header.jpg",
-        "description": "Embarcate en un viaje inolvidable con OKAMI HD. Narrativa cinemática emocionante, exploración profunda y personajes memorables.",
-        "genre": "Aventura / Acción / Cinemático",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 212,
-        "title": "ONE PIECE World Seeker",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/755500/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con ONE PIECE World Seeker. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 213,
-        "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/991560/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con ONE PUNCH MAN: A HERO NOBODY KNOWS. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 214,
-        "title": "PAC-MAN WORLD 2 Re-PAC",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 19820,
-        "priceSecondary": 11900,
-        "pricePrimaryPS4": 19820,
-        "priceSecondaryPS4": 11900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2324290/header.jpg",
-        "description": "Diversión asegurada para toda la familia en PAC-MAN WORLD 2 Re-PAC. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 215,
-        "title": "Paw Patrol: On a Roll!",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/758730/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Paw Patrol: On a Roll!. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -4802,77 +3146,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 218,
-        "title": "RIDE 5",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1650010/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en RIDE 5. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 219,
-        "title": "Rugby 22",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1475850/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en Rugby 22. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 220,
-        "title": "Rugby 25",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 17070,
-        "priceSecondary": 10200,
-        "pricePrimaryPS4": 17070,
-        "priceSecondaryPS4": 10200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2340870/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en Rugby 25. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 221,
         "title": "Rust Console Edition",
         "platforms": [
@@ -4896,325 +3169,14 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 222,
-        "title": "Saints Row IV Re-Elected",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 5410,
-        "priceSecondary": 3200,
-        "pricePrimaryPS4": 5410,
-        "priceSecondaryPS4": 3200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206420/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Saints Row IV Re-Elected. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 223,
-        "title": "Scott Pilgrim vs. The World™: The Game – Complete Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215260/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Scott Pilgrim vs. The World™: The Game – Complete Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 224,
-        "title": "SOULCALIBUR VI Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 16540,
-        "priceSecondary": 9900,
-        "pricePrimaryPS4": 16540,
-        "priceSecondaryPS4": 9900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/544750/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en SOULCALIBUR VI Deluxe Edition. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 225,
-        "title": "Street Fighter 30th Anniversary Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 6780,
-        "priceSecondary": 4100,
-        "pricePrimaryPS4": 6780,
-        "priceSecondaryPS4": 4100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/586200/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en Street Fighter 30th Anniversary Collection. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 226,
-        "title": "Street Fighter V",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310950/header.jpg",
-        "description": "Combates espectaculares y acción sin descanso en Street Fighter V. Dominá combos letales y enfrentá a rivales en intensos duelos.",
-        "genre": "Lucha / Combate / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 228,
-        "title": "Tails of Iron & Tails of Iron 2 - Standard Bundle",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283410/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Tails of Iron & Tails of Iron 2 - Standard Bundle. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 229,
-        "title": "Taxi Life: A City Driving Simulator",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 16110,
-        "priceSecondary": 9700,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1351240/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Taxi Life: A City Driving Simulator. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 230,
-        "title": "The LEGO® Movie Videogame",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/267530/header.jpg",
-        "description": "Diversión asegurada para toda la familia en The LEGO® Movie Videogame. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 231,
-        "title": "The Texas Chain Saw Massacre",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 6150,
-        "priceSecondary": 3700,
-        "pricePrimaryPS4": 6150,
-        "priceSecondaryPS4": 3700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1433140/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con The Texas Chain Saw Massacre. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 232,
-        "title": "TIEBREAK+ Ace Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 19820,
-        "priceSecondary": 11900,
-        "pricePrimaryPS4": 19820,
-        "priceSecondaryPS4": 11900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2264340/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en TIEBREAK+ Ace Edition. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 233,
-        "title": "TopSpin 2K25 Edición Deluxe",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": 25550,
-        "priceSecondaryPS4": 15300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1785650/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en TopSpin 2K25 Edición Deluxe. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 234,
-        "title": "Truck Driver",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 17070,
-        "priceSecondary": 10200,
-        "pricePrimaryPS4": 17070,
-        "priceSecondaryPS4": 10200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/768180/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Truck Driver. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 235,
-        "title": "Truck Driver - Gold Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 20670,
-        "priceSecondary": 12400,
-        "pricePrimaryPS4": 20670,
-        "priceSecondaryPS4": 12400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/768180/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Truck Driver - Gold Edition. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 236,
         "title": "Undisputed - Championship Edition",
         "platforms": [
             "PS5"
         ],
         "category": "deportes",
-        "pricePrimary": 34870,
-        "priceSecondary": 20900,
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -5223,102 +3185,6 @@ let GAMES_DATA = [
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451190/header.jpg",
         "description": "Demostrá tus habilidades y conquistá la gloria en Undisputed - Championship Edition. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
         "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 237,
-        "title": "Unravel Yarny Bundle",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 4350,
-        "priceSecondary": 2600,
-        "pricePrimaryPS4": 4350,
-        "priceSecondaryPS4": 2600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225560/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Unravel Yarny Bundle. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 238,
-        "title": "WRC 8 FIA World Rally Championship",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004750/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en WRC 8 FIA World Rally Championship. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 239,
-        "title": "WRC Generations – The FIA WRC Official Game",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1953520/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en WRC Generations – The FIA WRC Official Game. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 240,
-        "title": "Yakuza Kiwami 3 & Dark Ties",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 29890,
-        "priceSecondary": 17900,
-        "pricePrimaryPS4": 29890,
-        "priceSecondaryPS4": 17900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3937550/a90df0d7be6d8f1dd5d8eceb796840ff522d002a/header.jpg",
-        "description": "Sumergite en una historia épica con Yakuza Kiwami 3 & Dark Ties. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -5373,30 +3239,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 243,
-        "title": "Alien: Isolation - THE COLLECTION",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Alien: Isolation - THE COLLECTION. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 244,
         "title": "Days Gone Remastered",
         "platforms": [
@@ -5412,30 +3254,6 @@ let GAMES_DATA = [
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Days Gone Remastered. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 245,
-        "title": "Devil May Cry 5 Deluxe + Vergil",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Devil May Cry 5 Deluxe + Vergil. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -5467,30 +3285,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 247,
-        "title": "Diablo III: Eternal Collection",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 6150,
-        "priceSecondary": 3700,
-        "pricePrimaryPS4": 6150,
-        "priceSecondaryPS4": 3700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/cdn/UP0002/CUSA00242_00/zubzZ7MULOqF7sIY7N8znMxWW8k0xxp9.png",
-        "description": "Sumergite en una historia épica con Diablo III: Eternal Collection. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 248,
         "title": "Diablo® II + III (Diablo® Prime Evil Collection)",
         "platforms": [
@@ -5508,54 +3302,6 @@ let GAMES_DATA = [
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536520/8cfd8f0d73075b10b3b58d9eccfee799baffab79/header.jpg",
         "description": "Sumergite en una historia épica con Diablo® II + III (Diablo® Prime Evil Collection). Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
         "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 249,
-        "title": "Dishonored 2",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Dishonored 2. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 250,
-        "title": "Dishonored® Definitive Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Dishonored® Definitive Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -5594,10 +3340,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 16110,
-        "priceSecondary": 9700,
-        "pricePrimaryPS4": 16110,
-        "priceSecondaryPS4": 9700,
+        "pricePrimary": 14310,
+        "priceSecondary": 10300,
+        "pricePrimaryPS4": 14310,
+        "priceSecondaryPS4": 10300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5617,8 +3363,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 34870,
-        "priceSecondary": 20900,
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -5631,102 +3377,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 257,
-        "title": "Fallout 4: Game of the Year Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 9000,
-        "priceSecondary": 8200,
-        "pricePrimaryPS4": 9000,
-        "priceSecondaryPS4": 8200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Fallout 4: Game of the Year Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 258,
-        "title": "FATAL FRAME II: Crimson Butterfly REMAKE",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 34870,
-        "priceSecondary": 20900,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/f0ca97688410ecb4effbde0b77431443a5172cf8/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en FATAL FRAME II: Crimson Butterfly REMAKE. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 259,
-        "title": "FATAL FRAME: Maiden of Black Water",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 29890,
-        "priceSecondary": 17900,
-        "pricePrimaryPS4": 29890,
-        "priceSecondaryPS4": 17900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1732190/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en FATAL FRAME: Maiden of Black Water. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 260,
-        "title": "FATAL FRAME: Mask of the Lunar Eclipse",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 29890,
-        "priceSecondary": 17900,
-        "pricePrimaryPS4": 29890,
-        "priceSecondaryPS4": 17900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2130460/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en FATAL FRAME: Mask of the Lunar Eclipse. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            },
+            {
+                "key": "rl_definitive",
+                "name": "RL Definitive Edition",
+                "pricePrimary": 44096,
+                "priceSecondary": 31700
+            }
+        ]
     },
     {
         "id": 261,
@@ -5777,78 +3443,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 263,
-        "title": "Resident Evil",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Resident Evil. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 267,
-        "title": "Resident Evil 4 (2005)",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254700/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Resident Evil 4 (2005). Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 268,
-        "title": "RESIDENT EVIL 5",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en RESIDENT EVIL 5. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 269,
         "title": "RESIDENT EVIL 7 biohazard",
         "platforms": [
@@ -5856,10 +3450,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5880,39 +3474,15 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 20670,
-        "priceSecondary": 12400,
-        "pricePrimaryPS4": 20670,
-        "priceSecondaryPS4": 12400,
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
+        "pricePrimaryPS4": 17066,
+        "priceSecondaryPS4": 12300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg",
         "description": "Viví una experiencia aterradora y llena de suspenso en Resident Evil 7 Gold Edition & Village Gold Edition. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 271,
-        "title": "Resident Evil Code: Veronica X",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/cdn/UP0102/CUSA07104_00/1SByc6guxYutHXu41xOlIjzh1suAqSMr.png",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Resident Evil Code: Veronica X. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -5936,54 +3506,6 @@ let GAMES_DATA = [
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
         "description": "Viví una experiencia aterradora y llena de suspenso en Resident Evil Requiem. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 273,
-        "title": "RESIDENT EVIL REVELATIONS",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222480/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en RESIDENT EVIL REVELATIONS. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
-        "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 274,
-        "title": "Resident Evil Revelations 2 Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287290/header.jpg",
-        "description": "Viví una experiencia aterradora y llena de suspenso en Resident Evil Revelations 2 Deluxe Edition. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -6032,30 +3554,6 @@ let GAMES_DATA = [
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
         "description": "Viví una experiencia aterradora y llena de suspenso en SILENT HILL f - Deluxe Edition. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
         "genre": "Terror / Supervivencia / Suspenso",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 277,
-        "title": "The Walking Dead: The Telltale Definitive Series",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "aventura",
-        "pricePrimary": 14730,
-        "priceSecondary": 8800,
-        "pricePrimaryPS4": 14730,
-        "priceSecondaryPS4": 8800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
-        "description": "Embarcate en un viaje inolvidable con The Walking Dead: The Telltale Definitive Series. Narrativa cinemática emocionante, exploración profunda y personajes memorables.",
-        "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -6118,10 +3616,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6142,10 +3640,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 7314,
+        "priceSecondary": 5300,
+        "pricePrimaryPS4": 7314,
+        "priceSecondaryPS4": 5300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6166,63 +3664,15 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
+        "pricePrimary": 7314,
+        "priceSecondary": 5300,
+        "pricePrimaryPS4": 7314,
+        "priceSecondaryPS4": 5300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Battlefield V Definitive Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 285,
-        "title": "Battlefield™ 1 Revolution",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Battlefield™ 1 Revolution. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 286,
-        "title": "Captain Tsubasa: Rise of New Champions",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1163550/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Captain Tsubasa: Rise of New Champions. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -6238,10 +3688,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 16540,
-        "priceSecondary": 9900,
-        "pricePrimaryPS4": 16540,
-        "priceSecondaryPS4": 9900,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6279,78 +3729,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 289,
-        "title": "Crash Bandicoot™ - Quadrilogy Bundle",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 12830,
-        "priceSecondary": 7700,
-        "pricePrimaryPS4": 12830,
-        "priceSecondaryPS4": 7700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1378990/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Crash Bandicoot™ - Quadrilogy Bundle. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 290,
-        "title": "DIRT 5 Year One Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 18020,
-        "priceSecondary": 10800,
-        "pricePrimaryPS4": 18020,
-        "priceSecondaryPS4": 10800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038250/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en DIRT 5 Year One Edition. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 291,
-        "title": "FAR CRY 4 + FAR CRY PRIMAL BUNDLE",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 14730,
-        "priceSecondary": 8800,
-        "pricePrimaryPS4": 14730,
-        "priceSecondaryPS4": 8800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/298110/731cff7e53820cb83436f93bfa86e493f6a0af45/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con FAR CRY 4 + FAR CRY PRIMAL BUNDLE. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 292,
         "title": "FAR CRY ANTHOLOGY BUNDLE",
         "platforms": [
@@ -6381,8 +3759,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 17070,
-        "priceSecondary": 10200,
+        "pricePrimary": 12932,
+        "priceSecondary": 9300,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -6428,8 +3806,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 29890,
-        "priceSecondary": 17900,
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -6469,54 +3847,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 298,
-        "title": "LEGO® NINJAGO® La Película: Video Game",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640590/header.jpg",
-        "description": "Diversión asegurada para toda la familia en LEGO® NINJAGO® La Película: Video Game. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 299,
-        "title": "LEGO® Star Wars™: The Force Awakens Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438640/header.jpg",
-        "description": "Diversión asegurada para toda la familia en LEGO® Star Wars™: The Force Awakens Deluxe Edition. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 300,
         "title": "LEGO® Star Wars™: The Skywalker Saga Deluxe Edition",
         "platforms": [
@@ -6524,10 +3854,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "infantiles",
-        "pricePrimary": 12930,
-        "priceSecondary": 7800,
-        "pricePrimaryPS4": 12930,
-        "priceSecondaryPS4": 7800,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6538,102 +3868,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 301,
-        "title": "LEGO® The Incredibles",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg",
-        "description": "Diversión asegurada para toda la familia en LEGO® The Incredibles. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 302,
-        "title": "Life is Strange 2 - Temporada completa",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "aventura",
-        "pricePrimary": 4350,
-        "priceSecondary": 2600,
-        "pricePrimaryPS4": 4350,
-        "priceSecondaryPS4": 2600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532210/header.jpg",
-        "description": "Embarcate en un viaje inolvidable con Life is Strange 2 - Temporada completa. Narrativa cinemática emocionante, exploración profunda y personajes memorables.",
-        "genre": "Aventura / Acción / Cinemático",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 303,
-        "title": "Mega Man 11",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Mega Man 11. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 304,
-        "title": "MLB® The Show™ 26",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 29890,
-        "priceSecondary": 17900,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0816/791b0f1880e27c1d8f52187daea36abfe5fd3b0ff1144007.png",
-        "description": "Demostrá tus habilidades y conquistá la gloria en MLB® The Show™ 26. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8162,
+                "priceSecondary": 5900
+            },
+            {
+                "key": "galactic",
+                "name": "Galactic Edition",
+                "pricePrimary": 10070,
+                "priceSecondary": 7300
+            }
+        ]
     },
     {
         "id": 305,
@@ -6643,10 +3893,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 9650,
-        "priceSecondary": 5800,
-        "pricePrimaryPS4": 9650,
-        "priceSecondaryPS4": 5800,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6667,10 +3917,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
+        "pricePrimary": 10176,
+        "priceSecondary": 7300,
+        "pricePrimaryPS4": 10176,
+        "priceSecondaryPS4": 7300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6691,38 +3941,15 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262600/header.jpg",
         "description": "Acelerá a fondo y dominá cada curva en Need for Speed™ Rivals: Complete Edition. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 308,
-        "title": "Need for Speed™ Unbound Palace Edition",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 9000,
-        "priceSecondary": 7000,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846380/eacea0635efb7af9054f6b299060fee32404ace7/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Need for Speed™ Unbound Palace Edition. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
         "genre": "Carreras / Simulación / Velocidad",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -6779,30 +4006,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 311,
-        "title": "ONE PIECE: PIRATE WARRIORS 4",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1089090/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con ONE PIECE: PIRATE WARRIORS 4. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 312,
         "title": "ONE PIECE: PIRATE WARRIORS 4 Legendary Edition",
         "platforms": [
@@ -6843,30 +4046,6 @@ let GAMES_DATA = [
         "discount": null,
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/header.jpg",
         "description": "Diversión asegurada para toda la familia en Overcooked! + Overcooked! 2. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 314,
-        "title": "Overcooked! 2 - Gourmet Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 13670,
-        "priceSecondary": 8200,
-        "pricePrimaryPS4": 13670,
-        "priceSecondaryPS4": 8200,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg",
-        "description": "Diversión asegurada para toda la familia en Overcooked! 2 - Gourmet Edition. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
         "genre": "Familiar / Plataformas / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
@@ -6928,8 +4107,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 53420,
-        "priceSecondary": 32100,
+        "pricePrimary": 34874,
+        "priceSecondary": 25100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -6938,30 +4117,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144200/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Ready or Not: Digital Deluxe Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 318,
-        "title": "Riders Republic™",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en Riders Republic™. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -7000,112 +4155,16 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Sifu Deluxe Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 321,
-        "title": "Sniper Elite 4",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312660/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Sniper Elite 4. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 322,
-        "title": "SnowRunner",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 18020,
-        "priceSecondary": 10800,
-        "pricePrimaryPS4": 18020,
-        "priceSecondaryPS4": 10800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1465360/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con SnowRunner. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 323,
-        "title": "SONIC SUPERSTARS - Edición digital Deluxe en colaboración con LEGO®",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 23210,
-        "priceSecondary": 13900,
-        "pricePrimaryPS4": 23210,
-        "priceSecondaryPS4": 13900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2022670/header.jpg",
-        "description": "Diversión asegurada para toda la familia en SONIC SUPERSTARS - Edición digital Deluxe en colaboración con LEGO®. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 324,
-        "title": "SONIC X SHADOW GENERATIONS Digital Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "infantiles",
-        "pricePrimary": 19820,
-        "priceSecondary": 11900,
-        "pricePrimaryPS4": 19820,
-        "priceSecondaryPS4": 11900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2513280/header.jpg",
-        "description": "Diversión asegurada para toda la familia en SONIC X SHADOW GENERATIONS Digital Deluxe Edition. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
-        "genre": "Familiar / Plataformas / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -7120,10 +4179,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
+        "pricePrimary": 10070,
+        "priceSecondary": 7300,
+        "pricePrimaryPS4": 10070,
+        "priceSecondaryPS4": 7300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7140,13 +4199,14 @@ let GAMES_DATA = [
         "id": 326,
         "title": "STAR WARS Jedi: Survivor™ Deluxe Edition",
         "platforms": [
+            "PS4",
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 25550,
-        "priceSecondary": 15300,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
+        "pricePrimary": 12932,
+        "priceSecondary": 9300,
+        "pricePrimaryPS4": 14734,
+        "priceSecondaryPS4": 10600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7190,8 +4250,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 57770,
-        "priceSecondary": 34700,
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7204,31 +4264,22 @@ let GAMES_DATA = [
         "size": "Aprox. 45 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 329,
-        "title": "Tennis World Tour 2 Ace Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "deportes",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1223910/header.jpg",
-        "description": "Demostrá tus habilidades y conquistá la gloria en Tennis World Tour 2 Ace Edition. Licencias oficiales, mecánicas avanzadas y máxima competitividad.",
-        "genre": "Deportes / Competición / Simulación",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "season2_ultimate",
+                "name": "Season 2 Ultimate Edition",
+                "pricePrimary": 62646,
+                "priceSecondary": 45100
+            }
+        ]
     },
     {
         "id": 330,
@@ -7238,10 +4289,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 7310,
-        "priceSecondary": 4400,
-        "pricePrimaryPS4": 7310,
-        "priceSecondaryPS4": 4400,
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7272,126 +4323,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/447040/header.jpg",
         "description": "Disfrutá de la máxima acción y adrenalina con Watch Dogs 1 + Watch Dogs 2 Gold Editions Bundle. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 332,
-        "title": "Watch Dogs 1 + Watch Dogs 2 Standard Editions",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/447040/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con Watch Dogs 1 + Watch Dogs 2 Standard Editions. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 333,
-        "title": "WATCH_DOGS™ COMPLETE EDITION",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 8160,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 8160,
-        "priceSecondaryPS4": 4900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/243470/header.jpg",
-        "description": "Disfrutá de la máxima acción y adrenalina con WATCH_DOGS™ COMPLETE EDITION. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
-        "genre": "Acción / Aventura / Disparos",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 334,
-        "title": "WRC 10 - Deluxe Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 11870,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 11870,
-        "priceSecondaryPS4": 7100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462810/header.jpg",
-        "description": "Acelerá a fondo y dominá cada curva en WRC 10 - Deluxe Edition. Físicas realistas, gráficos deslumbrantes y la emoción de la velocidad pura.",
-        "genre": "Carreras / Simulación / Velocidad",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 335,
-        "title": "Yakuza: Like a Dragon",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/header.jpg",
-        "description": "Sumergite en una historia épica con Yakuza: Like a Dragon. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 336,
-        "title": "Yakuza: Like a Dragon Legendary Hero Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 14310,
-        "priceSecondary": 8600,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 8600,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235140/header.jpg",
-        "description": "Sumergite en una historia épica con Yakuza: Like a Dragon Legendary Hero Edition. Personalizá a tu personaje, explorá mundos increíbles y tomá decisiones que forjarán tu destino.",
-        "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
         "inStock": true,
@@ -7454,10 +4385,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 4980,
-        "priceSecondary": 3000,
-        "pricePrimaryPS4": 4980,
-        "priceSecondaryPS4": 3000,
+        "pricePrimary": 9646,
+        "priceSecondary": 6900,
+        "pricePrimaryPS4": 9646,
+        "priceSecondaryPS4": 6900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7469,30 +4400,6 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false
-    },
-    {
-        "id": 343,
-        "title": "Grand Theft Auto V: Premium Edition",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 16500,
-        "priceSecondary": 9500,
-        "pricePrimaryPS4": 17500,
-        "priceSecondaryPS4": 9500,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "gta 5.jpg",
-        "description": "Vive la historia de Michael, Franklin y Trevor en Los Santos y el condado de Blaine. Incluye acceso completo a Grand Theft Auto Online con todas las actualizaciones y golpes.",
-        "genre": "Acción / Mundo Abierto / Multijugador",
-        "languages": "Voces en Inglés, Textos en Español",
-        "size": "Aprox. 95 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": true
     },
     {
         "id": 401,
@@ -7547,8 +4454,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 57800,
-        "priceSecondary": 40500,
+        "pricePrimary": 48442,
+        "priceSecondary": 34900,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7593,8 +4500,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 39200,
-        "priceSecondary": 27400,
+        "pricePrimary": 34874,
+        "priceSecondary": 25100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7616,8 +4523,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 39200,
-        "priceSecondary": 27400,
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7846,30 +4753,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 416,
-        "title": "Batman™: Arkham Knight",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 7300,
-        "priceSecondary": 5100,
-        "pricePrimaryPS4": 7300,
-        "priceSecondaryPS4": 5100,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/header.jpg",
-        "description": "El épico final de la trilogía Arkham de Rocksteady. Recorré toda Gotham City al volante del nuevo Batimóvil y enfrentá al Espantapájaros y al misterioso Arkham Knight.",
-        "genre": "Acción / Superhéroes / Mundo Abierto",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 417,
         "title": "Just Cause 3: XXL Edition",
         "platforms": [
@@ -8014,54 +4897,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 423,
-        "title": "Manhunt",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "terror",
-        "pricePrimary": 11000,
-        "priceSecondary": 7700,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12130/header.jpg",
-        "description": "El thriller psicológico más oscuro de Rockstar Games. En la piel de James Earl Cash, usá el sigilo y la astucia para sobrevivir a las bandas de Carcer City.",
-        "genre": "Terror / Sigilo / Clásico de Rockstar",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 424,
-        "title": "Max Payne®",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "accion",
-        "pricePrimary": 11000,
-        "priceSecondary": 7700,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12140/header.jpg",
-        "description": "El clásico policial neo-noir que revolucionó los juegos de acción con el famoso 'Bullet Time'. Max Payne es un hombre que no tiene nada que perder en una violenta y fría noche neoyorquina.",
-        "genre": "Acción / Disparos / Clásico de Rockstar",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 425,
         "title": "Assassin’s Creed® The Ezio Collection",
         "platforms": [
@@ -8093,10 +4928,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 20700,
-        "priceSecondary": 14500,
-        "pricePrimaryPS4": 20700,
-        "priceSecondaryPS4": 14500,
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": 25546,
+        "priceSecondaryPS4": 18400,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8141,10 +4976,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 11000,
-        "priceSecondary": 7700,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7700,
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
+        "pricePrimaryPS4": 17066,
+        "priceSecondaryPS4": 12300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8189,10 +5024,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11000,
-        "priceSecondary": 7700,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7700,
+        "pricePrimary": 15688,
+        "priceSecondary": 11300,
+        "pricePrimaryPS4": 15688,
+        "priceSecondaryPS4": 11300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8213,10 +5048,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 9800,
-        "priceSecondary": 6900,
-        "pricePrimaryPS4": 9800,
-        "priceSecondaryPS4": 6900,
+        "pricePrimary": 11130,
+        "priceSecondary": 8000,
+        "pricePrimaryPS4": 11130,
+        "priceSecondaryPS4": 8000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8261,10 +5096,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 9600,
-        "priceSecondary": 6700,
-        "pricePrimaryPS4": 9600,
-        "priceSecondaryPS4": 6700,
+        "pricePrimary": 10706,
+        "priceSecondary": 7700,
+        "pricePrimaryPS4": 10706,
+        "priceSecondaryPS4": 7700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8285,10 +5120,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 12900,
-        "priceSecondary": 9000,
-        "pricePrimaryPS4": 12900,
-        "priceSecondaryPS4": 9000,
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": 25546,
+        "priceSecondaryPS4": 18400,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8469,30 +5304,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 442,
-        "title": "Mount & Blade II: Bannerlord",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "rpg",
-        "pricePrimary": 25500,
-        "priceSecondary": 17900,
-        "pricePrimaryPS4": 25500,
-        "priceSecondaryPS4": 17900,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg",
-        "description": "Soná los cuernos de guerra y reuní a tus legiones en el continente de Calradia. Creá tu personaje, forjá alianzas, dirigí asedios de castillos y peleá junto a tus tropas en batallas masivas en tiempo real.",
-        "genre": "RPG / Estrategia Medieval / Acción",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 443,
         "title": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX",
         "platforms": [
@@ -8635,29 +5446,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 449,
-        "title": "TEKKEN 8 Advanced Edition",
-        "platforms": [
-            "PS5"
-        ],
-        "category": "lucha",
-        "pricePrimary": 29900,
-        "priceSecondary": 20900,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg",
-        "description": "El puño se encuentra con el destino en TEKKEN 8. Gráficos de nueva generación en Unreal Engine 5, el nuevo sistema agresivo 'Heat' y 32 luchadores más contenido adicional de la Advanced Edition.",
-        "genre": "Lucha / Competitivo Online",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": true
-    },
-    {
         "id": 450,
         "title": "TEKKEN 7 - Originals Edition",
         "platforms": [
@@ -8665,10 +5453,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 17100,
-        "priceSecondary": 12000,
-        "pricePrimaryPS4": 17100,
-        "priceSecondaryPS4": 12000,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8679,7 +5467,22 @@ let GAMES_DATA = [
         "size": "Aprox. 50 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 11872,
+                "priceSecondary": 8500
+            },
+            {
+                "key": "definitive",
+                "name": "Definitive Edition",
+                "pricePrimary": 20670,
+                "priceSecondary": 14900
+            }
+        ]
     },
     {
         "id": 451,
@@ -8688,8 +5491,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "deportes",
-        "pricePrimary": 67000,
-        "priceSecondary": 46900,
+        "pricePrimary": 43672,
+        "priceSecondary": 31400,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8712,10 +5515,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 16100,
-        "priceSecondary": 11300,
-        "pricePrimaryPS4": 16100,
-        "priceSecondaryPS4": 11300,
+        "pricePrimary": 14310,
+        "priceSecondary": 10300,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8736,10 +5539,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 14300,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 14300,
-        "priceSecondaryPS4": 10000,
+        "pricePrimary": 11024,
+        "priceSecondary": 7900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8750,31 +5553,22 @@ let GAMES_DATA = [
         "size": "Aprox. 50 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 454,
-        "title": "Wreckfest",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "carreras",
-        "pricePrimary": 14300,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 14300,
-        "priceSecondaryPS4": 10000,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228380/header.jpg",
-        "description": "De los creadores de FlatOut. Quemá caucho y retorcé metal en el juego de carreras de contacto y derbis de demolición con las físicas de choque más espectaculares.",
-        "genre": "Carreras de Destrucción / Arcade",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 11024,
+                "priceSecondary": 7900
+            },
+            {
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 17066,
+                "priceSecondary": 12300
+            }
+        ]
     },
     {
         "id": 455,
@@ -8807,10 +5601,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 10100,
-        "priceSecondary": 7100,
-        "pricePrimaryPS4": 10100,
-        "priceSecondaryPS4": 7100,
+        "pricePrimary": 9116,
+        "priceSecondary": 6600,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8864,30 +5658,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg",
         "description": "Como único sobreviviente de un accidente de avión comercial, debés construir refugios, fabricar armas y explorar oscuras cavernas para sobrevivir a una sociedad de mutantes caníbales en solitario o cooperativo.",
         "genre": "Supervivencia / Terror / Cooperativo",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 459,
-        "title": "Subnautica",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "aventura",
-        "pricePrimary": 9600,
-        "priceSecondary": 6700,
-        "pricePrimaryPS4": 9600,
-        "priceSecondaryPS4": 6700,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
-        "description": "Sumergite en las profundidades de un mundo oceánico alienígena. Fabricá equipamiento, pilotá submarinos y descubrí los secretos que se esconden en las fosas abisales del planeta 4546B.",
-        "genre": "Supervivencia Submarina / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
         "inStock": true,
@@ -8991,30 +5761,6 @@ let GAMES_DATA = [
         "isFeatured": false
     },
     {
-        "id": 464,
-        "title": "Spyro™ Reignited Trilogy",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "familiar",
-        "pricePrimary": 16100,
-        "priceSecondary": 11300,
-        "pricePrimaryPS4": 16100,
-        "priceSecondaryPS4": 11300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
-        "description": "El dragón más querido de PlayStation regresa totalmente remasterizado en HD. Incluye los 3 juegos clásicos completos: Spyro the Dragon, Spyro 2: Ripto's Rage! y Spyro: Year of the Dragon.",
-        "genre": "Plataformas / Familiar / Colección 3 en 1",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
         "id": 465,
         "title": "Gang Beasts",
         "platforms": [
@@ -9032,30 +5778,6 @@ let GAMES_DATA = [
         "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285900/header.jpg",
         "description": "El desopilante juego multijugador de peleas gelatinosas y físicas absurdas. Empujá, agarrá y lanzá a tus amigos en escenarios llenos de trampas tanto en consola local como online.",
         "genre": "Peleas Multijugador / Fiesta / Familiar",
-        "languages": "Español, Inglés",
-        "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "isFeatured": false
-    },
-    {
-        "id": 466,
-        "title": "Castle Crashers Remastered",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "category": "familiar",
-        "pricePrimary": 6800,
-        "priceSecondary": 4800,
-        "pricePrimaryPS4": 6800,
-        "priceSecondaryPS4": 4800,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204360/header.jpg",
-        "description": "Abrite paso a espadazos y magia en este clásico arcade cooperativo 2D para hasta 4 jugadores. Rescatá a las princesas, defendé el reino y desbloqueá más de 25 personajes y 40 armas.",
-        "genre": "Beat 'em up / Cooperativo hasta 4 Jugadores",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
         "inStock": true,
@@ -9085,10 +5807,1763 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false
+    },
+    {
+        "id": 468,
+        "title": "Assassin's Creed Black Flag Resynced",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 44096,
+        "priceSecondary": 31700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg",
+        "description": "La legendaria aventura pirata de Edward Kenway regresa completamente renovada para PlayStation 5 con gráficos next-gen y batallas navales épicas.",
+        "genre": "Acción / Aventura / Piratas",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 469,
+        "title": "Assassin's Creed Shadows",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
+        "description": "Explorá el Japón feudal como la shinobi Naoe y el legendario samurái Yasuke en una historia épica de sigilo, combate y mundo abierto.",
+        "genre": "Acción / Aventura / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 470,
+        "title": "Assassin's Creed Mirage",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg",
+        "description": "Volvé a las raíces clásicas de la saga en la Bagdad del siglo IX encarnando a Basim en una aventura centrada en el sigilo y el parkour.",
+        "genre": "Acción / Aventura / Sigilo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 17066,
+                "priceSecondary": 12300
+            },
+            {
+                "key": "master_assassin",
+                "name": "Master Assassin Edition",
+                "pricePrimary": 28726,
+                "priceSecondary": 20700
+            }
+        ]
+    },
+    {
+        "id": 471,
+        "title": "Assassin's Creed Origins - Gold Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 4770,
+        "priceSecondary": 3400,
+        "pricePrimaryPS4": 4770,
+        "priceSecondaryPS4": 3400,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
+        "description": "Descubrí los orígenes de la Hermandad de los Asesinos en el Antiguo Egipto con el juego completo y todas sus expansiones.",
+        "genre": "Acción / RPG / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 472,
+        "title": "Assassin's Creed III Remastered",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/911400/header.jpg",
+        "description": "Reviví la Revolución Americana con Connor en versión remasterizada con mejoras gráficas y todo el contenido descargable.",
+        "genre": "Acción / Aventura / Historia",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 473,
+        "title": "Assassin's Creed Triple Pack: Black Flag, Unity, Syndicate",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": 25546,
+        "priceSecondaryPS4": 18400,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg",
+        "description": "Tres grandes clásicos de Assassin's Creed en un solo pack: Black Flag, Unity y Syndicate.",
+        "genre": "Acción / Aventura / Colección 3 en 1",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 474,
+        "title": "Alan Wake 2 Deluxe Edition",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "terror",
+        "pricePrimary": 17596,
+        "priceSecondary": 12700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/c3daf3037feb797d9e71b81618e3b5ff3ff1f9609db5a4a2.png",
+        "description": "La premiada obra maestra de terror psicológico de Remedy. Incluye el juego base y las expansiones Night Springs y The Lake House.",
+        "genre": "Survival Horror / Suspenso / Historia",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 475,
+        "title": "CONTROL Resonant",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 48442,
+        "priceSecondary": 34900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg",
+        "description": "La nueva entrega del universo de Control para PlayStation 5, con poderes telequinéticos renovados y misterios paranormales.",
+        "genre": "Acción / Sobrenatural / Ciencia Ficción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 476,
+        "title": "Crash Bandicoot Bundle: N. Sane Trilogy + CTR Nitro-Fueled",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 7738,
+        "priceSecondary": 5600,
+        "pricePrimaryPS4": 7738,
+        "priceSecondaryPS4": 5600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731490/header.jpg",
+        "description": "Pack imperdible con la trilogía remasterizada de Crash Bandicoot más Crash Team Racing Nitro-Fueled.",
+        "genre": "Plataformas / Carreras / Familiar",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 477,
+        "title": "Crash Team Racing Nitro-Fueled + Spyro Game Bundle",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "carreras",
+        "pricePrimary": 7632,
+        "priceSecondary": 5500,
+        "pricePrimaryPS4": 7632,
+        "priceSecondaryPS4": 5500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/cdn/UP0002/CUSA13795_00/NArMrNBkoQP6JFiyxllNL4F3YzEj52qQ.png",
+        "description": "Dos clásicos remasterizados en un solo pack: carreras a toda velocidad con Crash y las aventuras de Spyro.",
+        "genre": "Carreras / Plataformas / Familiar",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 478,
+        "title": "DOOM: The Dark Ages",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg",
+        "description": "La brutal precuela de DOOM (2016) y DOOM Eternal. Empuñá el Escudo Sierra y desatá la furia del Slayer en una guerra medieval contra el Infierno.",
+        "genre": "Acción / FPS / Fantasía Oscura",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 34874,
+                "priceSecondary": 25100
+            }
+        ]
+    },
+    {
+        "id": 479,
+        "title": "DRAGON BALL FighterZ - FighterZ Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 16536,
+        "priceSecondary": 11900,
+        "pricePrimaryPS4": 16536,
+        "priceSecondaryPS4": 11900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
+        "description": "El espectacular juego de peleas 3v3 de Dragon Ball con gráficos idénticos al anime y el FighterZ Pass incluido.",
+        "genre": "Lucha / Anime / 2.5D",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 480,
+        "title": "Dragon Ball Xenoverse: Time Travel Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323470/header.jpg",
+        "description": "Creá tu propio patrullero del tiempo y protegé la historia de Dragon Ball junto a Trunks y Goku, con pase de temporada incluido.",
+        "genre": "Lucha / RPG / Anime",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 481,
+        "title": "EA STAR WARS Triple Bundle",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 7738,
+        "priceSecondary": 5600,
+        "pricePrimaryPS4": 7738,
+        "priceSecondaryPS4": 5600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172380/header.jpg",
+        "description": "Incluye STAR WARS Jedi: Fallen Order, STAR WARS Battlefront II Celebration Edition y STAR WARS: Squadrons.",
+        "genre": "Acción / Aventura / Colección 3 en 1",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 482,
+        "title": "Far Cry 3 Classic Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 9646,
+        "priceSecondary": 6900,
+        "pricePrimaryPS4": 9646,
+        "priceSecondaryPS4": 6900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/3848aafeb6e5cff40cbf6210c34413f3034150da/header.jpg",
+        "description": "El clásico inolvidable de la saga Far Cry en las Islas Rook frente al icónico villano Vaas Montenegro.",
+        "genre": "Acción / FPS / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 483,
+        "title": "Far Cry New Dawn Deluxe Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg",
+        "description": "Sumergite en un condado de Hope postapocalíptico lleno de color, acción cooperativa y contenido Deluxe.",
+        "genre": "Acción / FPS / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 484,
+        "title": "Five Nights at Freddy's: Security Breach",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "terror",
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": 20670,
+        "priceSecondaryPS4": 14900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/747660/header.jpg",
+        "description": "Sobreviví a una noche encerrado en el Mega Pizzaplex de Freddy Fazbear escapando de los animatrónicos.",
+        "genre": "Terror / Supervivencia / Sigilo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 485,
+        "title": "KINGDOM HEARTS All-In-One Package",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 44096,
+        "priceSecondary": 31700,
+        "pricePrimaryPS4": 44096,
+        "priceSecondaryPS4": 31700,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg",
+        "description": "La saga completa de Kingdom Hearts en un solo paquete: HD 1.5 + 2.5 ReMIX, HD 2.8 y Kingdom Hearts III.",
+        "genre": "RPG de Acción / Aventura / Colección",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 486,
+        "title": "LEGO Harry Potter Collection",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 7314,
+        "priceSecondaryPS4": 5300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg",
+        "description": "Viví los 7 años en Hogwarts con humor LEGO en una colección remasterizada ideal para jugar solo o de a dos.",
+        "genre": "Aventura / Familiar / Cooperativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 487,
+        "title": "LEGO Marvel Collection",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 11024,
+        "priceSecondary": 7900,
+        "pricePrimaryPS4": 11024,
+        "priceSecondaryPS4": 7900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/header.jpg",
+        "description": "Tres juegos completos de LEGO Marvel: Super Heroes 1, Super Heroes 2 y LEGO Marvel's Avengers con todos sus DLC.",
+        "genre": "Aventura / Superhéroes / Colección 3 en 1",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 488,
+        "title": "Marvel's Guardians of the Galaxy",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 11024,
+        "priceSecondary": 7900,
+        "pricePrimaryPS4": 11024,
+        "priceSecondaryPS4": 7900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg",
+        "description": "Liderá a los Guardianes de la Galaxia como Star-Lord en una historia original llena de humor, música ochentosa y acción.",
+        "genre": "Acción / Aventura / Superhéroes",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 489,
+        "title": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 39220,
+        "priceSecondary": 28200,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3859630/31d5f5ef4a143bf915429e307f37cab6e2939678/header.jpg",
+        "description": "El segundo volumen de la colección maestra de Metal Gear Solid optimizado para PlayStation 5.",
+        "genre": "Acción / Sigilo / Colección",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 490,
+        "title": "NBA 2K27",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "deportes",
+        "pricePrimary": 33496,
+        "priceSecondary": 24100,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg",
+        "description": "La nueva temporada del mejor simulador de básquet en PlayStation 5 con Mi CARRERA, MyTEAM y plantillas actualizadas.",
+        "genre": "Deportes / Básquet / Competitivo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 491,
+        "title": "Need for Speed Hot Pursuit Remastered",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "carreras",
+        "pricePrimary": 4876,
+        "priceSecondary": 3500,
+        "pricePrimaryPS4": 4876,
+        "priceSecondaryPS4": 3500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328660/header.jpg",
+        "description": "Sentí la adrenalina de las persecuciones policiales a alta velocidad como corredor o policía con juego cruzado online.",
+        "genre": "Carreras / Arcade / Persecuciones",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 492,
+        "title": "Overcooked! All You Can Eat",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 15794,
+        "priceSecondary": 11400,
+        "pricePrimaryPS4": 15794,
+        "priceSecondaryPS4": 11400,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg",
+        "description": "Overcooked! 1 y 2 completamente remasterizados con todos sus DLCs, nuevos niveles y multijugador online cooperativo.",
+        "genre": "Cooperativo / Familiar / Fiesta",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 493,
+        "title": "Plants vs. Zombies: Garden Warfare 2",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922560/header.jpg",
+        "description": "La batalla por Suburbia crece a lo grande con nuevos personajes, modos cooperativos y pantalla dividida.",
+        "genre": "Acción / Disparos / Multijugador",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 494,
+        "title": "Plants vs. Zombies: Replanted",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 13356,
+        "priceSecondary": 9600,
+        "pricePrimaryPS4": 13356,
+        "priceSecondaryPS4": 9600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg",
+        "description": "El regreso renovado del clásico Plants vs. Zombies adaptado para consolas PlayStation.",
+        "genre": "Estrategia / Tower Defense / Familiar",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 495,
+        "title": "Red Dead Redemption",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": 20670,
+        "priceSecondaryPS4": 14900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
+        "description": "Viví la épica historia de John Marston en el Salvaje Oeste e incluye la expansión de zombis Undead Nightmare.",
+        "genre": "Acción / Aventura / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 496,
+        "title": "Resident Evil Triple Pack",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "terror",
+        "pricePrimary": 14734,
+        "priceSecondary": 10600,
+        "pricePrimaryPS4": 14734,
+        "priceSecondaryPS4": 10600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg",
+        "description": "Tres clásicos de la saga en un solo pack: Resident Evil 4, Resident Evil 5 y Resident Evil 6.",
+        "genre": "Terror / Acción / Colección 3 en 1",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 497,
+        "title": "Sonic Frontiers",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 14310,
+        "priceSecondary": 10300,
+        "pricePrimaryPS4": 14310,
+        "priceSecondaryPS4": 10300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237320/header.jpg",
+        "description": "Corré libremente por las Islas Starfall en la mayor aventura de zona abierta de Sonic a toda velocidad.",
+        "genre": "Aventura / Plataformas / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 498,
+        "title": "Sonic Mania",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 10070,
+        "priceSecondary": 7300,
+        "pricePrimaryPS4": 10070,
+        "priceSecondaryPS4": 7300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584400/header.jpg",
+        "description": "La celebración definitiva del Sonic clásico en 2D con zonas icónicas remasterizadas y niveles completamente nuevos.",
+        "genre": "Plataformas / Retro / 2D",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 499,
+        "title": "Sonic Racing: CrossWorlds",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "carreras",
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": 25546,
+        "priceSecondaryPS4": 18400,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg",
+        "description": "Competí a toda velocidad a través de dimensiones cambiantes en el nuevo juego de carreras de Sonic y sus amigos.",
+        "genre": "Carreras / Arcade / Multijugador",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 500,
+        "title": "STAR WARS Jedi Bundle Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 18020,
+        "priceSecondary": 13000,
+        "pricePrimaryPS4": 18020,
+        "priceSecondaryPS4": 13000,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg",
+        "description": "La historia completa de Cal Kestis: incluye STAR WARS Jedi: Fallen Order y STAR WARS Jedi: Survivor.",
+        "genre": "Acción / Aventura / Colección 2 en 1",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 501,
+        "title": "Tony Hawk's Pro Skater 1 + 2",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "deportes",
+        "pricePrimary": 6572,
+        "priceSecondary": 4700,
+        "pricePrimaryPS4": 6572,
+        "priceSecondaryPS4": 4700,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395210/header.jpg",
+        "description": "Los dos clásicos legendarios del skateboarding reconstruidos desde cero en HD con toda la banda sonora original.",
+        "genre": "Deportes / Skate / Arcade",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 502,
+        "title": "Warhammer 40,000: Space Marine 2",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 19398,
+        "priceSecondary": 14000,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+        "description": "Encarná a un Marine Espacial y masacrá hordas imparables de Tiránidos en campaña cooperativa y multijugador brutal.",
+        "genre": "Acción / Disparos / Cooperativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 503,
+        "title": "ACE COMBAT 8: WINGS OF THEVE",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 57240,
+        "priceSecondary": 41200,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg",
+        "description": "Dominá los cielos en la nueva entrega next-gen de la legendaria saga de combate aéreo Ace Combat.",
+        "genre": "Acción / Combate Aéreo / Simulación",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 504,
+        "title": "Battlefield 2042",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 9116,
+        "priceSecondary": 6600,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg",
+        "description": "Guerra total futurista con mapas masivos, clima dinámico y combates multijugador intensos.",
+        "genre": "Acción / FPS / Multijugador Masivo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 505,
+        "title": "Burnout Paradise Remastered",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "carreras",
+        "pricePrimary": 4346,
+        "priceSecondary": 3100,
+        "pricePrimaryPS4": 4346,
+        "priceSecondaryPS4": 3100,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238080/header.jpg",
+        "description": "Recorré Paradise City sin límites en este clásico arcade de velocidad extrema y choques espectaculares.",
+        "genre": "Carreras / Arcade / Destrucción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 506,
+        "title": "Clive Barker's Hellraiser: Revival",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "terror",
+        "pricePrimary": 33920,
+        "priceSecondary": 24400,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg",
+        "description": "Sumergite en el perturbador universo de Clive Barker en una experiencia de terror de nueva generación para PS5.",
+        "genre": "Survival Horror / Terror / PS5",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 507,
+        "title": "Crimson Desert Enhanced",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 57240,
+        "priceSecondary": 41200,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
+        "description": "Aventura épica de acción en mundo abierto ambientada en el continente de Pywel con combates cinematográficos.",
+        "genre": "RPG de Acción / Mundo Abierto / Fantasía",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 508,
+        "title": "Crysis Remastered Trilogy",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 14734,
+        "priceSecondary": 10600,
+        "pricePrimaryPS4": 14734,
+        "priceSecondaryPS4": 10600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715130/0c28c46e93f734d31b035e13057472b51b377936/header.jpg",
+        "description": "Las tres campañas completas de Crysis 1, 2 y 3 remasterizadas con todo el poder del nanotraje.",
+        "genre": "Acción / FPS / Ciencia Ficción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 509,
+        "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/header.jpg",
+        "description": "Convertite en la espada que destruye demonios reviviendo la historia de Tanjiro Kamado con combates espectaculares.",
+        "genre": "Lucha / Anime / Acción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 20670,
+                "priceSecondary": 14900
+            },
+            {
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            }
+        ]
+    },
+    {
+        "id": 510,
+        "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928600/f8a7d046233fb84b20fc546c98b8e2d3f3439033/header.jpg",
+        "description": "La secuela oficial de Demon Slayer con los arcos del Distrito del Entretenimiento, la Aldea de los Herreros y el Entrenamiento Pilar.",
+        "genre": "Lucha / Anime / Acción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            }
+        ]
+    },
+    {
+        "id": 511,
+        "title": "Devil May Cry HD Collection & 4SE Bundle",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 17066,
+        "priceSecondary": 12300,
+        "pricePrimaryPS4": 17066,
+        "priceSecondaryPS4": 12300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631510/header.jpg",
+        "description": "Incluye Devil May Cry 1, 2, 3 Special Edition y Devil May Cry 4 Special Edition en un solo paquete.",
+        "genre": "Acción / Hack and Slash / Colección",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 512,
+        "title": "FINAL FANTASY VII REMAKE Digital Deluxe Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": 11872,
+        "priceSecondaryPS4": 8500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
+        "description": "Reviví la inolvidable aventura de Cloud Strife en Midgar con gráficos espectaculares y contenido Digital Deluxe.",
+        "genre": "RPG de Acción / Historia / Fantasía",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 513,
+        "title": "Gears of War: Reloaded",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523720/2ba5d8203b18c38fb2d10b14e92a285a850f08ab/header.jpg",
+        "description": "El legendario shooter en tercera persona llega remasterizado a PlayStation 5 con campaña cooperativa y multijugador.",
+        "genre": "Acción / Disparos / Cooperativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 514,
+        "title": "God of War Sons of Sparta",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 19822,
+        "priceSecondary": 14300,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
+        "description": "Una nueva entrega ambientada en los orígenes espartanos del universo God of War para PlayStation 5.",
+        "genre": "Acción / Aventura / Mitología Griega",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 515,
+        "title": "Gran Turismo 7 - 25th Anniversary Digital Deluxe Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "carreras",
+        "pricePrimary": 39220,
+        "priceSecondary": 28200,
+        "pricePrimaryPS4": 39220,
+        "priceSecondaryPS4": 28200,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
+        "description": "El simulador de conducción definitivo de PlayStation con más de 400 autos, circuitos icónicos y contenido 25th Anniversary.",
+        "genre": "Carreras / Simulación / Realista",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 516,
+        "title": "Halo: Campaign Evolved",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg",
+        "description": "La legendaria campaña del Jefe Maestro llega reconstruida para PlayStation 5 con modo cooperativo y gráficos next-gen.",
+        "genre": "Acción / FPS / Ciencia Ficción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 43672,
+                "priceSecondary": 31400
+            }
+        ]
+    },
+    {
+        "id": 517,
+        "title": "KINGDOM HEARTS III",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 25546,
+        "priceSecondary": 18400,
+        "pricePrimaryPS4": 25546,
+        "priceSecondaryPS4": 18400,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg",
+        "description": "Acompañá a Sora, Donald y Goofy por mundos de Disney y Pixar en la gran conclusión de la saga del Buscador de la Oscuridad.",
+        "genre": "RPG de Acción / Aventura / Disney",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 518,
+        "title": "L.A. Noire",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 5724,
+        "priceSecondary": 4100,
+        "pricePrimaryPS4": 5724,
+        "priceSecondaryPS4": 4100,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/header.jpg",
+        "description": "Investigá crímenes en Los Ángeles de los años 40 en este thriller policial de Rockstar Games.",
+        "genre": "Aventura / Policial / Rockstar",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 519,
+        "title": "MARVEL Tōkon: Fighting Souls",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 39220,
+        "priceSecondary": 28200,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg",
+        "description": "Espectaculares combates por equipos con los héroes y villanos de Marvel desarrollados por Arc System Works para PS5.",
+        "genre": "Lucha / Superhéroes / Anime",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 520,
+        "title": "Mass Effect Legendary Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 11024,
+        "priceSecondary": 7900,
+        "pricePrimaryPS4": 11024,
+        "priceSecondaryPS4": 7900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+        "description": "La trilogía completa del Comandante Shepard (Mass Effect 1, 2 y 3) remasterizada en 4K con más de 40 DLCs.",
+        "genre": "RPG / Ciencia Ficción / Trilogía",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 521,
+        "title": "MotoGP 26",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "carreras",
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875050/b53a48a0eb23496725d62cd610096ce95a8491f1/header.jpg",
+        "description": "La temporada oficial 2026 del Mundial de Motociclismo con físicas mejoradas y todos los equipos y circuitos.",
+        "genre": "Carreras / Motos / Simulación",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 522,
+        "title": "NARUTO TO BORUTO: SHINOBI STRIKER",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 7314,
+        "priceSecondary": 5300,
+        "pricePrimaryPS4": 7314,
+        "priceSecondaryPS4": 5300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/2a6041c742160157ba2c3d83ee10ddd2be63c3bd/header_alt_assets_3.jpg",
+        "description": "Formá tu equipo ninja y competí en combates online 4 vs 4 con tu propio shinobi personalizado.",
+        "genre": "Lucha / Anime / Multijugador 4v4",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 523,
+        "title": "NINJA GAIDEN 2 Black",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/header.jpg",
+        "description": "El clásico de acción vertiginosa de Ryu Hayabusa reconstruido en Unreal Engine 5 para PlayStation 5.",
+        "genre": "Acción / Hack and Slash / Unreal Engine 5",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 524,
+        "title": "NINJA GAIDEN 4",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 34874,
+        "priceSecondary": 25100,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/header.jpg",
+        "description": "La esperada nueva entrega de la legendaria saga Ninja Gaiden con combates frenéticos de nueva generación.",
+        "genre": "Acción / Hack and Slash / PS5",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 525,
+        "title": "NINJA GAIDEN: Master Collection",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 20670,
+        "priceSecondary": 14900,
+        "pricePrimaryPS4": 20670,
+        "priceSecondaryPS4": 14900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580780/header.jpg",
+        "description": "Disfrutá de tres títulos clásicos en un solo paquete: NINJA GAIDEN Sigma, Sigma 2 y 3: Razor's Edge.",
+        "genre": "Acción / Hack and Slash / Trilogía",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 526,
+        "title": "Nioh 3",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 34874,
+        "priceSecondary": 25100,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg",
+        "description": "La tercera entrega de la aclamada saga de acción samurái de Team NINJA en exclusiva generación PS5.",
+        "genre": "RPG de Acción / Souls-like / Samurái",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 527,
+        "title": "Palworld",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 23214,
+        "priceSecondary": 16700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg",
+        "description": "Capturá, entrená y combatí junto a misteriosas criaturas llamadas Pals en un enorme mundo abierto de supervivencia.",
+        "genre": "Supervivencia / Mundo Abierto / Criaturas",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 528,
+        "title": "Persona 3 Reload",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 23214,
+        "priceSecondary": 16700,
+        "pricePrimaryPS4": 23214,
+        "priceSecondaryPS4": 16700,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+        "description": "El aclamado remake de Persona 3 con gráficos modernos, interfaz renovada y sistema de combate mejorado.",
+        "genre": "JRPG / Historia / Turnos",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 529,
+        "title": "SAROS",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 39220,
+        "priceSecondary": 28200,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/78549217df5077bea107700e077d04be6a9a4b0dfbcd821a.png",
+        "description": "El nuevo juego de acción y ciencia ficción de Housemarque (creadores de Returnal) exclusivo de PlayStation 5.",
+        "genre": "Acción / Ciencia Ficción / PS5",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 530,
+        "title": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": 29892,
+        "priceSecondaryPS4": 21500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+        "description": "Ganador del Juego del Año de FromSoftware. Dominá la katana y el sigilo en el Japón Sengoku.",
+        "genre": "Acción / Souls-like / GOTY",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 531,
+        "title": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "terror",
+        "pricePrimary": 34874,
+        "priceSecondary": 25100,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+        "description": "Pack doble de terror psicológico para PS5 con Silent Hill 2 Remake y el nuevo Silent Hill f.",
+        "genre": "Terror / Survival Horror / Pack 2 en 1",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 532,
+        "title": "Split Fiction",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 29892,
+        "priceSecondary": 21500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+        "description": "De los creadores de It Takes Two: una aventura cooperativa increíble que combina mundos de ciencia ficción y fantasía.",
+        "genre": "Aventura / Cooperativo / Pantalla Dividida",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 533,
+        "title": "Star Wars Outlaws",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 16112,
+        "priceSecondary": 11600,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg",
+        "description": "El primer juego de Star Wars de mundo abierto. Explorá la galaxia como la forajida Kay Vess y su compañero Nix.",
+        "genre": "Acción / Aventura / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 534,
+        "title": "Stellar Blade: Edición Completa",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 48442,
+        "priceSecondary": 34900,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg",
+        "description": "Recuperá la Tierra junto a EVE en uno de los mejores juegos de acción de PS5, con todo el contenido adicional incluido.",
+        "genre": "Acción / Aventura / Ciencia Ficción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 535,
+        "title": "The First Berserker: Khazan",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 37630,
+        "priceSecondary": 27100,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg",
+        "description": "Intenso RPG de acción hardcore con estética anime oscura y combates desafiantes contra jefes colosales.",
+        "genre": "RPG de Acción / Souls-like / Fantasía Oscura",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 536,
+        "title": "Tom Clancy's Ghost Recon Breakpoint",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 14310,
+        "priceSecondary": 10300,
+        "pricePrimaryPS4": 14310,
+        "priceSecondaryPS4": 10300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231380/3e05f31b9aa9fd29b9709f035e73761a908e9fbe/header.jpg",
+        "description": "Shooter militar táctico en la isla de Auroa para jugar solo o en cooperativo online de hasta 4 jugadores.",
+        "genre": "Acción / Táctico / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 537,
+        "title": "Wo Long: Fallen Dynasty",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 18020,
+        "priceSecondary": 13000,
+        "pricePrimaryPS4": 18020,
+        "priceSecondaryPS4": 13000,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448440/header.jpg",
+        "description": "Fantasía oscura ambientada en los Tres Reinos de China con frenéticos combates de artes marciales.",
+        "genre": "RPG de Acción / Artes Marciales / Souls-like",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
+    },
+    {
+        "id": 538,
+        "title": "Wolfenstein II: The New Colossus",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 8162,
+        "priceSecondary": 5900,
+        "pricePrimaryPS4": 8162,
+        "priceSecondaryPS4": 5900,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg",
+        "description": "Volvé a encarnar a B.J. Blazkowicz para liderar la resistencia en una intensa campaña shooter llena de adrenalina.",
+        "genre": "Acción / FPS / Historia",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": false
     }
 ];
 
-// Lista de juegos con indicación «Español Latino» eliminados del catálogo y administración
+// Lista de juegos retirados del catálogo (Español Latino, baja demanda y ediciones duplicadas)
 const RETIRED_CATALOG_TITLES = [
     "Suicide Squad: Kill the Justice League - Digital Deluxe Edition ESPAÑOL LATINO",
     "Assassin's Creed Valhalla Deluxe ESPAÑOL LATINO",
@@ -9097,10 +7572,157 @@ const RETIRED_CATALOG_TITLES = [
     "Injustice™ 2 - Legendary Edition ESPAÑOL LATINO",
     "God Of War 2018 ESPAÑOL LATINO",
     "The Last Of Us™ Remastered ESPAÑOL LATINO",
-    "The Evil Within 2 ESPAÑOL LATINO"
+    "The Evil Within 2 ESPAÑOL LATINO",
+    "Everybody's Golf",
+    "MLB® The Show™ 26",
+    "Rugby 22",
+    "Rugby 25",
+    "Matchpoint - Tennis Championships | Legends Edition",
+    "Tennis World Tour 2 Ace Edition",
+    "TIEBREAK+ Ace Edition",
+    "TopSpin 2K25 Edición Deluxe",
+    "F1® Manager 2024 Edición Deluxe",
+    "Dakar 18",
+    "Dakar Desert Rally",
+    "MXGP 2020 - The Official Motocross Videogame",
+    "MotoGP™23",
+    "WRC 8 FIA World Rally Championship",
+    "WRC 10 - Deluxe Edition",
+    "WRC Generations – The FIA WRC Official Game",
+    "DIRT 5 Year One Edition",
+    "GRID Legends Deluxe Edition",
+    "Taxi Life: A City Driving Simulator",
+    "Truck Driver",
+    "Truck Driver - Gold Edition",
+    "SnowRunner",
+    "Wreckfest",
+    "Riders Republic™",
+    "ASTRO BOT Rescue Mission VR",
+    "Hunting Simulator 2",
+    "Bratz™: Flaunt Your Fashion",
+    "Bluey: El Videojuego",
+    "Paw Patrol: On a Roll!",
+    "Moving Out",
+    "Moving Out 2",
+    "The LEGO® Movie Videogame",
+    "LEGO® NINJAGO® La Película: Video Game",
+    "LEGO® The Incredibles",
+    "LEGO® Star Wars™: The Force Awakens Deluxe Edition",
+    "PAC-MAN WORLD 2 Re-PAC",
+    "Knack™",
+    "Unravel Yarny Bundle",
+    "Berserk and the Band of the Hawk",
+    "Blair Witch",
+    "Bendy and the Ink Machine",
+    "Bendy and the Dark Revival",
+    "Cult of the Lamb",
+    "Darksiders III Blades & Whip Edition",
+    "DEAD RISING 2",
+    "Dead Rising 2 Off The Record",
+    "Dead Rising 4: Frank's Big Package",
+    "DEATHLOOP",
+    "Deus Ex: Mankind Divided - Edición digital de lujo",
+    "Dragon Age™: Inquisition Deluxe Edition",
+    "ENDER LILIES: Quietus of the Knights",
+    "Evil West",
+    "FATAL FRAME: Maiden of Black Water",
+    "FATAL FRAME: Mask of the Lunar Eclipse",
+    "FATAL FRAME II: Crimson Butterfly REMAKE",
+    "FOR HONOR™ STANDARD EDITION",
+    "Gotham Knights: Deluxe",
+    "Green Hell",
+    "Inscryption",
+    "Jak and Daxter Bundle",
+    "Legacy of Kain™ Soul Reaver 1&2 Remastered",
+    "Like a Dragon: Ishin!",
+    "Like a Dragon Gaiden: The Man Who Erased His Name Deluxe Edition",
+    "Lost Judgment Digital Deluxe Edition",
+    "Mass Effect™: Andromeda – Deluxe Recruit Edition",
+    "Mega Man 11",
+    "Mega Man X Legacy Collection",
+    "No More Room in Hell 2",
+    "OCTOPATH TRAVELER II",
+    "OKAMI HD",
+    "ONE PIECE World Seeker",
+    "ONE PUNCH MAN: A HERO NOBODY KNOWS",
+    "Prey: Digital Deluxe Edition",
+    "Saints Row IV Re-Elected",
+    "Saints Row: The Third Remastered",
+    "Scott Pilgrim vs. The World™: The Game – Complete Edition",
+    "SOULCALIBUR VI Deluxe Edition",
+    "South Park: The Video Game Collection",
+    "South Park™: The Fractured but Whole™ Gold Edition",
+    "Street Fighter 30th Anniversary Collection",
+    "Street Fighter V",
+    "Tails of Iron & Tails of Iron 2 - Standard Bundle",
+    "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+    "The Texas Chain Saw Massacre",
+    "Visage",
+    "Zombie Army 4: Dead War",
+    "Amnesia: Collection",
+    "Mount & Blade II: Bannerlord",
+    "Life is Strange 2 - Temporada completa",
+    "Yakuza Kiwami 3 & Dark Ties",
+    "Yakuza: Like a Dragon",
+    "Yakuza: Like a Dragon Legendary Hero Edition",
+    "Grand Theft Auto V: Premium Edition",
+    "Borderlands 3 Next Level Bundle",
+    "Borderlands: The Handsome Collection",
+    "Just Cause 3",
+    "Just Cause 4: Reloaded",
+    "MONSTER HUNTER: WORLD™",
+    "Monster Hunter Rise",
+    "World War Z",
+    "World War Z: Aftermath",
+    "Persona 5 Royal",
+    "Hi-Fi RUSH",
+    "JoJo's Bizarre Adventure: All-Star Battle R",
+    "RIDE 5",
+    "Marvel vs. Capcom: Infinite - Standard Edition",
+    "Captain Tsubasa: Rise of New Champions",
+    "MY HERO ACADEMIA: All’s Justice",
+    "ONE PIECE: PIRATE WARRIORS 4",
+    "Watch Dogs",
+    "WATCH_DOGS™ COMPLETE EDITION",
+    "Watch Dogs 1 + Watch Dogs 2 Standard Editions",
+    "TEKKEN 8 Advanced Edition",
+    "UFC 6",
+    "Fallout 4: Game of the Year Edition",
+    "Need for Speed™ Unbound Palace Edition",
+    "Battlefield™ 1 Revolution",
+    "Overcooked! 2 - Gourmet Edition",
+    "Crash Bandicoot™ - Quadrilogy Bundle",
+    "Devil May Cry 5 Deluxe + Vergil",
+    "Batman™: Arkham Knight",
+    "Mafia II: Definitive Edition",
+    "Mafia: Edición Definitiva",
+    "Jurassic World Evolution Deluxe Edition",
+    "Jurassic World Evolution 2: Dominion Bundle",
+    "Blasphemous",
+    "Diablo III: Eternal Collection",
+    "FAR CRY 4 + FAR CRY PRIMAL BUNDLE",
+    "Dishonored® Definitive Edition",
+    "Dishonored 2",
+    "God of war",
+    "Manhunt",
+    "Max Payne®",
+    "Sniper Elite 4",
+    "Resident Evil",
+    "Resident Evil 4 (2005)",
+    "RESIDENT EVIL 5",
+    "Resident Evil Code: Veronica X",
+    "RESIDENT EVIL REVELATIONS",
+    "Resident Evil Revelations 2 Deluxe Edition",
+    "SONIC SUPERSTARS - Edición digital Deluxe en colaboración con LEGO®",
+    "SONIC X SHADOW GENERATIONS Digital Deluxe Edition",
+    "Subnautica",
+    "Castle Crashers Remastered",
+    "Spyro™ Reignited Trilogy",
+    "Alien: Isolation - THE COLLECTION",
+    "The Walking Dead: The Telltale Definitive Series"
 ];
 
-// Mapa maestro de portadas oficiales verificadas y nombres corregidos (380 juegos)
+// Mapa maestro de portadas oficiales verificadas y nombres corregidos
 const MASTER_COVER_OVERRIDES = {
     "id:1": "fc 27sta.avif",
     "ea sports fc 27": "fc 27sta.avif",
@@ -9867,8 +8489,151 @@ const MASTER_COVER_OVERRIDES = {
     "id:467": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361510/header.jpg",
     "teenage mutant ninja turtles shredder s revenge": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361510/header.jpg",
     "id:1000": "gta6-rockstar-official.jpg",
-    "grand theft auto vi": "gta6-rockstar-official.jpg"
+    "grand theft auto vi": "gta6-rockstar-official.jpg",
+    "assassin s creed black flag resynced": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg",
+    "id:468": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg",
+    "assassin s creed shadows": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
+    "id:469": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
+    "assassin s creed mirage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg",
+    "id:470": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg",
+    "assassin s creed origins gold edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
+    "id:471": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
+    "assassin s creed iii remastered": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/911400/header.jpg",
+    "id:472": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/911400/header.jpg",
+    "assassin s creed triple pack black flag unity syndicate": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg",
+    "id:473": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg",
+    "alan wake 2 deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/c3daf3037feb797d9e71b81618e3b5ff3ff1f9609db5a4a2.png",
+    "id:474": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/c3daf3037feb797d9e71b81618e3b5ff3ff1f9609db5a4a2.png",
+    "control resonant": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg",
+    "id:475": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg",
+    "crash bandicoot bundle n sane trilogy ctr nitro fueled": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731490/header.jpg",
+    "id:476": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731490/header.jpg",
+    "crash team racing nitro fueled spyro game bundle": "https://image.api.playstation.com/cdn/UP0002/CUSA13795_00/NArMrNBkoQP6JFiyxllNL4F3YzEj52qQ.png",
+    "id:477": "https://image.api.playstation.com/cdn/UP0002/CUSA13795_00/NArMrNBkoQP6JFiyxllNL4F3YzEj52qQ.png",
+    "doom the dark ages": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg",
+    "id:478": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg",
+    "dragon ball fighterz fighterz edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
+    "id:479": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
+    "dragon ball xenoverse time travel edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323470/header.jpg",
+    "id:480": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323470/header.jpg",
+    "ea star wars triple bundle": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172380/header.jpg",
+    "id:481": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172380/header.jpg",
+    "far cry 3 classic edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/3848aafeb6e5cff40cbf6210c34413f3034150da/header.jpg",
+    "id:482": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/3848aafeb6e5cff40cbf6210c34413f3034150da/header.jpg",
+    "far cry new dawn deluxe edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg",
+    "id:483": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg",
+    "five nights at freddy s security breach": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/747660/header.jpg",
+    "id:484": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/747660/header.jpg",
+    "kingdom hearts all in one package": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg",
+    "id:485": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg",
+    "lego harry potter collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg",
+    "id:486": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg",
+    "lego marvel collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/header.jpg",
+    "id:487": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/header.jpg",
+    "marvel s guardians of the galaxy": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg",
+    "id:488": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg",
+    "metal gear solid master collection vol 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3859630/31d5f5ef4a143bf915429e307f37cab6e2939678/header.jpg",
+    "id:489": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3859630/31d5f5ef4a143bf915429e307f37cab6e2939678/header.jpg",
+    "nba 2k27": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg",
+    "id:490": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg",
+    "need for speed hot pursuit remastered": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328660/header.jpg",
+    "id:491": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328660/header.jpg",
+    "overcooked all you can eat": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg",
+    "id:492": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg",
+    "plants vs zombies garden warfare 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922560/header.jpg",
+    "id:493": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1922560/header.jpg",
+    "plants vs zombies replanted": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg",
+    "id:494": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3654560/2a3015b525e5d4da6d2c1a517d0a8c1504b1eee8/header.jpg",
+    "red dead redemption": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
+    "id:495": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
+    "resident evil triple pack": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg",
+    "id:496": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg",
+    "sonic frontiers": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237320/header.jpg",
+    "id:497": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237320/header.jpg",
+    "sonic mania": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584400/header.jpg",
+    "id:498": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584400/header.jpg",
+    "sonic racing crossworlds": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg",
+    "id:499": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg",
+    "star wars jedi bundle edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg",
+    "id:500": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg",
+    "tony hawk s pro skater 1 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395210/header.jpg",
+    "id:501": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2395210/header.jpg",
+    "warhammer 40 000 space marine 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+    "id:502": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+    "ace combat 8 wings of theve": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg",
+    "id:503": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg",
+    "battlefield 2042": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg",
+    "id:504": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1517290/header.jpg",
+    "burnout paradise remastered": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238080/header.jpg",
+    "id:505": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238080/header.jpg",
+    "clive barker s hellraiser revival": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg",
+    "id:506": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg",
+    "crimson desert enhanced": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
+    "id:507": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
+    "crysis remastered trilogy": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715130/0c28c46e93f734d31b035e13057472b51b377936/header.jpg",
+    "id:508": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715130/0c28c46e93f734d31b035e13057472b51b377936/header.jpg",
+    "demon slayer kimetsu no yaiba the hinokami chronicles": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/header.jpg",
+    "id:509": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/header.jpg",
+    "demon slayer kimetsu no yaiba the hinokami chronicles 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928600/f8a7d046233fb84b20fc546c98b8e2d3f3439033/header.jpg",
+    "id:510": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928600/f8a7d046233fb84b20fc546c98b8e2d3f3439033/header.jpg",
+    "devil may cry hd collection 4se bundle": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631510/header.jpg",
+    "id:511": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/631510/header.jpg",
+    "final fantasy vii remake digital deluxe edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
+    "id:512": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
+    "gears of war reloaded": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523720/2ba5d8203b18c38fb2d10b14e92a285a850f08ab/header.jpg",
+    "id:513": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523720/2ba5d8203b18c38fb2d10b14e92a285a850f08ab/header.jpg",
+    "god of war sons of sparta": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
+    "id:514": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
+    "gran turismo 7 25th anniversary digital deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
+    "id:515": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
+    "halo campaign evolved": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg",
+    "id:516": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg",
+    "kingdom hearts iii": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg",
+    "id:517": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552450/header.jpg",
+    "l a noire": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/header.jpg",
+    "id:518": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/110800/header.jpg",
+    "marvel tokon fighting souls": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg",
+    "id:519": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg",
+    "mass effect legendary edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "id:520": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
+    "motogp 26": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875050/b53a48a0eb23496725d62cd610096ce95a8491f1/header.jpg",
+    "id:521": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875050/b53a48a0eb23496725d62cd610096ce95a8491f1/header.jpg",
+    "naruto to boruto shinobi striker": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/2a6041c742160157ba2c3d83ee10ddd2be63c3bd/header_alt_assets_3.jpg",
+    "id:522": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/2a6041c742160157ba2c3d83ee10ddd2be63c3bd/header_alt_assets_3.jpg",
+    "ninja gaiden 2 black": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/header.jpg",
+    "id:523": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/header.jpg",
+    "ninja gaiden 4": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/header.jpg",
+    "id:524": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/header.jpg",
+    "ninja gaiden master collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580780/header.jpg",
+    "id:525": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580780/header.jpg",
+    "nioh 3": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg",
+    "id:526": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg",
+    "palworld": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg",
+    "id:527": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg",
+    "persona 3 reload": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+    "id:528": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+    "saros": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/78549217df5077bea107700e077d04be6a9a4b0dfbcd821a.png",
+    "id:529": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/78549217df5077bea107700e077d04be6a9a4b0dfbcd821a.png",
+    "sekiro shadows die twice game of the year edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "id:530": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg",
+    "silent hill 2 silent hill f standard dual pack": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "id:531": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "split fiction": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+    "id:532": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+    "star wars outlaws": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg",
+    "id:533": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg",
+    "stellar blade edicion completa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg",
+    "id:534": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg",
+    "the first berserker khazan": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg",
+    "id:535": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg",
+    "tom clancy s ghost recon breakpoint": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231380/3e05f31b9aa9fd29b9709f035e73761a908e9fbe/header.jpg",
+    "id:536": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231380/3e05f31b9aa9fd29b9709f035e73761a908e9fbe/header.jpg",
+    "wo long fallen dynasty": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448440/header.jpg",
+    "id:537": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448440/header.jpg",
+    "wolfenstein ii the new colossus": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg",
+    "id:538": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg"
 };
+
 const MASTER_TITLE_OVERRIDES = {
     "id:60": "Until Dawn",
     "until dawn version 2015 ps4": "Until Dawn",
@@ -9980,10 +8745,819 @@ const MASTER_TITLE_OVERRIDES = {
     "assassin s creed odyssey gold edition espanol": "Assassin's Creed® Odyssey - Gold Edition"
 };
 
+// Mapa de precios y ediciones actualizados (Lista Black Friday 2 - Primaria precio lista / Secundaria 72%)
+const BF2_PRICE_AND_EDITION_OVERRIDES = {
+    "007 first light deluxe edition": {
+        "price_primary": 34874,
+        "price_secondary": 25100,
+        "price_primary_ps4": 34874,
+        "price_secondary_ps4": 25100
+    },
+    "assassin s creed odyssey gold edition": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "price_primary_ps4": 25546,
+        "price_secondary_ps4": 18400
+    },
+    "assassin s creed syndicate": {
+        "price_primary": 17066,
+        "price_secondary": 12300,
+        "price_primary_ps4": 17066,
+        "price_secondary_ps4": 12300
+    },
+    "assetto corsa competizione": {
+        "price_primary": 6996,
+        "price_secondary": 5000,
+        "price_primary_ps4": 6996,
+        "price_secondary_ps4": 5000
+    },
+    "assetto corsa": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "a way out": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900,
+        "availability": "disponible"
+    },
+    "batman arkham collection": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900
+    },
+    "battlefield 4 premium edition": {
+        "price_primary": 7314,
+        "price_secondary": 5300,
+        "price_primary_ps4": 7314,
+        "price_secondary_ps4": 5300
+    },
+    "battlefield 1": {
+        "price_primary": 7314,
+        "price_secondary": 5300,
+        "price_primary_ps4": 7314,
+        "price_secondary_ps4": 5300
+    },
+    "battlefield 6": {
+        "price_primary": 25122,
+        "price_secondary": 18100,
+        "price_primary_ps4": 25122,
+        "price_secondary_ps4": 18100
+    },
+    "battlefield v definitive edition": {
+        "price_primary": 7314,
+        "price_secondary": 5300,
+        "price_primary_ps4": 7314,
+        "price_secondary_ps4": 5300
+    },
+    "borderlands 3 ultimate edition": {
+        "price_primary": 4558,
+        "price_secondary": 3300,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 4558,
+                "priceSecondary": 3300
+            },
+            {
+                "key": "super_deluxe",
+                "name": "Super Deluxe Edition",
+                "pricePrimary": 14310,
+                "priceSecondary": 10300
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "borderlands 4": {
+        "price_primary": 34874,
+        "price_secondary": 25100,
+        "price_primary_ps4": 34874,
+        "price_secondary_ps4": 25100
+    },
+    "call of duty black ops 3 con zombis": {
+        "price_primary": 36676,
+        "price_secondary": 26400,
+        "price_primary_ps4": 36676,
+        "price_secondary_ps4": 26400
+    },
+    "captain tsubasa rise of new champions ultimate edition": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "cyberpunk 2077": {
+        "price_primary": 19000,
+        "price_secondary": 10000,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 19000,
+                "priceSecondary": 10000
+            },
+            {
+                "key": "ultimate_ps5",
+                "name": "Ultimate Edition (PS5)",
+                "pricePrimary": 37206,
+                "priceSecondary": 26800
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "dragon ball sparking zero": {
+        "price_primary": 29892,
+        "price_secondary": 21500,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            },
+            {
+                "key": "legendaria",
+                "name": "Edición Legendaria",
+                "pricePrimary": 77380,
+                "priceSecondary": 55700
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "far cry primal": {
+        "price_primary": 10706,
+        "price_secondary": 7700,
+        "price_primary_ps4": 10706,
+        "price_secondary_ps4": 7700
+    },
+    "far cry 5": {
+        "price_primary": 15688,
+        "price_secondary": 11300,
+        "price_primary_ps4": 15688,
+        "price_secondary_ps4": 11300
+    },
+    "far cry 6 gold edition": {
+        "price_primary": 11130,
+        "price_secondary": 8000,
+        "price_primary_ps4": 11130,
+        "price_secondary_ps4": 8000
+    },
+    "forza horizon 5 edicion deluxe": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 39220,
+                "priceSecondary": 28200
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "grand theft auto the trilogy definitive edition": {
+        "price_primary": 20670,
+        "price_secondary": 14900,
+        "price_primary_ps4": 20670,
+        "price_secondary_ps4": 14900
+    },
+    "it takes two": {
+        "price_primary": 10070,
+        "price_secondary": 7300,
+        "price_primary_ps4": 10070,
+        "price_secondary_ps4": 7300,
+        "availability": "disponible"
+    },
+    "kingdom come deliverance royal edition": {
+        "price_primary": 6784,
+        "price_secondary": 4900,
+        "price_primary_ps4": 6784,
+        "price_secondary_ps4": 4900
+    },
+    "kingdom come deliverance ii royal edition": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "saga_bundle",
+                "name": "Saga Bundle",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "lego batman el legado del caballero de la noche": {
+        "price_primary": 48442,
+        "price_secondary": 34900,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 48442,
+                "priceSecondary": 34900
+            },
+            {
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 62646,
+                "priceSecondary": 45100
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "lego dc super villains": {
+        "price_primary": 9646,
+        "price_secondary": 6900,
+        "price_primary_ps4": 9646,
+        "price_secondary_ps4": 6900
+    },
+    "lego star wars the skywalker saga deluxe edition": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8162,
+                "priceSecondary": 5900
+            },
+            {
+                "key": "galactic",
+                "name": "Galactic Edition",
+                "pricePrimary": 10070,
+                "priceSecondary": 7300
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "mafia the old country definitive edition": {
+        "price_primary": 29892,
+        "price_secondary": 21500,
+        "price_primary_ps4": 29892,
+        "price_secondary_ps4": 21500,
+        "availability": "disponible"
+    },
+    "marvel s wolverine digital deluxe edition": {
+        "price_primary": 48442,
+        "price_secondary": 34900,
+        "price_primary_ps4": 48442,
+        "price_secondary_ps4": 34900
+    },
+    "metro saga bundle": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900
+    },
+    "middle earth shadow of war definitive edition": {
+        "price_primary": 7314,
+        "price_secondary": 5300,
+        "price_primary_ps4": 7314,
+        "price_secondary_ps4": 5300
+    },
+    "naruto shippuden ultimate ninja storm trilogy": {
+        "price_primary": 16112,
+        "price_secondary": 11600,
+        "price_primary_ps4": 16112,
+        "price_secondary_ps4": 11600
+    },
+    "need for speed deluxe edition": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900
+    },
+    "need for speed heat": {
+        "price_primary": 9116,
+        "price_secondary": 6600,
+        "price_primary_ps4": 9116,
+        "price_secondary_ps4": 6600
+    },
+    "need for speed payback": {
+        "price_primary": 10176,
+        "price_secondary": 7300,
+        "price_primary_ps4": 10176,
+        "price_secondary_ps4": 7300
+    },
+    "need for speed rivals complete edition": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900
+    },
+    "need for speed unbound": {
+        "price_primary": 9116,
+        "price_secondary": 6600,
+        "price_primary_ps4": 9116,
+        "price_secondary_ps4": 6600
+    },
+    "plants vs zombies battle for neighborville": {
+        "price_primary": 11024,
+        "price_secondary": 7900,
+        "price_primary_ps4": 11024,
+        "price_secondary_ps4": 7900
+    },
+    "resident evil raccoon city edition": {
+        "price_primary": 14310,
+        "price_secondary": 10300,
+        "price_primary_ps4": 14310,
+        "price_secondary_ps4": 10300,
+        "availability": "disponible"
+    },
+    "ready or not digital deluxe edition": {
+        "price_primary": 34874,
+        "price_secondary": 25100,
+        "price_primary_ps4": 34874,
+        "price_secondary_ps4": 25100
+    },
+    "red dead redemption 2": {
+        "price_primary": 17066,
+        "price_secondary": 12300,
+        "price_primary_ps4": 17066,
+        "price_secondary_ps4": 12300
+    },
+    "resident evil 4 remake": {
+        "price_primary": 17066,
+        "price_secondary": 12300,
+        "price_primary_ps4": 17066,
+        "price_secondary_ps4": 12300,
+        "availability": "disponible"
+    },
+    "resident evil 7 biohazard": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "resident evil 7 gold edition village gold edition": {
+        "price_primary": 17066,
+        "price_secondary": 12300,
+        "price_primary_ps4": 17066,
+        "price_secondary_ps4": 12300
+    },
+    "star wars jedi fallen order deluxe edition": {
+        "price_primary": 10070,
+        "price_secondary": 7300,
+        "price_primary_ps4": 10070,
+        "price_secondary_ps4": 7300
+    },
+    "star wars jedi survivor deluxe edition": {
+        "price_primary": 12932,
+        "price_secondary": 9300,
+        "price_primary_ps4": 14734,
+        "price_secondary_ps4": 10600
+    },
+    "tekken 7 originals edition": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 11872,
+                "priceSecondary": 8500
+            },
+            {
+                "key": "definitive",
+                "name": "Definitive Edition",
+                "pricePrimary": 20670,
+                "priceSecondary": 14900
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "tekken 8 season 2 deluxe edition": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "season2_ultimate",
+                "name": "Season 2 Ultimate Edition",
+                "pricePrimary": 62646,
+                "priceSecondary": 45100
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "the crew motorfest deluxe edition": {
+        "price_primary": 14310,
+        "price_secondary": 10300,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "the crew 2 special edition": {
+        "price_primary": 11024,
+        "price_secondary": 7900,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 11024,
+                "priceSecondary": 7900
+            },
+            {
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 17066,
+                "priceSecondary": 12300
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "the witcher 3 wild hunt remastered": {
+        "price_primary": 20670,
+        "price_secondary": 14900,
+        "price_primary_ps4": 20670,
+        "price_secondary_ps4": 14900
+    },
+    "arc raiders": {
+        "price_primary": 20670,
+        "price_secondary": 14900,
+        "price_primary_ps4": 20670,
+        "price_secondary_ps4": 14900
+    },
+    "atomic heart gold edition": {
+        "price_primary": 19398,
+        "price_secondary": 14000,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 19398,
+                "priceSecondary": 14000
+            },
+            {
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 34874,
+                "priceSecondary": 25100
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "avatar frontiers of pandora edicion desde las cenizas": {
+        "price_primary": 17066,
+        "price_secondary": 12300,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 17066,
+                "priceSecondary": 12300
+            },
+            {
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "back 4 blood edicion ultimate": {
+        "price_primary": 6148,
+        "price_secondary": 4400,
+        "price_primary_ps4": 6148,
+        "price_secondary_ps4": 4400
+    },
+    "clair obscur expedition 33": {
+        "price_primary": 39220,
+        "price_secondary": 28200,
+        "price_primary_ps4": 39220,
+        "price_secondary_ps4": 28200
+    },
+    "dead space digital deluxe edition": {
+        "price_primary": 9116,
+        "price_secondary": 6600,
+        "price_primary_ps4": 9116,
+        "price_secondary_ps4": 6600
+    },
+    "dying light 2 stay human digital extras edition": {
+        "price_primary": 14310,
+        "price_secondary": 10300,
+        "price_primary_ps4": 14310,
+        "price_secondary_ps4": 10300
+    },
+    "dying light essentials edition": {
+        "price_primary": 9646,
+        "price_secondary": 6900,
+        "price_primary_ps4": 9646,
+        "price_secondary_ps4": 6900
+    },
+    "dying light the beast deluxe edition": {
+        "price_primary": 29892,
+        "price_secondary": 21500,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            },
+            {
+                "key": "rl_definitive",
+                "name": "RL Definitive Edition",
+                "pricePrimary": 44096,
+                "priceSecondary": 31700
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "final fantasy vii rebirth": {
+        "price_primary": 12932,
+        "price_secondary": 9300,
+        "price_primary_ps4": 12932,
+        "price_secondary_ps4": 9300
+    },
+    "final fantasy xvi complete edition": {
+        "price_primary": 20670,
+        "price_secondary": 14900,
+        "price_primary_ps4": 20670,
+        "price_secondary_ps4": 14900
+    },
+    "indiana jones and the great circle premium edition": {
+        "price_primary": 43672,
+        "price_secondary": 31400,
+        "price_primary_ps4": 43672,
+        "price_secondary_ps4": 31400
+    },
+    "jurassic world evolution 2": {
+        "price_primary": 16112,
+        "price_secondary": 11600,
+        "price_primary_ps4": 16112,
+        "price_secondary_ps4": 11600
+    },
+    "jurassic world evolution 3": {
+        "price_primary": 44096,
+        "price_secondary": 31700,
+        "price_primary_ps4": 44096,
+        "price_secondary_ps4": 31700
+    },
+    "lies of p overture bundle": {
+        "price_primary": 29892,
+        "price_secondary": 21500,
+        "price_primary_ps4": 29892,
+        "price_secondary_ps4": 21500
+    },
+    "little nightmares enhanced edition": {
+        "price_primary": 9646,
+        "price_secondary": 6900,
+        "price_primary_ps4": 9646,
+        "price_secondary_ps4": 6900
+    },
+    "little nightmares ii": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "metro exodus gold edition": {
+        "price_primary": 5406,
+        "price_secondary": 3900,
+        "price_primary_ps4": 5406,
+        "price_secondary_ps4": 3900
+    },
+    "monster hunter rise sunbreak": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "rise_deluxe",
+                "name": "Rise Deluxe Edition",
+                "pricePrimary": 11872,
+                "priceSecondary": 8500
+            },
+            {
+                "key": "sunbreak_deluxe",
+                "name": "Rise + Sunbreak Deluxe",
+                "pricePrimary": 19398,
+                "priceSecondary": 14000
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
+    },
+    "monster hunter world iceborne master edition": {
+        "price_primary": 18020,
+        "price_secondary": 13000,
+        "price_primary_ps4": 18020,
+        "price_secondary_ps4": 13000
+    },
+    "robocop rogue city alex murphy edition": {
+        "price_primary": 6360,
+        "price_secondary": 4600,
+        "price_primary_ps4": 6360,
+        "price_secondary_ps4": 4600
+    },
+    "sifu deluxe edition": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "star wars battlefront 2": {
+        "price_primary": 11872,
+        "price_secondary": 8500,
+        "price_primary_ps4": 11872,
+        "price_secondary_ps4": 8500
+    },
+    "the quarry deluxe edition": {
+        "price_primary": 9116,
+        "price_secondary": 6600,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900
+    },
+    "titanfall 2 standard edition": {
+        "price_primary": 8162,
+        "price_secondary": 5900,
+        "price_primary_ps4": 8162,
+        "price_secondary_ps4": 5900
+    },
+    "ufc 6 ultimate edition": {
+        "price_primary": 43672,
+        "price_secondary": 31400,
+        "price_primary_ps4": 43672,
+        "price_secondary_ps4": 31400
+    },
+    "undisputed championship edition": {
+        "price_primary": 20670,
+        "price_secondary": 14900,
+        "price_primary_ps4": 20670,
+        "price_secondary_ps4": 14900
+    },
+    "watch dogs legion deluxe edition": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "price_primary_ps4": 25546,
+        "price_secondary_ps4": 18400
+    },
+    "assassin s creed mirage": {
+        "price_primary": 17066,
+        "price_secondary": 12300,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 17066,
+                "priceSecondary": 12300
+            },
+            {
+                "key": "master_assassin",
+                "name": "Master Assassin Edition",
+                "pricePrimary": 28726,
+                "priceSecondary": 20700
+            }
+        ]
+    },
+    "doom the dark ages": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 34874,
+                "priceSecondary": 25100
+            }
+        ]
+    },
+    "demon slayer kimetsu no yaiba the hinokami chronicles": {
+        "price_primary": 20670,
+        "price_secondary": 14900,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 20670,
+                "priceSecondary": 14900
+            },
+            {
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            }
+        ]
+    },
+    "demon slayer kimetsu no yaiba the hinokami chronicles 2": {
+        "price_primary": 25546,
+        "price_secondary": 18400,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25546,
+                "priceSecondary": 18400
+            },
+            {
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            }
+        ]
+    },
+    "halo campaign evolved": {
+        "price_primary": 29892,
+        "price_secondary": 21500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29892,
+                "priceSecondary": 21500
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 43672,
+                "priceSecondary": 31400
+            }
+        ]
+    }
+};
+
 if (typeof window !== 'undefined') {
     window.RETIRED_CATALOG_TITLES = RETIRED_CATALOG_TITLES;
     window.MASTER_COVER_OVERRIDES = MASTER_COVER_OVERRIDES;
     window.MASTER_TITLE_OVERRIDES = MASTER_TITLE_OVERRIDES;
+    window.BF2_PRICE_AND_EDITION_OVERRIDES = BF2_PRICE_AND_EDITION_OVERRIDES;
 }
 
 // Configuración general de la tienda

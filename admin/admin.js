@@ -851,13 +851,17 @@ async function loadGames() {
                     if (deletedNormSetGlobal.has(fNk)) return;
                     const ov = getUpdatedPriceForGame(feat);
                     if (ov && (ov.deleted === true || ov.is_offer === false)) return;
-                    const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk && (c.editionKey || '') === (feat.editionKey || ''));
+                    const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk);
                     if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat });
                 });
             }
+            const seenShowcaseKeys = new Set();
             OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(c => {
+                if (!c || !c.title) return false;
                 const nk = normalizeCatalogKey(c.title);
                 if (deletedNormSetGlobal.has(nk)) return false;
+                if (seenShowcaseKeys.has(nk)) return false;
+                seenShowcaseKeys.add(nk);
                 return true;
             });
         }
@@ -2762,19 +2766,14 @@ function renderAdminOffersView() {
         const img = getImageUrl(game.image, game.title);
         const matchingShowcase = Array.isArray(OFERTAS_SHOWCASE_DATA)
             ? OFERTAS_SHOWCASE_DATA.filter(c =>
-                String(c.id) === String(game.id) || (c.title && c.title.toLowerCase().trim() === (game.title || '').toLowerCase().trim())
+                String(c.id) === String(game.id) || (c.title && normalizeCatalogKey(c.title) === normalizeCatalogKey(game.title))
             )
             : [];
         const inCarousel = matchingShowcase.length > 0;
-        const eds = getGameEditionsList(game);
-        const carouselEditionsBadges = matchingShowcase
-            .map(c => c.editionName)
-            .filter(Boolean);
-        const editionBadgesHtml = carouselEditionsBadges.length > 0
-            ? carouselEditionsBadges.map(en => `<span style="display:inline-block; background: rgba(192,132,252,0.18); color:#E9D5FF; border:1px solid rgba(192,132,252,0.4); border-radius:4px; padding:1px 6px; font-size:0.7rem; font-weight:700; margin-left:6px;"><i class="fa-solid fa-gem"></i> ${escapeHtml(en)}</span>`).join('')
-            : (eds.length > 0
-                ? `<div style="margin-top:4px; display:flex; flex-wrap:wrap; gap:4px;">${eds.map(e => `<span style="background: rgba(192,132,252,0.12); color:#D8B4FE; border:1px solid rgba(192,132,252,0.3); border-radius:4px; padding:1px 6px; font-size:0.68rem;">${escapeHtml(e.name)}</span>`).join('')}</div>`
-                : '');
+        const activeOfferEditionName = game.offer_edition_name || (matchingShowcase[0] && matchingShowcase[0].editionName) || '';
+        const editionBadgesHtml = activeOfferEditionName
+            ? `<span style="display:inline-block; background: rgba(192,132,252,0.18); color:#E9D5FF; border:1px solid rgba(192,132,252,0.4); border-radius:4px; padding:1px 6px; font-size:0.7rem; font-weight:700; margin-left:6px;"><i class="fa-solid fa-gem"></i> ${escapeHtml(activeOfferEditionName)}</span>`
+            : '';
 
         return `
             <tr>
@@ -2782,8 +2781,7 @@ function renderAdminOffersView() {
                     <img src="${img}" alt="${escapeHtml(game.title)}" class="game-thumb" onerror="this.src='${FALLBACK_IMAGE}'">
                 </td>
                 <td>
-                    <strong style="color: var(--text-white); font-size: 0.95rem;">${escapeHtml(game.title)}</strong>${carouselEditionsBadges.length > 0 ? editionBadgesHtml : ''}
-                    ${carouselEditionsBadges.length === 0 ? editionBadgesHtml : ''}
+                    <strong style="color: var(--text-white); font-size: 0.95rem;">${escapeHtml(game.title)}</strong>${editionBadgesHtml}
                     <div style="font-size: 0.78rem; color: var(--text-dim); margin-top: 3px;">
                         ${(game.platforms || []).join(' / ')} • ${escapeHtml(game.category || 'General')}
                     </div>
@@ -2866,6 +2864,8 @@ async function addGameToOffers() {
 
     // Actualizar juego en memoria
     game.is_offer = true;
+    game.offer_edition_key = chosenEditionKey || null;
+    game.offer_edition_name = chosenEditionName || null;
     if (newPrice > 0 && !chosenEditionKey) game.price_primary = newPrice;
     game.old_price_primary = oldPrice;
     game.discount = discount || null;
@@ -2880,23 +2880,23 @@ async function addGameToOffers() {
         price_primary: game.price_primary,
         price_secondary: game.price_secondary,
         is_offer: true,
+        offer_edition_key: chosenEditionKey || null,
+        offer_edition_name: chosenEditionName || null,
         old_price_primary: game.old_price_primary,
-        discount: game.discount
+        discount: game.discount,
+        manual_after_bf2: true
     };
     window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
     if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
 
-    // Actualizar Carrusel (respetando ediciones separadas si el juego tiene múltiples ediciones)
+    // Actualizar Carrusel (siempre 1 sola entrada por juego, reemplazando duplicados previos del mismo juego)
     if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
-        const idx = OFERTAS_SHOWCASE_DATA.findIndex(c => {
+        OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(c => {
+            if (!c) return false;
             const sameGame = String(c.id) === String(game.id) ||
                 (c.title && c.title.toLowerCase().trim() === titleKey) ||
                 (c.title && normKeyVal && normalizeCatalogKey(c.title) === normKeyVal);
-            if (!sameGame) return false;
-            if (chosenEditionKey) {
-                return (c.editionKey || '') === chosenEditionKey;
-            }
-            return !c.editionKey;
+            return !sameGame;
         });
 
         if (carouselCheckbox && carouselCheckbox.checked) {
@@ -2918,13 +2918,7 @@ async function addGameToOffers() {
                 tag: "OFERTA DESTACADA"
             };
 
-            if (idx >= 0) {
-                OFERTAS_SHOWCASE_DATA[idx] = showcaseItem;
-            } else {
-                OFERTAS_SHOWCASE_DATA.unshift(showcaseItem);
-            }
-        } else if (idx >= 0) {
-            OFERTAS_SHOWCASE_DATA.splice(idx, 1);
+            OFERTAS_SHOWCASE_DATA.unshift(showcaseItem);
         }
     }
 
@@ -2996,8 +2990,11 @@ async function removeGameFromOffers(gameId) {
         price_primary: game.price_primary,
         price_secondary: game.price_secondary,
         is_offer: false,
+        offer_edition_key: null,
+        offer_edition_name: null,
         old_price_primary: null,
-        discount: null
+        discount: null,
+        manual_after_bf2: true
     };
     if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = nonOfferOverride;
     if (rawKey) window.ADMIN_CUSTOM_PRICES[rawKey] = nonOfferOverride;

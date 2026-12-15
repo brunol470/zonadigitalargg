@@ -39,7 +39,8 @@ function normalizeEditionItem(item, index) {
     const pricePrimary = Number(item.pricePrimary ?? item.price_primary ?? 0) || 0;
     const rawSec = item.priceSecondary ?? item.price_secondary;
     const priceSecondary = (rawSec !== null && rawSec !== undefined && rawSec !== '') ? (Number(rawSec) || 0) : null;
-    return { key, name, pricePrimary, priceSecondary };
+    const image = String(item.image || '').trim();
+    return { key, name, pricePrimary, priceSecondary, image };
 }
 
 function getGameEditionsList(game) {
@@ -844,6 +845,16 @@ async function loadGames() {
             ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
         ]);
         if (Array.isArray(OFERTAS_SHOWCASE_DATA)) {
+            if (Array.isArray(window.FEATURED_NEW_CAROUSEL_OFFERS)) {
+                window.FEATURED_NEW_CAROUSEL_OFFERS.slice().reverse().forEach(feat => {
+                    const fNk = normalizeCatalogKey(feat.title);
+                    if (deletedNormSetGlobal.has(fNk)) return;
+                    const ov = getUpdatedPriceForGame(feat);
+                    if (ov && (ov.deleted === true || ov.is_offer === false)) return;
+                    const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk && (c.editionKey || '') === (feat.editionKey || ''));
+                    if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat });
+                });
+            }
             OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(c => {
                 const nk = normalizeCatalogKey(c.title);
                 if (deletedNormSetGlobal.has(nk)) return false;
@@ -1433,15 +1444,18 @@ function syncModalEditionsFromInputs() {
         const nameInput = row.querySelector('.ed-name-input');
         const primInput = row.querySelector('.ed-prim-input');
         const secInput = row.querySelector('.ed-sec-input');
+        const imgInput = row.querySelector('.ed-img-input');
         const name = (nameInput ? nameInput.value : '').trim();
         const key = row.getAttribute('data-ed-key') || ('ed_' + idx + '_' + name.toLowerCase().replace(/[^a-z0-9]+/g, '_'));
         const primVal = primInput && primInput.value !== '' ? Number(primInput.value) : '';
         const secVal = secInput && secInput.value !== '' ? Number(secInput.value) : '';
+        const imgVal = imgInput ? imgInput.value.trim() : '';
         return {
             key,
             name,
             pricePrimary: primVal,
-            priceSecondary: secVal
+            priceSecondary: secVal,
+            image: imgVal
         };
     });
     return currentModalEditions;
@@ -1453,29 +1467,39 @@ function renderAdminEditionRows() {
 
     if (!Array.isArray(currentModalEditions) || currentModalEditions.length === 0) {
         currentModalEditions = [
-            { key: 'standard', name: 'Standard Edition', pricePrimary: '', priceSecondary: '' },
-            { key: 'deluxe', name: 'Deluxe Edition', pricePrimary: '', priceSecondary: '' }
+            { key: 'standard', name: 'Standard Edition', pricePrimary: '', priceSecondary: '', image: '' },
+            { key: 'deluxe', name: 'Deluxe Edition', pricePrimary: '', priceSecondary: '', image: '' }
         ];
     }
 
     container.innerHTML = currentModalEditions.map((ed, idx) => `
-        <div class="admin-edition-row" data-ed-key="${escapeHtml(ed.key || ('ed_' + idx))}" style="display: grid; grid-template-columns: 1.4fr 1fr 1fr auto; gap: 8px; align-items: end; background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 10px;">
-            <div>
-                <label class="form-label" style="font-size: 0.74rem; margin-bottom: 4px; color: var(--color-primary);">Nombre de la Edición #${idx + 1}</label>
-                <input type="text" class="form-control ed-name-input" value="${escapeHtml(ed.name || '')}" placeholder="Ej: Standard Edition, Deluxe Edition..." style="padding: 8px 10px; font-size: 0.85rem;">
+        <div class="admin-edition-row" data-ed-key="${escapeHtml(ed.key || ('ed_' + idx))}" style="display: flex; flex-direction: column; gap: 8px; background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 10px;">
+            <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr auto; gap: 8px; align-items: end;">
+                <div>
+                    <label class="form-label" style="font-size: 0.74rem; margin-bottom: 4px; color: var(--color-primary);">Nombre de la Edición #${idx + 1}</label>
+                    <input type="text" class="form-control ed-name-input" value="${escapeHtml(ed.name || '')}" placeholder="Ej: Standard Edition, Deluxe Edition..." style="padding: 8px 10px; font-size: 0.85rem;">
+                </div>
+                <div>
+                    <label class="form-label" style="font-size: 0.74rem; margin-bottom: 4px;">Primaria ($)</label>
+                    <input type="number" class="form-control ed-prim-input" value="${ed.pricePrimary !== null && ed.pricePrimary !== undefined && ed.pricePrimary !== '' ? ed.pricePrimary : ''}" placeholder="Ej: 45000" min="0" style="padding: 8px 10px; font-size: 0.85rem;">
+                </div>
+                <div>
+                    <label class="form-label" style="font-size: 0.74rem; margin-bottom: 4px;">Secundaria ($)</label>
+                    <input type="number" class="form-control ed-sec-input" value="${ed.priceSecondary !== null && ed.priceSecondary !== undefined && ed.priceSecondary !== '' ? ed.priceSecondary : ''}" placeholder="Ej: 31500" min="0" style="padding: 8px 10px; font-size: 0.85rem;">
+                </div>
+                <div>
+                    <button type="button" class="btn-action-icon delete" onclick="removeAdminEditionRow(${idx})" title="Quitar esta edición" style="height: 36px; width: 36px;">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </div>
             </div>
-            <div>
-                <label class="form-label" style="font-size: 0.74rem; margin-bottom: 4px;">Primaria ($)</label>
-                <input type="number" class="form-control ed-prim-input" value="${ed.pricePrimary !== null && ed.pricePrimary !== undefined && ed.pricePrimary !== '' ? ed.pricePrimary : ''}" placeholder="Ej: 45000" min="0" style="padding: 8px 10px; font-size: 0.85rem;">
-            </div>
-            <div>
-                <label class="form-label" style="font-size: 0.74rem; margin-bottom: 4px;">Secundaria ($)</label>
-                <input type="number" class="form-control ed-sec-input" value="${ed.priceSecondary !== null && ed.priceSecondary !== undefined && ed.priceSecondary !== '' ? ed.priceSecondary : ''}" placeholder="Ej: 31500" min="0" style="padding: 8px 10px; font-size: 0.85rem;">
-            </div>
-            <div>
-                <button type="button" class="btn-action-icon delete" onclick="removeAdminEditionRow(${idx})" title="Quitar esta edición" style="height: 36px; width: 36px;">
-                    <i class="fa-solid fa-trash"></i>
-                </button>
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <div style="flex: 1;">
+                    <label class="form-label" style="font-size: 0.72rem; margin-bottom: 3px; color: var(--text-dim);"><i class="fa-regular fa-image"></i> Portada propia de esta edición (opcional — si queda vacío usa la portada general)</label>
+                    <input type="text" class="form-control ed-img-input" value="${escapeHtml(ed.image || '')}" placeholder="Pegá la URL oficial de la portada de esta edición..." style="padding: 6px 10px; font-size: 0.8rem;"
+                        oninput="const p = this.closest('.admin-edition-row').querySelector('.ed-img-preview'); if (p) { p.src = this.value.trim() || '${FALLBACK_IMAGE}'; p.style.display = this.value.trim() ? 'block' : 'none'; }">
+                </div>
+                <img class="ed-img-preview" src="${ed.image ? escapeHtml(getImageUrl(ed.image, ed.name)) : FALLBACK_IMAGE}" alt="" style="width: 56px; height: 36px; object-fit: cover; border-radius: 6px; border: 1px solid rgba(255,255,255,0.15); display: ${ed.image ? 'block' : 'none'}; margin-top: 16px;" onerror="this.style.display='none'">
             </div>
         </div>
     `).join('');
@@ -2446,30 +2470,214 @@ function switchAdminSection(tabName) {
  * ==========================================================================
  */
 
-function populateOfferGameSelect() {
+function populateOfferGameSelect(filterTerm = '') {
     const select = document.getElementById('adminOfferSelectGame');
     if (!select) return;
 
     const currentVal = select.value;
+    const normFilter = normalizeCatalogKey(filterTerm || '');
     select.innerHTML = '<option value="">-- Seleccioná un juego del catálogo --</option>';
 
-    // Ordenar juegos alfabéticamente
+    // Ordenar juegos alfabéticamente y filtrar si hay búsqueda manual
     const sorted = [...allGames]
-        .filter(g => g.title && !g.title.startsWith('__'))
+        .filter(g => {
+            if (!g.title || g.title.startsWith('__')) return false;
+            if (!normFilter) return true;
+            const tNorm = normalizeCatalogKey(g.title);
+            const eds = getGameEditionsList(g);
+            const edMatch = eds.some(ed => normalizeCatalogKey(ed.name).includes(normFilter));
+            return tNorm.includes(normFilter) || edMatch;
+        })
         .sort((a, b) => (a.title || '').localeCompare(b.title || ''));
 
     sorted.forEach(g => {
         const opt = document.createElement('option');
         opt.value = g.id;
+        const eds = getGameEditionsList(g);
+        const edsHint = eds.length > 0 ? ` [${eds.map(e => e.name).join(' / ')}]` : '';
         const offerTag = g.is_offer ? ' 🔥 (En Oferta)' : '';
-        opt.textContent = `${g.title}${offerTag}`;
+        opt.textContent = `${g.title}${edsHint}${offerTag}`;
         select.appendChild(opt);
     });
 
-    if (currentVal) select.value = currentVal;
+    if (currentVal && sorted.some(g => String(g.id) === String(currentVal))) {
+        select.value = currentVal;
+    }
 }
 
-function onAdminSelectGameForOffer() {
+function filterOfferGameSearch() {
+    const input = document.getElementById('adminOfferGameSearch');
+    const resultsBox = document.getElementById('adminOfferSearchResults');
+    const countLabel = document.getElementById('adminOfferSearchCount');
+    const clearBtn = document.getElementById('btnClearOfferSearch');
+    if (!input || !resultsBox) return;
+
+    const rawQuery = (input.value || '').trim();
+    const normQuery = normalizeCatalogKey(rawQuery);
+    if (clearBtn) clearBtn.style.display = rawQuery ? 'block' : 'none';
+
+    populateOfferGameSelect(rawQuery);
+
+    if (!normQuery) {
+        resultsBox.style.display = 'none';
+        resultsBox.innerHTML = '';
+        if (countLabel) countLabel.textContent = `Escribí para filtrar entre ${allGames.length} juegos`;
+        return;
+    }
+
+    const matches = allGames
+        .filter(g => {
+            if (!g.title || g.title.startsWith('__')) return false;
+            const tNorm = normalizeCatalogKey(g.title);
+            const eds = getGameEditionsList(g);
+            const edMatch = eds.some(ed => normalizeCatalogKey(ed.name).includes(normQuery));
+            return tNorm.includes(normQuery) || edMatch;
+        })
+        .sort((a, b) => {
+            const aStarts = normalizeCatalogKey(a.title).startsWith(normQuery) ? 1 : 0;
+            const bStarts = normalizeCatalogKey(b.title).startsWith(normQuery) ? 1 : 0;
+            if (bStarts !== aStarts) return bStarts - aStarts;
+            return (a.title || '').localeCompare(b.title || '');
+        })
+        .slice(0, 25);
+
+    if (countLabel) {
+        countLabel.textContent = matches.length === 0
+            ? 'Sin resultados'
+            : `${matches.length}${matches.length === 25 ? '+' : ''} ${matches.length === 1 ? 'resultado' : 'resultados'}`;
+    }
+
+    if (matches.length === 0) {
+        resultsBox.innerHTML = `<div style="padding: 14px 16px; color: var(--text-dim); font-size: 0.86rem; text-align: center;">No se encontraron juegos que coincidan con "${escapeHtml(rawQuery)}".</div>`;
+        resultsBox.style.display = 'block';
+        return;
+    }
+
+    resultsBox.innerHTML = matches.map(g => {
+        const img = getImageUrl(g.image, g.title);
+        const eds = getGameEditionsList(g);
+        const editionsHtml = eds.length > 0
+            ? `<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;">
+                ${eds.map(ed => `
+                    <button type="button"
+                        onclick="event.stopPropagation(); selectOfferGameFromSearch('${g.id}', '${escapeHtml(ed.key)}')"
+                        style="background: rgba(192, 132, 252, 0.16); border: 1px solid rgba(192, 132, 252, 0.45); color: #E9D5FF; border-radius: 6px; padding: 3px 8px; font-size: 0.74rem; font-weight: 700; cursor: pointer;">
+                        <i class="fa-solid fa-gem" style="font-size: 0.68rem;"></i> ${escapeHtml(ed.name)} ($${Number(ed.pricePrimary || 0).toLocaleString('es-AR')})
+                    </button>
+                `).join('')}
+               </div>`
+            : `<div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 2px;">${(g.platforms || []).join(' / ')} • Primaria $${Number(g.price_primary || 0).toLocaleString('es-AR')}</div>`;
+
+        return `
+            <div onclick="selectOfferGameFromSearch('${g.id}')"
+                style="display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid rgba(255,255,255,0.06); cursor: pointer; transition: background 0.15s;"
+                onmouseover="this.style.background='rgba(255, 94, 0, 0.12)'"
+                onmouseout="this.style.background='transparent'">
+                <img src="${img}" alt="" style="width: 48px; height: 32px; object-fit: cover; border-radius: 6px; flex-shrink: 0;" onerror="this.src='${FALLBACK_IMAGE}'">
+                <div style="flex: 1; min-width: 0;">
+                    <div style="color: #fff; font-weight: 700; font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        ${escapeHtml(g.title)} ${g.is_offer ? '<span style="color:#FF5E00; font-size:0.75rem;">🔥 En oferta</span>' : ''}
+                    </div>
+                    ${editionsHtml}
+                </div>
+            </div>
+        `;
+    }).join('');
+    resultsBox.style.display = 'block';
+}
+
+function clearOfferGameSearch() {
+    const input = document.getElementById('adminOfferGameSearch');
+    const resultsBox = document.getElementById('adminOfferSearchResults');
+    const clearBtn = document.getElementById('btnClearOfferSearch');
+    const countLabel = document.getElementById('adminOfferSearchCount');
+    if (input) input.value = '';
+    if (resultsBox) {
+        resultsBox.style.display = 'none';
+        resultsBox.innerHTML = '';
+    }
+    if (clearBtn) clearBtn.style.display = 'none';
+    if (countLabel) countLabel.textContent = 'Escribí para filtrar al instante';
+    populateOfferGameSelect('');
+}
+
+function selectOfferGameFromSearch(gameId, editionKey = '') {
+    const select = document.getElementById('adminOfferSelectGame');
+    const input = document.getElementById('adminOfferGameSearch');
+    const resultsBox = document.getElementById('adminOfferSearchResults');
+    const clearBtn = document.getElementById('btnClearOfferSearch');
+
+    populateOfferGameSelect('');
+    if (select) select.value = String(gameId);
+
+    const game = allGames.find(g => String(g.id) === String(gameId));
+    if (input && game) input.value = game.title;
+    if (clearBtn) clearBtn.style.display = 'block';
+    if (resultsBox) resultsBox.style.display = 'none';
+
+    onAdminSelectGameForOffer(editionKey);
+}
+
+// Cerrar el desplegable de búsqueda al hacer clic fuera
+document.addEventListener('click', (ev) => {
+    const resultsBox = document.getElementById('adminOfferSearchResults');
+    const searchInput = document.getElementById('adminOfferGameSearch');
+    if (resultsBox && resultsBox.style.display === 'block') {
+        if (!resultsBox.contains(ev.target) && ev.target !== searchInput) {
+            resultsBox.style.display = 'none';
+        }
+    }
+});
+
+function populateOfferEditionSelect(game, preferredEditionKey = '') {
+    const edSelect = document.getElementById('adminOfferSelectEdition');
+    if (!edSelect) return;
+
+    const editions = game ? getGameEditionsList(game) : [];
+    edSelect.innerHTML = '';
+
+    if (editions.length > 0) {
+        editions.forEach(ed => {
+            const opt = document.createElement('option');
+            opt.value = ed.key;
+            opt.dataset.editionName = ed.name;
+            opt.dataset.pricePrimary = ed.pricePrimary || 0;
+            opt.textContent = `${ed.name} ($${Number(ed.pricePrimary || 0).toLocaleString('es-AR')})`;
+            edSelect.appendChild(opt);
+        });
+        if (preferredEditionKey && editions.some(e => e.key === preferredEditionKey)) {
+            edSelect.value = preferredEditionKey;
+        }
+    } else {
+        const opt = document.createElement('option');
+        opt.value = 'standard';
+        opt.dataset.editionName = 'Standard Edition';
+        opt.dataset.pricePrimary = game ? (game.price_primary || 0) : 0;
+        opt.textContent = game ? `Standard Edition ($${Number(game.price_primary || 0).toLocaleString('es-AR')})` : 'Standard Edition / Única';
+        edSelect.appendChild(opt);
+    }
+}
+
+function onAdminSelectOfferEdition() {
+    const select = document.getElementById('adminOfferSelectGame');
+    const edSelect = document.getElementById('adminOfferSelectEdition');
+    if (!select || !select.value || !edSelect) return;
+
+    const game = allGames.find(g => String(g.id) === String(select.value));
+    if (!game) return;
+
+    const selectedOpt = edSelect.options[edSelect.selectedIndex];
+    const edPrice = Number(selectedOpt?.dataset?.pricePrimary) || Number(game.price_primary) || 0;
+
+    const newPriceInput = document.getElementById('adminOfferNewPrice');
+    const oldPriceInput = document.getElementById('adminOfferOldPrice');
+
+    if (oldPriceInput) oldPriceInput.value = edPrice > 0 ? edPrice : '';
+    if (newPriceInput) newPriceInput.value = edPrice > 0 ? Math.round(edPrice * 0.8) : '';
+    calculateOfferDiscount();
+}
+
+function onAdminSelectGameForOffer(preferredEditionKey = '') {
     const select = document.getElementById('adminOfferSelectGame');
     if (!select || !select.value) return;
 
@@ -2477,19 +2685,24 @@ function onAdminSelectGameForOffer() {
     const game = allGames.find(g => String(g.id) === String(gameId));
     if (!game) return;
 
+    populateOfferEditionSelect(game, preferredEditionKey);
+
+    const edSelect = document.getElementById('adminOfferSelectEdition');
+    const selectedOpt = edSelect ? edSelect.options[edSelect.selectedIndex] : null;
+    const editionPrice = Number(selectedOpt?.dataset?.pricePrimary) || Number(game.price_primary) || 0;
+
     const newPriceInput = document.getElementById('adminOfferNewPrice');
     const oldPriceInput = document.getElementById('adminOfferOldPrice');
     const discountInput = document.getElementById('adminOfferDiscount');
     const carouselCheckbox = document.getElementById('adminOfferInCarousel');
 
-    if (game.is_offer) {
+    if (game.is_offer && !preferredEditionKey && getGameEditionsList(game).length === 0) {
         if (newPriceInput) newPriceInput.value = game.price_primary || '';
         if (oldPriceInput) oldPriceInput.value = game.old_price_primary || '';
         if (discountInput) discountInput.value = game.discount || '';
     } else {
-        const curPrice = game.price_primary || 0;
-        if (oldPriceInput) oldPriceInput.value = curPrice > 0 ? curPrice : '';
-        if (newPriceInput) newPriceInput.value = curPrice > 0 ? Math.round(curPrice * 0.75) : '';
+        if (oldPriceInput) oldPriceInput.value = editionPrice > 0 ? editionPrice : '';
+        if (newPriceInput) newPriceInput.value = editionPrice > 0 ? Math.round(editionPrice * 0.8) : '';
     }
 
     const inCarousel = Array.isArray(OFERTAS_SHOWCASE_DATA) && OFERTAS_SHOWCASE_DATA.some(c => 
@@ -2547,9 +2760,21 @@ function renderAdminOffersView() {
 
     tbody.innerHTML = offerGames.map(game => {
         const img = getImageUrl(game.image, game.title);
-        const inCarousel = Array.isArray(OFERTAS_SHOWCASE_DATA) && OFERTAS_SHOWCASE_DATA.some(c => 
-            String(c.id) === String(game.id) || (c.title && c.title.toLowerCase().trim() === (game.title || '').toLowerCase().trim())
-        );
+        const matchingShowcase = Array.isArray(OFERTAS_SHOWCASE_DATA)
+            ? OFERTAS_SHOWCASE_DATA.filter(c =>
+                String(c.id) === String(game.id) || (c.title && c.title.toLowerCase().trim() === (game.title || '').toLowerCase().trim())
+            )
+            : [];
+        const inCarousel = matchingShowcase.length > 0;
+        const eds = getGameEditionsList(game);
+        const carouselEditionsBadges = matchingShowcase
+            .map(c => c.editionName)
+            .filter(Boolean);
+        const editionBadgesHtml = carouselEditionsBadges.length > 0
+            ? carouselEditionsBadges.map(en => `<span style="display:inline-block; background: rgba(192,132,252,0.18); color:#E9D5FF; border:1px solid rgba(192,132,252,0.4); border-radius:4px; padding:1px 6px; font-size:0.7rem; font-weight:700; margin-left:6px;"><i class="fa-solid fa-gem"></i> ${escapeHtml(en)}</span>`).join('')
+            : (eds.length > 0
+                ? `<div style="margin-top:4px; display:flex; flex-wrap:wrap; gap:4px;">${eds.map(e => `<span style="background: rgba(192,132,252,0.12); color:#D8B4FE; border:1px solid rgba(192,132,252,0.3); border-radius:4px; padding:1px 6px; font-size:0.68rem;">${escapeHtml(e.name)}</span>`).join('')}</div>`
+                : '');
 
         return `
             <tr>
@@ -2557,7 +2782,8 @@ function renderAdminOffersView() {
                     <img src="${img}" alt="${escapeHtml(game.title)}" class="game-thumb" onerror="this.src='${FALLBACK_IMAGE}'">
                 </td>
                 <td>
-                    <strong style="color: var(--text-white); font-size: 0.95rem;">${escapeHtml(game.title)}</strong>
+                    <strong style="color: var(--text-white); font-size: 0.95rem;">${escapeHtml(game.title)}</strong>${carouselEditionsBadges.length > 0 ? editionBadgesHtml : ''}
+                    ${carouselEditionsBadges.length === 0 ? editionBadgesHtml : ''}
                     <div style="font-size: 0.78rem; color: var(--text-dim); margin-top: 3px;">
                         ${(game.platforms || []).join(' / ')} • ${escapeHtml(game.category || 'General')}
                     </div>
@@ -2631,9 +2857,16 @@ async function addGameToOffers() {
         discount = `-${pct}%`;
     }
 
+    // Edición seleccionada para la oferta / carrusel
+    const edSelect = document.getElementById('adminOfferSelectEdition');
+    const selectedEdOpt = edSelect && edSelect.selectedIndex >= 0 ? edSelect.options[edSelect.selectedIndex] : null;
+    const gameEditions = getGameEditionsList(game);
+    const chosenEditionKey = (gameEditions.length > 0 && selectedEdOpt && selectedEdOpt.value) ? selectedEdOpt.value : '';
+    const chosenEditionName = (gameEditions.length > 0 && selectedEdOpt?.dataset?.editionName) ? selectedEdOpt.dataset.editionName : '';
+
     // Actualizar juego en memoria
     game.is_offer = true;
-    if (newPrice > 0) game.price_primary = newPrice;
+    if (newPrice > 0 && !chosenEditionKey) game.price_primary = newPrice;
     game.old_price_primary = oldPrice;
     game.discount = discount || null;
 
@@ -2653,23 +2886,33 @@ async function addGameToOffers() {
     window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
     if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
 
-    // Actualizar Carrusel
+    // Actualizar Carrusel (respetando ediciones separadas si el juego tiene múltiples ediciones)
     if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
-        const idx = OFERTAS_SHOWCASE_DATA.findIndex(c => 
-            String(c.id) === String(game.id) ||
-            (c.title && c.title.toLowerCase().trim() === titleKey) ||
-            (c.title && normKeyVal && normalizeCatalogKey(c.title) === normKeyVal)
-        );
+        const idx = OFERTAS_SHOWCASE_DATA.findIndex(c => {
+            const sameGame = String(c.id) === String(game.id) ||
+                (c.title && c.title.toLowerCase().trim() === titleKey) ||
+                (c.title && normKeyVal && normalizeCatalogKey(c.title) === normKeyVal);
+            if (!sameGame) return false;
+            if (chosenEditionKey) {
+                return (c.editionKey || '') === chosenEditionKey;
+            }
+            return !c.editionKey;
+        });
 
         if (carouselCheckbox && carouselCheckbox.checked) {
+            const effectiveOfferPrice = newPrice > 0 ? newPrice : (game.price_primary || 0);
+            const chosenEdObj = chosenEditionKey ? gameEditions.find(e => e.key === chosenEditionKey) : null;
+            const showcaseCover = (chosenEdObj && chosenEdObj.image) ? chosenEdObj.image : resolveGameCover(game.image, game.title, game.id);
             const showcaseItem = {
                 id: game.id,
                 title: game.title,
-                image: resolveGameCover(game.image, game.title),
-                price: game.price_primary || 0,
-                newPrice: game.price_primary || 0,
-                oldPrice: game.old_price_primary || (game.price_primary ? Math.round(game.price_primary * 1.3) : 0),
-                discount: game.discount || '-25%',
+                editionKey: chosenEditionKey || null,
+                editionName: chosenEditionName || null,
+                image: showcaseCover,
+                price: effectiveOfferPrice,
+                newPrice: effectiveOfferPrice,
+                oldPrice: oldPrice || (effectiveOfferPrice ? Math.round(effectiveOfferPrice * 1.3) : 0),
+                discount: discount || '-25%',
                 platforms: game.platforms || ["PS4", "PS5"],
                 description: game.description || "Oferta digital exclusiva",
                 tag: "OFERTA DESTACADA"
@@ -2696,10 +2939,12 @@ async function addGameToOffers() {
     renderAdminOffersView();
     filterGamesList();
     updateMetrics();
-    showToast(`¡"${game.title}" ahora está en Oferta!`, "success");
+    showToast(`¡"${game.title}${chosenEditionName ? ' (' + chosenEditionName + ')' : ''}" ahora está en Oferta!`, "success");
 
     // Limpiar formulario rápido
     select.value = '';
+    clearOfferGameSearch();
+    populateOfferEditionSelect(null);
     if (newPriceInput) newPriceInput.value = '';
     if (oldPriceInput) oldPriceInput.value = '';
     if (discountInput) discountInput.value = '';

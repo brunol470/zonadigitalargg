@@ -271,7 +271,8 @@ function normalizeEditionItem(item, index) {
     const pricePrimary = Number(item?.pricePrimary ?? item?.price_primary ?? 0) || 0;
     const rawSec = item?.priceSecondary ?? item?.price_secondary;
     const priceSecondary = (rawSec !== null && rawSec !== undefined && rawSec !== '' && Number(rawSec) > 0) ? Number(rawSec) : null;
-    return { key, name, pricePrimary, priceSecondary };
+    const image = String(item?.image || '').trim();
+    return { key, name, pricePrimary, priceSecondary, image };
 }
 
 function getGameEditionsList(game) {
@@ -770,6 +771,16 @@ async function syncCatalogWithSupabase() {
 
         // Limpiar OFERTAS_SHOWCASE_DATA de juegos eliminados o con is_offer: false explícito
         if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
+            if (Array.isArray(window.FEATURED_NEW_CAROUSEL_OFFERS)) {
+                window.FEATURED_NEW_CAROUSEL_OFFERS.slice().reverse().forEach(feat => {
+                    const fNk = normalizeCatalogKey(feat.title);
+                    if (deletedNormSet.has(fNk)) return;
+                    const ov = getUpdatedPriceForGame(feat);
+                    if (ov && (ov.deleted === true || ov.is_offer === false)) return;
+                    const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk && (c.editionKey || '') === (feat.editionKey || ''));
+                    if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat });
+                });
+            }
             OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(item => {
                 if (!item || !item.title) return false;
                 const nk = normalizeCatalogKey(item.title);
@@ -1283,6 +1294,8 @@ function createGameCardHtml(game) {
         `;
     }
 
+    const activeCardCover = (activeEd && activeEd.image) ? activeEd.image : game.image;
+
     return `
         <article class="game-card" data-id="${game.id}">
             <div class="card-media">
@@ -1293,7 +1306,7 @@ function createGameCardHtml(game) {
                     </div>
                     ${discountBadgeHtml}
                 </div>
-                <img class="card-img" src="${game.image}" alt="${escapeHtml(game.title)}" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80';">
+                <img class="card-img" id="cardCoverImg_${game.id}" src="${activeCardCover}" alt="${escapeHtml(game.title)}" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80';">
             </div>
 
             <div class="card-body">
@@ -1384,6 +1397,14 @@ function selectCardEdition(gameId, editionKey) {
             ? formatPrice(ed.priceSecondary)
             : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
     }
+
+    const cardImg = document.getElementById(`cardCoverImg_${gameId}`);
+    if (cardImg) {
+        const nextSrc = (ed.image && ed.image.trim()) ? ed.image : game.image;
+        if (nextSrc && cardImg.getAttribute('src') !== nextSrc) {
+            cardImg.src = nextSrc;
+        }
+    }
 }
 window.selectCardEdition = selectCardEdition;
 
@@ -1426,7 +1447,8 @@ function openGameModal(gameId) {
     document.getElementById('modalGameDesc').textContent = game.description;
 
     const modalImg = document.getElementById('modalGameImg');
-    modalImg.src = game.image;
+    const activeModalEd = hasGameEditions(game) ? getActiveEditionForGame(game, selectedModalEdition) : null;
+    modalImg.src = (activeModalEd && activeModalEd.image) ? activeModalEd.image : game.image;
     modalImg.alt = game.title;
 
     // Badges en el modal
@@ -1560,6 +1582,11 @@ function selectModalEdition(editionKey) {
     if (!selectedGame) return;
     selectedModalEdition = editionKey;
     cardSelectedEditions[selectedGame.id] = editionKey;
+    const ed = getActiveEditionForGame(selectedGame, editionKey);
+    const modalImg = document.getElementById('modalGameImg');
+    if (modalImg && ed) {
+        modalImg.src = (ed.image && ed.image.trim()) ? ed.image : selectedGame.image;
+    }
     updateModalEditionButtonsUI();
     selectCardEdition(selectedGame.id, editionKey);
     updateModalAccountSelection();
@@ -1827,7 +1854,8 @@ function openCheckoutModal(gameId, type = 'catalog', preselectedAccount = 'prima
     const aliasEl = document.getElementById('transferAliasValue');
 
     if (modalImg) {
-        modalImg.src = game.image;
+        const activeChkEd = (type !== 'ps3' && hasGameEditions(game)) ? getActiveEditionForGame(game, currentCheckoutEdition) : null;
+        modalImg.src = (activeChkEd && activeChkEd.image) ? activeChkEd.image : game.image;
         modalImg.alt = game.title;
     }
     if (modalTitle) modalTitle.textContent = game.title;
@@ -2065,6 +2093,9 @@ function openCheckoutForOffer(offerIndex) {
             preferredPlat = 'PS4';
         }
         openCheckoutModal(game.id, 'catalog', 'primary', preferredPlat);
+        if (offer.editionKey && typeof setCheckoutEdition === 'function') {
+            setCheckoutEdition(offer.editionKey);
+        }
         return;
     }
 
@@ -2156,6 +2187,11 @@ function setCheckoutEdition(editionKey) {
         currentCheckoutAccountType = 'primary';
         if (chkPrimary) chkPrimary.classList.add('active');
         if (chkSecondary) chkSecondary.classList.remove('active');
+    }
+
+    const chkImg = document.getElementById('checkoutGameImg');
+    if (chkImg) {
+        chkImg.src = (ed.image && ed.image.trim()) ? ed.image : currentCheckoutGame.image;
     }
 
     updateCheckoutPriceDisplay();
@@ -3517,15 +3553,18 @@ function renderOffersShowcase() {
             effectiveDiscount = `-${pct}%`;
         }
 
-        const effectiveCover = resolveGameCover(offer.image || (matchedGame ? matchedGame.image : ''), offer.title);
+        const effectiveCover = resolveGameCover(offer.image || (matchedGame ? matchedGame.image : ''), offer.title, offer.id);
         const effectivePlatform = offer.platform || (matchedGame && matchedGame.platforms ? matchedGame.platforms.join(' / ') : 'PS4 / PS5');
         const displayTitle = matchedGame ? matchedGame.title : offer.title;
+        const cleanTag = (offer.tag && !offer.tag.toLowerCase().includes('edition') && !offer.tag.toLowerCase().includes('edición'))
+            ? offer.tag
+            : 'OFERTA DESTACADA';
 
         return `
             <div class="offer-showcase-slide ${activeClass}" data-index="${index}">
                 <img src="${effectiveCover}" alt="${escapeHtml(displayTitle)}" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80';">
                 <div class="offer-showcase-overlay">
-                    <span class="offer-showcase-tag"><i class="fa-solid fa-fire"></i> ${escapeHtml(offer.tag || 'OFERTA DESTACADA')}</span>
+                    <span class="offer-showcase-tag"><i class="fa-solid fa-fire"></i> ${escapeHtml(cleanTag)}</span>
                     <h3 class="offer-showcase-title">${escapeHtml(displayTitle)}</h3>
                     <div class="offer-showcase-platform"><i class="fa-brands fa-playstation"></i> ${escapeHtml(effectivePlatform)}</div>
                     <div class="offer-showcase-pricing">

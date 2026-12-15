@@ -235,13 +235,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2216/cbb03393f0ab1149f2b89a8194ce19e596a24fa5bec6526a.png"
             },
             {
                 "key": "legendaria",
                 "name": "Edición Legendaria",
                 "pricePrimary": 77380,
-                "priceSecondary": 55700
+                "priceSecondary": 55700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2422/2d17d481310a0b5d110d0533aea79988ce05e3cb930775b4.png"
             }
         ]
     },
@@ -1011,13 +1013,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 48442,
-                "priceSecondary": 34900
+                "priceSecondary": 34900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/3302f35b66691aa405aee31624c0c95fe73081be8e0c75bb.png"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
                 "pricePrimary": 62646,
-                "priceSecondary": 45100
+                "priceSecondary": 45100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1118/04a1dccd62834eabfac097824ab1c352ea2b39ca8a092228.png"
             }
         ]
     },
@@ -1096,13 +1100,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
                 "pricePrimary": 39220,
-                "priceSecondary": 28200
+                "priceSecondary": 28200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0323/d808653f2c2453e79433628e31f673ef3976c6771d39228a.png"
             }
         ]
     },
@@ -1421,13 +1427,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 19000,
-                "priceSecondary": 10000
+                "priceSecondary": 10000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/cKZ4tKNFj9C00giTzYtH8PF1.png"
             },
             {
                 "key": "ultimate_ps5",
                 "name": "Ultimate Edition (PS5)",
                 "pricePrimary": 37206,
-                "priceSecondary": 26800
+                "priceSecondary": 26800,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2812/d2a44736cace2e6cb1a8244455e8890b0afb17d663552e7d.png"
             }
         ]
     },
@@ -1962,13 +1970,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 19398,
-                "priceSecondary": 14000
+                "priceSecondary": 14000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2815/SSru3b0CYWviMXfW6bYgaWlX.png"
             },
             {
                 "key": "ultimate",
                 "name": "Ultimate Edition",
                 "pricePrimary": 34874,
-                "priceSecondary": 25100
+                "priceSecondary": 25100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0713/3c4732ba6bad2bc03e092fa09fa450ae405039fe8bf88ab5.png"
             }
         ]
     },
@@ -2049,13 +2059,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 4558,
-                "priceSecondary": 3300
+                "priceSecondary": 3300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png"
             },
             {
                 "key": "super_deluxe",
                 "name": "Super Deluxe Edition",
                 "pricePrimary": 14310,
-                "priceSecondary": 10300
+                "priceSecondary": 10300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2322/4hbCDBET2tJsBEszKxO8o33c.png"
             }
         ]
     },
@@ -2750,13 +2762,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 17066,
-                "priceSecondary": 12300
+                "priceSecondary": 12300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png"
             },
             {
                 "key": "complete",
                 "name": "Complete Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/3009/e551516408647e86f667c4326b12d31b3f4c6cd8419ba86a.png"
             }
         ]
     },
@@ -2954,13 +2968,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1208/05a84ce968125d79fa36484c5a756a1c8d9b05622aae21c1.png"
             },
             {
                 "key": "saga_bundle",
                 "name": "Saga Bundle",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2312/df6288df60198041f45b00b1900a2e892f84a0d0b526634b.png"
             }
         ]
     },
@@ -3065,13 +3081,15 @@ let GAMES_DATA = [
                 "key": "rise_deluxe",
                 "name": "Rise Deluxe Edition",
                 "pricePrimary": 11872,
-                "priceSecondary": 8500
+                "priceSecondary": 8500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1702/6k8UAbDhMZOU9GdlsCB4lvdp.png"
             },
             {
                 "key": "sunbreak_deluxe",
                 "name": "Rise + Sunbreak Deluxe",
                 "pricePrimary": 19398,
-                "priceSecondary": 14000
+                "priceSecondary": 14000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/2ac7dcc9ebe4e71cb5e7450b336e5a663a0937a63a0c20f4.png"
             }
         ]
     },
@@ -3384,13 +3402,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png"
             },
             {
                 "key": "rl_definitive",
                 "name": "RL Definitive Edition",
                 "pricePrimary": 44096,
-                "priceSecondary": 31700
+                "priceSecondary": 31700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/756ea11bae4aa2e1af95b779079a58e1d56b6d3fd106789d.png"
             }
         ]
     },
@@ -3875,13 +3895,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 8162,
-                "priceSecondary": 5900
+                "priceSecondary": 5900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png"
             },
             {
                 "key": "galactic",
                 "name": "Galactic Edition",
                 "pricePrimary": 10070,
-                "priceSecondary": 7300
+                "priceSecondary": 7300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/nsr5lNmBzoKtqx8SkzagdRKF.png"
             }
         ]
     },
@@ -4271,13 +4293,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0312/aff71a0ced271048f5079b1fcf715bcb45110efc13e9704a.png"
             },
             {
                 "key": "season2_ultimate",
                 "name": "Season 2 Ultimate Edition",
                 "pricePrimary": 62646,
-                "priceSecondary": 45100
+                "priceSecondary": 45100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202503/1823/e7103bcfbf01cdf24c7485cdc0b7cddcf3ab1bc66bbb3312.png"
             }
         ]
     },
@@ -5474,13 +5498,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 11872,
-                "priceSecondary": 8500
+                "priceSecondary": 8500,
+                "image": "https://image.api.playstation.com/cdn/UP0700/CUSA05972_00/4yfeeKKfJdD5WzDQsoiM3xrcqPlpDLm7.png"
             },
             {
                 "key": "definitive",
                 "name": "Definitive Edition",
                 "pricePrimary": 20670,
-                "priceSecondary": 14900
+                "priceSecondary": 14900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/0900/tnJcV1aI2q86pNHyyoXb8Py8.png"
             }
         ]
     },
@@ -5560,13 +5586,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 11024,
-                "priceSecondary": 7900
+                "priceSecondary": 7900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2708/28833b618429cfe5f65d24ea11933ae62e3308ea7d2015be.png"
             },
             {
                 "key": "gold",
                 "name": "Gold Edition",
                 "pricePrimary": 17066,
-                "priceSecondary": 12300
+                "priceSecondary": 12300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1613/a1eXEcc7kQdiuQDsUYfDhq2k.png"
             }
         ]
     },
@@ -5738,27 +5766,44 @@ let GAMES_DATA = [
     },
     {
         "id": 463,
-        "title": "Ratchet & Clank™",
+        "title": "Gran Turismo 7",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 11900,
-        "priceSecondary": 8300,
-        "pricePrimaryPS4": 11900,
-        "priceSecondaryPS4": 8300,
-        "isOffer": false,
-        "oldPricePrimary": null,
-        "discount": null,
-        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png",
+        "pricePrimary": 30000,
+        "priceSecondary": 20000,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": true,
+        "oldPricePrimary": 39000,
+        "discount": "-23%",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
         "description": "Unite al lombax favorito de la galaxia y a su inseparable compañero robótico Clank en esta reimaginación del clásico original llena de planetas exóticos y armas extravagantes.",
         "genre": "Acción / Plataformas / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
         "inStock": true,
         "availability": "disponible",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 30000,
+                "priceSecondary": 20000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png"
+            },
+            {
+                "key": "25th_anniversary_deluxe",
+                "name": "25th Anniversary Digital Deluxe Edition",
+                "pricePrimary": 39220,
+                "priceSecondary": 28200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png"
+            }
+        ]
     },
     {
         "id": 465,
@@ -5883,13 +5928,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 17066,
-                "priceSecondary": 12300
+                "priceSecondary": 12300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/phwiQjbJddEg979YucUoP3Vr.png"
             },
             {
                 "key": "master_assassin",
                 "name": "Master Assassin Edition",
                 "pricePrimary": 28726,
-                "priceSecondary": 20700
+                "priceSecondary": 20700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1616/d14eefb1f917461bb74c9ef9c823cffe6cf2b41b732a16b4.png"
             }
         ]
     },
@@ -6087,13 +6134,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/346673e154a94c7d1dba15de4040b8f148dd3aafda800100.png"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
                 "pricePrimary": 34874,
-                "priceSecondary": 25100
+                "priceSecondary": 25100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/5a9411754439a02d29f43dc71e6a5a953a087111c863d381.png"
             }
         ]
     },
@@ -6840,13 +6889,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 20670,
-                "priceSecondary": 14900
+                "priceSecondary": 14900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1704/JzL1NLQvok7Pghe9W5PP2XNV.png"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2115/yvl4t3kO54WQ2cn1E5X0Mh2U.png"
             }
         ]
     },
@@ -6879,13 +6930,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/5838807383baec8d94aaad989ca3f7c654e1efc2a1da66c2.png"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1708/d72be95d4323860178ab7ec934abafd9d7f4f4dc14916072.png"
             }
         ]
     },
@@ -7035,13 +7088,15 @@ let GAMES_DATA = [
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/a0d52445fcb5d96d66a361b6759d1b8b959c4644cea70714.png"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
                 "pricePrimary": 43672,
-                "priceSecondary": 31400
+                "priceSecondary": 31400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0420/f7dd2757e9378536fdae3001061c90c839a2e69d6b18224d.png"
             }
         ]
     },
@@ -7608,6 +7663,30 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false
+    },
+    {
+        "id": 541,
+        "title": "Cuphead & The Delicious Last Course",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "familiar",
+        "pricePrimary": 19000,
+        "priceSecondary": 9500,
+        "pricePrimaryPS4": 19000,
+        "priceSecondaryPS4": 9500,
+        "isOffer": true,
+        "oldPricePrimary": 25000,
+        "discount": "-24%",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/YtVQxeryHysv6WmGGAaIZnx5.png",
+        "description": "Viví la experiencia completa de Cuphead junto a la expansión The Delicious Last Course (DLC). Acción clásica de plataformas con animación inspirada en los dibujos de los años 30, jefes memorables y modo cooperativo local.",
+        "genre": "Acción / Plataformas / Cooperativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 6 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "isFeatured": true
     }
 ];
 
@@ -8526,7 +8605,7 @@ const MASTER_COVER_OVERRIDES = {
     "stray": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/header.jpg",
     "id:462": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
     "sackboy a big adventure": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
-    "id:463": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png",
+    "id:463": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
     "ratchet clank": "https://image.api.playstation.com/cdn/UP9000/CUSA01047_00/XUMI7tohtY97NG57Aj6UAvrYKxFA9e2C.png",
     "id:464": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
     "spyro reignited trilogy": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg",
@@ -8689,10 +8768,14 @@ const MASTER_COVER_OVERRIDES = {
     "id:369": "https://image.api.playstation.com/cdn/UP0001/CUSA05008_00/4M2SL5I24y6PCYbyFpQJOGzq14NJXGsw.png",
     "id:364": "https://image.api.playstation.com/vulcan/img/rnd/202010/0617/IyQxwa0g5juCEUla4YWzQqkF.png",
     "id:355": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2815/11d0dbc5e72685640d62c9848170615d220d91d690181b82.png",
-    "id:354": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0205/xaOrA7ZIur35LkfIzxtOECFv.png"
+    "id:354": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0205/xaOrA7ZIur35LkfIzxtOECFv.png",
+    "gran turismo 7": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
+    "cuphead the delicious last course": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/YtVQxeryHysv6WmGGAaIZnx5.png",
+    "id:541": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/YtVQxeryHysv6WmGGAaIZnx5.png"
 };
 
 const MASTER_TITLE_OVERRIDES = {
+    "gran turismo 7 25th anniversary digital deluxe edition": "Gran Turismo 7",
     "id:60": "Until Dawn",
     "until dawn version 2015 ps4": "Until Dawn",
     "id:85": "Dead by Daylight",
@@ -8881,13 +8964,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 4558,
-                "priceSecondary": 3300
+                "priceSecondary": 3300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png"
             },
             {
                 "key": "super_deluxe",
                 "name": "Super Deluxe Edition",
                 "pricePrimary": 14310,
-                "priceSecondary": 10300
+                "priceSecondary": 10300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2322/4hbCDBET2tJsBEszKxO8o33c.png"
             }
         ],
         "price_primary_ps4": null,
@@ -8920,13 +9005,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 19000,
-                "priceSecondary": 10000
+                "priceSecondary": 10000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/cKZ4tKNFj9C00giTzYtH8PF1.png"
             },
             {
                 "key": "ultimate_ps5",
                 "name": "Ultimate Edition (PS5)",
                 "pricePrimary": 37206,
-                "priceSecondary": 26800
+                "priceSecondary": 26800,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2812/d2a44736cace2e6cb1a8244455e8890b0afb17d663552e7d.png"
             }
         ],
         "price_primary_ps4": null,
@@ -8941,13 +9028,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2216/cbb03393f0ab1149f2b89a8194ce19e596a24fa5bec6526a.png"
             },
             {
                 "key": "legendaria",
                 "name": "Edición Legendaria",
                 "pricePrimary": 77380,
-                "priceSecondary": 55700
+                "priceSecondary": 55700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2422/2d17d481310a0b5d110d0533aea79988ce05e3cb930775b4.png"
             }
         ],
         "price_primary_ps4": null,
@@ -8981,13 +9070,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
                 "pricePrimary": 39220,
-                "priceSecondary": 28200
+                "priceSecondary": 28200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0323/d808653f2c2453e79433628e31f673ef3976c6771d39228a.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9021,13 +9112,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1208/05a84ce968125d79fa36484c5a756a1c8d9b05622aae21c1.png"
             },
             {
                 "key": "saga_bundle",
                 "name": "Saga Bundle",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2312/df6288df60198041f45b00b1900a2e892f84a0d0b526634b.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9043,13 +9136,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 48442,
-                "priceSecondary": 34900
+                "priceSecondary": 34900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/3302f35b66691aa405aee31624c0c95fe73081be8e0c75bb.png"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
                 "pricePrimary": 62646,
-                "priceSecondary": 45100
+                "priceSecondary": 45100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1118/04a1dccd62834eabfac097824ab1c352ea2b39ca8a092228.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9070,13 +9165,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 8162,
-                "priceSecondary": 5900
+                "priceSecondary": 5900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png"
             },
             {
                 "key": "galactic",
                 "name": "Galactic Edition",
                 "pricePrimary": 10070,
-                "priceSecondary": 7300
+                "priceSecondary": 7300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/nsr5lNmBzoKtqx8SkzagdRKF.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9208,13 +9305,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 11872,
-                "priceSecondary": 8500
+                "priceSecondary": 8500,
+                "image": "https://image.api.playstation.com/cdn/UP0700/CUSA05972_00/4yfeeKKfJdD5WzDQsoiM3xrcqPlpDLm7.png"
             },
             {
                 "key": "definitive",
                 "name": "Definitive Edition",
                 "pricePrimary": 20670,
-                "priceSecondary": 14900
+                "priceSecondary": 14900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/0900/tnJcV1aI2q86pNHyyoXb8Py8.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9229,13 +9328,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0312/aff71a0ced271048f5079b1fcf715bcb45110efc13e9704a.png"
             },
             {
                 "key": "season2_ultimate",
                 "name": "Season 2 Ultimate Edition",
                 "pricePrimary": 62646,
-                "priceSecondary": 45100
+                "priceSecondary": 45100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202503/1823/e7103bcfbf01cdf24c7485cdc0b7cddcf3ab1bc66bbb3312.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9256,13 +9357,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 11024,
-                "priceSecondary": 7900
+                "priceSecondary": 7900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2708/28833b618429cfe5f65d24ea11933ae62e3308ea7d2015be.png"
             },
             {
                 "key": "gold",
                 "name": "Gold Edition",
                 "pricePrimary": 17066,
-                "priceSecondary": 12300
+                "priceSecondary": 12300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1613/a1eXEcc7kQdiuQDsUYfDhq2k.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9290,13 +9393,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 19398,
-                "priceSecondary": 14000
+                "priceSecondary": 14000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2815/SSru3b0CYWviMXfW6bYgaWlX.png"
             },
             {
                 "key": "ultimate",
                 "name": "Ultimate Edition",
                 "pricePrimary": 34874,
-                "priceSecondary": 25100
+                "priceSecondary": 25100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0713/3c4732ba6bad2bc03e092fa09fa450ae405039fe8bf88ab5.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9311,13 +9416,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 17066,
-                "priceSecondary": 12300
+                "priceSecondary": 12300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png"
             },
             {
                 "key": "complete",
                 "name": "Complete Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/3009/e551516408647e86f667c4326b12d31b3f4c6cd8419ba86a.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9363,13 +9470,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png"
             },
             {
                 "key": "rl_definitive",
                 "name": "RL Definitive Edition",
                 "pricePrimary": 44096,
-                "priceSecondary": 31700
+                "priceSecondary": 31700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/756ea11bae4aa2e1af95b779079a58e1d56b6d3fd106789d.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9438,13 +9547,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "rise_deluxe",
                 "name": "Rise Deluxe Edition",
                 "pricePrimary": 11872,
-                "priceSecondary": 8500
+                "priceSecondary": 8500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1702/6k8UAbDhMZOU9GdlsCB4lvdp.png"
             },
             {
                 "key": "sunbreak_deluxe",
                 "name": "Rise + Sunbreak Deluxe",
                 "pricePrimary": 19398,
-                "priceSecondary": 14000
+                "priceSecondary": 14000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/2ac7dcc9ebe4e71cb5e7450b336e5a663a0937a63a0c20f4.png"
             }
         ],
         "price_primary_ps4": null,
@@ -9515,13 +9626,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 17066,
-                "priceSecondary": 12300
+                "priceSecondary": 12300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/phwiQjbJddEg979YucUoP3Vr.png"
             },
             {
                 "key": "master_assassin",
                 "name": "Master Assassin Edition",
                 "pricePrimary": 28726,
-                "priceSecondary": 20700
+                "priceSecondary": 20700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1616/d14eefb1f917461bb74c9ef9c823cffe6cf2b41b732a16b4.png"
             }
         ]
     },
@@ -9536,13 +9649,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/346673e154a94c7d1dba15de4040b8f148dd3aafda800100.png"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
                 "pricePrimary": 34874,
-                "priceSecondary": 25100
+                "priceSecondary": 25100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/5a9411754439a02d29f43dc71e6a5a953a087111c863d381.png"
             }
         ]
     },
@@ -9557,13 +9672,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 20670,
-                "priceSecondary": 14900
+                "priceSecondary": 14900,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1704/JzL1NLQvok7Pghe9W5PP2XNV.png"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2115/yvl4t3kO54WQ2cn1E5X0Mh2U.png"
             }
         ]
     },
@@ -9578,13 +9695,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 25546,
-                "priceSecondary": 18400
+                "priceSecondary": 18400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/5838807383baec8d94aaad989ca3f7c654e1efc2a1da66c2.png"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1708/d72be95d4323860178ab7ec934abafd9d7f4f4dc14916072.png"
             }
         ]
     },
@@ -9599,13 +9718,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "key": "standard",
                 "name": "Standard Edition",
                 "pricePrimary": 29892,
-                "priceSecondary": 21500
+                "priceSecondary": 21500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/a0d52445fcb5d96d66a361b6759d1b8b959c4644cea70714.png"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
                 "pricePrimary": 43672,
-                "priceSecondary": 31400
+                "priceSecondary": 31400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0420/f7dd2757e9378536fdae3001061c90c839a2e69d6b18224d.png"
             }
         ]
     },
@@ -9620,14 +9741,115 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 12600,
         "price_primary_ps4": 17500,
         "price_secondary_ps4": 12600
+    },
+    "gran turismo 7": {
+        "price_primary": 30000,
+        "price_secondary": 20000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "is_offer": true,
+        "old_price_primary": 39000,
+        "discount": "-23%",
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 30000,
+                "priceSecondary": 20000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png"
+            },
+            {
+                "key": "25th_anniversary_deluxe",
+                "name": "25th Anniversary Digital Deluxe Edition",
+                "pricePrimary": 39220,
+                "priceSecondary": 28200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png"
+            }
+        ]
+    },
+    "gran turismo 7 25th anniversary digital deluxe edition": {
+        "price_primary": 30000,
+        "price_secondary": 20000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "is_offer": true,
+        "old_price_primary": 39000,
+        "discount": "-23%",
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 30000,
+                "priceSecondary": 20000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png"
+            },
+            {
+                "key": "25th_anniversary_deluxe",
+                "name": "25th Anniversary Digital Deluxe Edition",
+                "pricePrimary": 39220,
+                "priceSecondary": 28200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png"
+            }
+        ]
+    },
+    "cuphead the delicious last course": {
+        "price_primary": 19000,
+        "price_secondary": 9500,
+        "price_primary_ps4": 19000,
+        "price_secondary_ps4": 9500,
+        "is_offer": true,
+        "old_price_primary": 25000,
+        "discount": "-24%",
+        "availability": "disponible"
     }
 };
+
+// Ofertas destacadas nuevas para el Carrusel (respetan si el admin las quita manualmente)
+const FEATURED_NEW_CAROUSEL_OFFERS = [
+    {
+        "id": 463,
+        "title": "Gran Turismo 7",
+        "editionKey": "standard",
+        "editionName": "Standard Edition",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0707/303f5701426596a09891f9f33fa93e49ae522d5295b26dce.png",
+        "price": 30000,
+        "newPrice": 30000,
+        "oldPrice": 39000,
+        "discount": "-23%",
+        "tag": "OFERTA DESTACADA",
+        "platform": "PS4 / PS5",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ]
+    },
+    {
+        "id": 541,
+        "title": "Cuphead & The Delicious Last Course",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/YtVQxeryHysv6WmGGAaIZnx5.png",
+        "price": 19000,
+        "newPrice": 19000,
+        "oldPrice": 25000,
+        "discount": "-24%",
+        "tag": "OFERTA DESTACADA",
+        "platform": "PS4 / PS5",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ]
+    }
+];
 
 if (typeof window !== 'undefined') {
     window.RETIRED_CATALOG_TITLES = RETIRED_CATALOG_TITLES;
     window.MASTER_COVER_OVERRIDES = MASTER_COVER_OVERRIDES;
     window.MASTER_TITLE_OVERRIDES = MASTER_TITLE_OVERRIDES;
     window.BF2_PRICE_AND_EDITION_OVERRIDES = BF2_PRICE_AND_EDITION_OVERRIDES;
+    window.FEATURED_NEW_CAROUSEL_OFFERS = FEATURED_NEW_CAROUSEL_OFFERS;
 }
 
 // Configuración general de la tienda

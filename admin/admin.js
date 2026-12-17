@@ -234,7 +234,7 @@ function getUpdatedPriceForGame(game) {
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
         const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
         if (adminOv) {
-            if (adminOv.deleted === true || adminOv.manual_after_bf2 === true || !bf2Ov) {
+            if (adminOv.deleted === true || adminOv.manual_after_fa2 === true || !bf2Ov) {
                 return adminOv;
             }
             return { ...adminOv, ...bf2Ov };
@@ -1092,6 +1092,7 @@ async function syncUpdatedPricesToSupabase(sb, rawData) {
                 if (override.is_offer !== undefined) dbUpdatePayload.is_offer = override.is_offer;
                 if (override.old_price_primary !== undefined) dbUpdatePayload.old_price_primary = override.old_price_primary;
                 if (override.discount !== undefined) dbUpdatePayload.discount = override.discount;
+                if (override.availability !== undefined) dbUpdatePayload.availability = override.availability;
             }
 
             if (
@@ -1111,7 +1112,8 @@ async function syncUpdatedPricesToSupabase(sb, rawData) {
                 (dbUpdatePayload.price_secondary !== undefined && Number(g.price_secondary) !== Number(dbUpdatePayload.price_secondary)) ||
                 (dbUpdatePayload.price_primary_ps4 !== undefined && Number(g.price_primary_ps4) !== Number(dbUpdatePayload.price_primary_ps4)) ||
                 (dbUpdatePayload.price_secondary_ps4 !== undefined && Number(g.price_secondary_ps4) !== Number(dbUpdatePayload.price_secondary_ps4)) ||
-                (dbUpdatePayload.is_offer !== undefined && Boolean(g.is_offer) !== Boolean(dbUpdatePayload.is_offer));
+                (dbUpdatePayload.is_offer !== undefined && Boolean(g.is_offer) !== Boolean(dbUpdatePayload.is_offer)) ||
+                (dbUpdatePayload.availability !== undefined && String(g.availability || 'disponible') !== String(dbUpdatePayload.availability));
 
             if (diff) {
                 await sb.from('games').update(dbUpdatePayload).eq('id', g.id);
@@ -1380,12 +1382,16 @@ async function changeAvailability(gameId, newStatus, selectElement) {
             game.availability = newStatus;
             if (!window.ADMIN_CUSTOM_PRICES) window.ADMIN_CUSTOM_PRICES = {};
             const titleKey = (game.title || '').toLowerCase().trim();
-            const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || getUpdatedPriceForGame(game) || {};
-            window.ADMIN_CUSTOM_PRICES[titleKey] = {
+            const normKeyVal = normalizeCatalogKey(game.title || '');
+            const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || (normKeyVal ? window.ADMIN_CUSTOM_PRICES[normKeyVal] : null) || getUpdatedPriceForGame(game) || {};
+            const updatedEntry = {
                 ...existingOverride,
                 availability: newStatus,
-                out_of_stock_visibility: existingOverride.out_of_stock_visibility || game.out_of_stock_visibility || 'mostrar'
+                out_of_stock_visibility: existingOverride.out_of_stock_visibility || game.out_of_stock_visibility || 'mostrar',
+                manual_after_fa2: true
             };
+            window.ADMIN_CUSTOM_PRICES[titleKey] = updatedEntry;
+            if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedEntry;
             await persistAdminOverridesToSupabase(sb);
         }
 
@@ -1412,12 +1418,16 @@ async function changeOutOfStockVisibility(gameId, visibilityMode, selectElement)
 
         if (!window.ADMIN_CUSTOM_PRICES) window.ADMIN_CUSTOM_PRICES = {};
         const titleKey = (game.title || '').toLowerCase().trim();
-        const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || getUpdatedPriceForGame(game) || {};
-        window.ADMIN_CUSTOM_PRICES[titleKey] = {
+        const normKeyVal = normalizeCatalogKey(game.title || '');
+        const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || (normKeyVal ? window.ADMIN_CUSTOM_PRICES[normKeyVal] : null) || getUpdatedPriceForGame(game) || {};
+        const updatedEntry = {
             ...existingOverride,
             availability: game.availability || 'sin_stock',
-            out_of_stock_visibility: mode
+            out_of_stock_visibility: mode,
+            manual_after_fa2: true
         };
+        window.ADMIN_CUSTOM_PRICES[titleKey] = updatedEntry;
+        if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedEntry;
 
         await persistAdminOverridesToSupabase(sb);
         filterGamesList();
@@ -1948,7 +1958,7 @@ async function saveGame(e) {
             has_editions: hasEditions,
             editions_list: hasEditions ? validatedEditions : [],
             deleted: false,
-            manual_after_bf2: true
+            manual_after_fa2: true
         };
         if (hasEditions && validatedEditions.length >= 2) {
             customPriceEntry.price_primary_ultimate = validatedEditions[1].pricePrimary;
@@ -2884,7 +2894,7 @@ async function addGameToOffers() {
         offer_edition_name: chosenEditionName || null,
         old_price_primary: game.old_price_primary,
         discount: game.discount,
-        manual_after_bf2: true
+        manual_after_fa2: true
     };
     window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
     if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
@@ -2994,7 +3004,7 @@ async function removeGameFromOffers(gameId) {
         offer_edition_name: null,
         old_price_primary: null,
         discount: null,
-        manual_after_bf2: true
+        manual_after_fa2: true
     };
     if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = nonOfferOverride;
     if (rawKey) window.ADMIN_CUSTOM_PRICES[rawKey] = nonOfferOverride;

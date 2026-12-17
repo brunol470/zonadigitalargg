@@ -416,7 +416,7 @@ function applyAdminOverridesToLocalGames() {
             const nk = normalizeCatalogKey(item.title);
             if (deletedNormSet.has(nk)) return false;
             const ov = getUpdatedPriceForGame(item);
-            if (ov && (ov.deleted === true || ov.is_offer === false)) return false;
+            if (ov && (ov.deleted === true || ov.is_offer === false || (ov.availability === 'sin_stock' && ov.out_of_stock_visibility === 'ocultar'))) return false;
             return true;
         });
     }
@@ -435,7 +435,7 @@ function getUpdatedPriceForGame(game) {
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
         const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
         if (adminOv) {
-            if (adminOv.deleted === true || adminOv.manual_after_bf2 === true || !bf2Ov) {
+            if (adminOv.deleted === true || adminOv.manual_after_fa2 === true || !bf2Ov) {
                 return adminOv;
             }
             return { ...adminOv, ...bf2Ov };
@@ -776,7 +776,7 @@ async function syncCatalogWithSupabase() {
                     const fNk = normalizeCatalogKey(feat.title);
                     if (deletedNormSet.has(fNk)) return;
                     const ov = getUpdatedPriceForGame(feat);
-                    if (ov && (ov.deleted === true || ov.is_offer === false)) return;
+                    if (ov && (ov.deleted === true || ov.is_offer === false || (ov.availability === 'sin_stock' && ov.out_of_stock_visibility === 'ocultar'))) return;
                     const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk);
                     if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat });
                 });
@@ -788,7 +788,7 @@ async function syncCatalogWithSupabase() {
                 if (deletedNormSet.has(nk)) return false;
                 if (seenShowcaseKeys.has(nk)) return false;
                 const ov = getUpdatedPriceForGame(item);
-                if (ov && (ov.deleted === true || ov.is_offer === false)) return false;
+                if (ov && (ov.deleted === true || ov.is_offer === false || (ov.availability === 'sin_stock' && ov.out_of_stock_visibility === 'ocultar'))) return false;
                 seenShowcaseKeys.add(nk);
                 return true;
             });

@@ -104,6 +104,37 @@ function normalizeCatalogKey(title) {
         .trim();
 }
 
+function buildDeletedNormSet() {
+    const restoredSet = new Set((window.RESTORED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t)));
+    const set = new Set([
+        ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t)),
+        ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
+    ]);
+    restoredSet.forEach(rk => {
+        const adminOv = window.ADMIN_CUSTOM_PRICES && (window.ADMIN_CUSTOM_PRICES[rk] || Object.entries(window.ADMIN_CUSTOM_PRICES).find(([k]) => normalizeCatalogKey(k) === rk)?.[1]);
+        if (!(adminOv && adminOv.manual_after_fa2 === true && adminOv.deleted === true)) {
+            set.delete(rk);
+        }
+    });
+    return set;
+}
+
+function buildOfferUid(gameId, editionKey) {
+    const cleanId = String(gameId ?? '').trim();
+    const cleanEd = String(editionKey || 'standard').toLowerCase().trim() || 'standard';
+    return `${cleanId}__${cleanEd}`;
+}
+
+function getShowcaseOfferUid(item) {
+    if (!item) return '';
+    if (item.offerUid) return String(item.offerUid).toLowerCase().trim();
+    const baseId = (item.id !== undefined && item.id !== null && String(item.id).trim() !== '')
+        ? String(item.id).trim()
+        : normalizeCatalogKey(item.title || '');
+    const edKey = String(item.editionKey || 'standard').toLowerCase().trim() || 'standard';
+    return `${baseId}__${edKey}`.toLowerCase();
+}
+
 function isEspanolLatinoTitle(title) {
     const t = String(title || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     return t.includes('espanol latino');
@@ -234,7 +265,13 @@ function getUpdatedPriceForGame(game) {
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
         const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
         if (adminOv) {
-            if (adminOv.deleted === true || adminOv.manual_after_fa2 === true || !bf2Ov) {
+            if (adminOv.manual_after_fa2 === true) {
+                return adminOv;
+            }
+            if (adminOv.deleted === true && !(bf2Ov && bf2Ov.deleted === false)) {
+                return adminOv;
+            }
+            if (!bf2Ov) {
                 return adminOv;
             }
             return { ...adminOv, ...bf2Ov };
@@ -839,40 +876,46 @@ async function loadGames() {
             return merged;
         });
 
-        // Limpiar del carrusel cualquier juego eliminado o que tenga is_offer explícitamente desactivado en overrides
-        const deletedNormSetGlobal = new Set([
-            ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t)),
-            ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
-        ]);
+        // Limpiar del carrusel cualquier juego eliminado o duplicado (respetando ID único por juego + edición)
+        const deletedNormSetGlobal = buildDeletedNormSet();
         if (Array.isArray(OFERTAS_SHOWCASE_DATA)) {
             if (Array.isArray(window.FEATURED_NEW_CAROUSEL_OFFERS)) {
                 window.FEATURED_NEW_CAROUSEL_OFFERS.slice().reverse().forEach(feat => {
                     const fNk = normalizeCatalogKey(feat.title);
                     if (deletedNormSetGlobal.has(fNk)) return;
                     const ov = getUpdatedPriceForGame(feat);
-                    if (ov && (ov.deleted === true || ov.is_offer === false)) return;
-                    const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk);
-                    if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat });
+                    if (ov && (ov.deleted === true || ov.is_offer === false || (ov.availability === 'sin_stock' && ov.out_of_stock_visibility === 'ocultar'))) return;
+                    const fUid = getShowcaseOfferUid(feat);
+                    const exists = OFERTAS_SHOWCASE_DATA.some(c => getShowcaseOfferUid(c) === fUid || normalizeCatalogKey(c.title) === fNk);
+                    if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat, offerUid: feat.offerUid || buildOfferUid(feat.id, feat.editionKey || 'standard') });
                 });
             }
-            const seenShowcaseKeys = new Set();
+            const seenShowcaseUids = new Set();
             OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(c => {
                 if (!c || !c.title) return false;
                 const nk = normalizeCatalogKey(c.title);
                 if (deletedNormSetGlobal.has(nk)) return false;
-                if (seenShowcaseKeys.has(nk)) return false;
-                seenShowcaseKeys.add(nk);
+                if (!c.offerUid) {
+                    c.offerUid = getShowcaseOfferUid(c);
+                }
+                const uid = getShowcaseOfferUid(c);
+                if (seenShowcaseUids.has(uid)) return false;
+                seenShowcaseUids.add(uid);
                 return true;
             });
         }
 
-        // Fusionar con los juegos locales de games.js (excluyendo juegos eliminados y «Español Latino»)
+        // Fusionar con los juegos locales de games.js (excluyendo juegos eliminados, duplicados y «Español Latino»)
         if (typeof GAMES_DATA !== 'undefined' && Array.isArray(GAMES_DATA)) {
             const deletedNormSet = deletedNormSetGlobal;
+            const seenDbNormKeys = new Set();
             const filteredDbGames = dbGames.filter(g => {
                 if (g.deleted === true || g.availability === 'eliminado') return false;
                 if (isEspanolLatinoTitle(g.title) || isEspanolLatinoTitle(g.rawTitle)) return false;
-                if (deletedNormSet.has(normalizeCatalogKey(g.title)) || deletedNormSet.has(normalizeCatalogKey(g.rawTitle))) return false;
+                const gnk = normalizeCatalogKey(g.title);
+                if (deletedNormSet.has(gnk) || deletedNormSet.has(normalizeCatalogKey(g.rawTitle))) return false;
+                if (seenDbNormKeys.has(gnk)) return false;
+                seenDbNormKeys.add(gnk);
                 return true;
             });
             const dbKeys = new Set();
@@ -955,10 +998,7 @@ async function syncRetiredGamesCleanupToSupabase(sb, rawData) {
         const { data: { session } } = await sb.auth.getSession();
         if (!session || !session.user) return;
 
-        const retiredNormSet = new Set([
-            ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t)),
-            ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t))
-        ]);
+        const retiredNormSet = buildDeletedNormSet();
 
         const idsToRemove = (rawData || [])
             .filter(g => {
@@ -2739,27 +2779,108 @@ function calculateOfferDiscount() {
     }
 }
 
+function findGameForOfferEntry(offerUidOrId, fallbackTitle) {
+    const raw = String(offerUidOrId || '').trim();
+    const gameIdPart = raw.includes('__') ? raw.split('__')[0] : raw;
+    let game = allGames.find(g => String(g.id) === String(gameIdPart));
+    if (!game && fallbackTitle) {
+        const nk = normalizeCatalogKey(fallbackTitle);
+        game = allGames.find(g => normalizeCatalogKey(g.title) === nk);
+    }
+    return game || null;
+}
+
+function buildAdminOfferEntries() {
+    const entries = [];
+    const seenUids = new Set();
+    const gamesWithCarouselEntry = new Set();
+
+    // 1. Cada entrada del Carrusel tiene su propio ID único (offerUid = gameId__editionKey)
+    if (Array.isArray(OFERTAS_SHOWCASE_DATA)) {
+        OFERTAS_SHOWCASE_DATA.forEach(item => {
+            if (!item || !item.title) return;
+            const matchedGame = findGameForOfferEntry(item.offerUid || item.id, item.title);
+            const resolvedGameId = matchedGame ? matchedGame.id : (item.id || normalizeCatalogKey(item.title));
+            const edKey = String(item.editionKey || 'standard').toLowerCase().trim() || 'standard';
+            const offerUid = buildOfferUid(resolvedGameId, edKey);
+            item.offerUid = offerUid;
+            item.id = resolvedGameId;
+
+            if (seenUids.has(offerUid)) return;
+            seenUids.add(offerUid);
+            if (matchedGame) gamesWithCarouselEntry.add(String(matchedGame.id));
+
+            const eds = matchedGame ? getGameEditionsList(matchedGame) : [];
+            const matchedEd = eds.find(e => String(e.key).toLowerCase() === edKey);
+            const edName = item.editionName || (matchedEd ? matchedEd.name : '');
+            const cover = (item.editionKey && item.image)
+                ? item.image
+                : ((matchedEd && matchedEd.image) ? matchedEd.image : getImageUrl(item.image || (matchedGame ? matchedGame.image : ''), item.title));
+
+            entries.push({
+                offerUid,
+                gameId: resolvedGameId,
+                editionKey: edKey,
+                editionName: edName,
+                title: matchedGame ? matchedGame.title : item.title,
+                platforms: (matchedGame && matchedGame.platforms) || item.platforms || ['PS4', 'PS5'],
+                category: (matchedGame && matchedGame.category) || 'General',
+                image: cover,
+                price: Number(item.newPrice ?? item.price ?? (matchedGame ? matchedGame.price_primary : 0)) || 0,
+                oldPrice: Number(item.oldPrice ?? (matchedGame ? matchedGame.old_price_primary : 0)) || '',
+                discount: item.discount || (matchedGame ? matchedGame.discount : '') || '-',
+                inCarousel: true,
+                game: matchedGame
+            });
+        });
+    }
+
+    // 2. Juegos marcados con is_offer: true que todavía no están en el carrusel
+    allGames.forEach(g => {
+        if (!g || !g.is_offer || (g.title && g.title.startsWith('__'))) return;
+        if (gamesWithCarouselEntry.has(String(g.id))) return;
+        const edKey = String(g.offer_edition_key || 'standard').toLowerCase().trim() || 'standard';
+        const offerUid = buildOfferUid(g.id, edKey);
+        if (seenUids.has(offerUid)) return;
+        seenUids.add(offerUid);
+
+        const eds = getGameEditionsList(g);
+        const matchedEd = eds.find(e => String(e.key).toLowerCase() === edKey);
+        const edName = g.offer_edition_name || (matchedEd ? matchedEd.name : '');
+        const cover = (matchedEd && matchedEd.image) ? matchedEd.image : getImageUrl(g.image, g.title);
+
+        entries.push({
+            offerUid,
+            gameId: g.id,
+            editionKey: edKey,
+            editionName: edName,
+            title: g.title,
+            platforms: g.platforms || ['PS4', 'PS5'],
+            category: g.category || 'General',
+            image: cover,
+            price: Number(g.price_primary) || 0,
+            oldPrice: g.old_price_primary || '',
+            discount: g.discount || '-',
+            inCarousel: false,
+            game: g
+        });
+    });
+
+    return entries;
+}
+
 function renderAdminOffersView() {
     const tbody = document.getElementById('offersTableBody');
     const badgeCount = document.getElementById('badgeOffersCount');
     const activeCounter = document.getElementById('activeOffersCounter');
     if (!tbody) return;
 
-    // Juegos activos en oferta (is_offer === true o presentes en OFERTAS_SHOWCASE_DATA)
-    const offerGames = allGames.filter(g => {
-        if (g.title && g.title.startsWith('__')) return false;
-        if (g.is_offer) return true;
-        if (Array.isArray(OFERTAS_SHOWCASE_DATA) && OFERTAS_SHOWCASE_DATA.some(c => 
-            String(c.id) === String(g.id) || (c.title && c.title.toLowerCase().trim() === (g.title || '').toLowerCase().trim())
-        )) return true;
-        return false;
-    });
-
-    const count = offerGames.length;
+    const offerEntries = buildAdminOfferEntries();
+    const count = offerEntries.length;
     if (badgeCount) badgeCount.textContent = count;
-    if (activeCounter) activeCounter.textContent = `${count} ${count === 1 ? 'juego' : 'juegos'}`;
+    if (activeCounter) activeCounter.textContent = `${count} ${count === 1 ? 'oferta' : 'ofertas'}`;
 
-    if (offerGames.length === 0) {
+    if (offerEntries.length === 0) {
         tbody.innerHTML = `
             <tr>
                 <td colspan="7" style="text-align: center; padding: 36px 20px; color: var(--text-dim);">
@@ -2772,62 +2893,56 @@ function renderAdminOffersView() {
         return;
     }
 
-    tbody.innerHTML = offerGames.map(game => {
-        const img = getImageUrl(game.image, game.title);
-        const matchingShowcase = Array.isArray(OFERTAS_SHOWCASE_DATA)
-            ? OFERTAS_SHOWCASE_DATA.filter(c =>
-                String(c.id) === String(game.id) || (c.title && normalizeCatalogKey(c.title) === normalizeCatalogKey(game.title))
-            )
-            : [];
-        const inCarousel = matchingShowcase.length > 0;
-        const activeOfferEditionName = game.offer_edition_name || (matchingShowcase[0] && matchingShowcase[0].editionName) || '';
-        const editionBadgesHtml = activeOfferEditionName
-            ? `<span style="display:inline-block; background: rgba(192,132,252,0.18); color:#E9D5FF; border:1px solid rgba(192,132,252,0.4); border-radius:4px; padding:1px 6px; font-size:0.7rem; font-weight:700; margin-left:6px;"><i class="fa-solid fa-gem"></i> ${escapeHtml(activeOfferEditionName)}</span>`
+    tbody.innerHTML = offerEntries.map(entry => {
+        const uidEsc = escapeHtml(entry.offerUid).replace(/'/g, "\\'");
+        const editionBadgesHtml = entry.editionName
+            ? `<span style="display:inline-block; background: rgba(192,132,252,0.18); color:#E9D5FF; border:1px solid rgba(192,132,252,0.4); border-radius:4px; padding:1px 6px; font-size:0.7rem; font-weight:700; margin-left:6px;"><i class="fa-solid fa-gem"></i> ${escapeHtml(entry.editionName)}</span>`
             : '';
+        const uidPillHtml = `<span style="display:inline-block; background: rgba(56,189,248,0.12); color:#7DD3FC; border:1px solid rgba(56,189,248,0.3); border-radius:4px; padding:1px 5px; font-size:0.68rem; font-family: monospace; margin-right:6px;" title="ID único independiente de esta oferta">ID: ${escapeHtml(entry.offerUid)}</span>`;
 
         return `
-            <tr>
+            <tr data-offer-uid="${escapeHtml(entry.offerUid)}">
                 <td>
-                    <img src="${img}" alt="${escapeHtml(game.title)}" class="game-thumb" onerror="this.src='${FALLBACK_IMAGE}'">
+                    <img src="${entry.image}" alt="${escapeHtml(entry.title)}" class="game-thumb" onerror="this.src='${FALLBACK_IMAGE}'">
                 </td>
                 <td>
-                    <strong style="color: var(--text-white); font-size: 0.95rem;">${escapeHtml(game.title)}</strong>${editionBadgesHtml}
-                    <div style="font-size: 0.78rem; color: var(--text-dim); margin-top: 3px;">
-                        ${(game.platforms || []).join(' / ')} • ${escapeHtml(game.category || 'General')}
+                    <strong style="color: var(--text-white); font-size: 0.95rem;">${escapeHtml(entry.title)}</strong>${editionBadgesHtml}
+                    <div style="font-size: 0.78rem; color: var(--text-dim); margin-top: 4px;">
+                        ${uidPillHtml}${(entry.platforms || []).join(' / ')} • ${escapeHtml(entry.category || 'General')}
                     </div>
                 </td>
                 <td>
                     <div style="display: flex; align-items: center; gap: 4px;">
                         <span style="color: #FF5E00; font-weight: 700;">$</span>
-                        <input type="number" class="offer-inline-price-input" value="${game.price_primary || 0}" 
-                            onchange="updateOfferInlinePrice('${game.id}', 'price_primary', this.value)"
+                        <input type="number" class="offer-inline-price-input" value="${entry.price || 0}" 
+                            onchange="updateOfferInlinePrice('${uidEsc}', 'price_primary', this.value)"
                             title="Precio de oferta">
                     </div>
                 </td>
                 <td>
                     <div style="display: flex; align-items: center; gap: 4px;">
                         <span style="color: var(--text-dim); font-weight: 700;">$</span>
-                        <input type="number" class="offer-inline-price-input" value="${game.old_price_primary || ''}" 
+                        <input type="number" class="offer-inline-price-input" value="${entry.oldPrice || ''}" 
                             placeholder="Sin tachado"
-                            onchange="updateOfferInlinePrice('${game.id}', 'old_price_primary', this.value)"
+                            onchange="updateOfferInlinePrice('${uidEsc}', 'old_price_primary', this.value)"
                             title="Precio tachado anterior">
                     </div>
                 </td>
                 <td>
                     <span class="badge" style="background: rgba(255, 94, 0, 0.15); color: #FF5E00; font-weight: 800; border: 1px solid rgba(255, 94, 0, 0.3);">
-                        ${escapeHtml(game.discount || '-')}
+                        ${escapeHtml(entry.discount || '-')}
                     </span>
                 </td>
                 <td style="text-align: center;">
-                    <button type="button" class="btn-star-carousel ${inCarousel ? 'active' : ''}" 
-                        onclick="toggleCarouselOffer('${game.id}')" 
-                        title="${inCarousel ? 'Quitar del carrusel' : 'Mostrar en carrusel'}">
-                        <i class="fa-${inCarousel ? 'solid' : 'regular'} fa-star"></i>
-                        <span>${inCarousel ? 'En Carrusel' : 'No en carrusel'}</span>
+                    <button type="button" class="btn-star-carousel ${entry.inCarousel ? 'active' : ''}" 
+                        onclick="toggleCarouselOffer('${uidEsc}')" 
+                        title="${entry.inCarousel ? 'Quitar esta edición del carrusel' : 'Mostrar esta edición en el carrusel'}">
+                        <i class="fa-${entry.inCarousel ? 'solid' : 'regular'} fa-star"></i>
+                        <span>${entry.inCarousel ? 'En Carrusel' : 'No en carrusel'}</span>
                     </button>
                 </td>
                 <td style="text-align: right;">
-                    <button type="button" class="btn-remove-offer" onclick="removeGameFromOffers('${game.id}')" title="Quitar de ofertas">
+                    <button type="button" class="btn-remove-offer" onclick="removeGameFromOffers('${uidEsc}')" title="Quitar únicamente esta oferta (ID: ${escapeHtml(entry.offerUid)})">
                         <i class="fa-solid fa-trash-can"></i>
                         <span>Quitar</span>
                     </button>
@@ -2865,18 +2980,19 @@ async function addGameToOffers() {
         discount = `-${pct}%`;
     }
 
-    // Edición seleccionada para la oferta / carrusel
+    // Edición seleccionada para la oferta / carrusel (cada edición tiene su propio ID único independiente)
     const edSelect = document.getElementById('adminOfferSelectEdition');
     const selectedEdOpt = edSelect && edSelect.selectedIndex >= 0 ? edSelect.options[edSelect.selectedIndex] : null;
     const gameEditions = getGameEditionsList(game);
-    const chosenEditionKey = (gameEditions.length > 0 && selectedEdOpt && selectedEdOpt.value) ? selectedEdOpt.value : '';
+    const chosenEditionKey = (gameEditions.length > 0 && selectedEdOpt && selectedEdOpt.value) ? selectedEdOpt.value : 'standard';
     const chosenEditionName = (gameEditions.length > 0 && selectedEdOpt?.dataset?.editionName) ? selectedEdOpt.dataset.editionName : '';
+    const offerUid = buildOfferUid(game.id, chosenEditionKey);
 
     // Actualizar juego en memoria
     game.is_offer = true;
-    game.offer_edition_key = chosenEditionKey || null;
+    game.offer_edition_key = chosenEditionKey || 'standard';
     game.offer_edition_name = chosenEditionName || null;
-    if (newPrice > 0 && !chosenEditionKey) game.price_primary = newPrice;
+    if (newPrice > 0 && gameEditions.length === 0) game.price_primary = newPrice;
     game.old_price_primary = oldPrice;
     game.discount = discount || null;
 
@@ -2890,7 +3006,7 @@ async function addGameToOffers() {
         price_primary: game.price_primary,
         price_secondary: game.price_secondary,
         is_offer: true,
-        offer_edition_key: chosenEditionKey || null,
+        offer_edition_key: chosenEditionKey || 'standard',
         offer_edition_name: chosenEditionName || null,
         old_price_primary: game.old_price_primary,
         discount: game.discount,
@@ -2899,14 +3015,12 @@ async function addGameToOffers() {
     window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
     if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
 
-    // Actualizar Carrusel (siempre 1 sola entrada por juego, reemplazando duplicados previos del mismo juego)
+    // Actualizar Carrusel por ID único (offerUid = gameId__editionKey):
+    // reemplaza SOLO la misma edición si ya existía, sin borrar ni pisar otras ediciones del mismo juego
     if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
         OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(c => {
             if (!c) return false;
-            const sameGame = String(c.id) === String(game.id) ||
-                (c.title && c.title.toLowerCase().trim() === titleKey) ||
-                (c.title && normKeyVal && normalizeCatalogKey(c.title) === normKeyVal);
-            return !sameGame;
+            return getShowcaseOfferUid(c) !== offerUid.toLowerCase();
         });
 
         if (carouselCheckbox && carouselCheckbox.checked) {
@@ -2914,9 +3028,10 @@ async function addGameToOffers() {
             const chosenEdObj = chosenEditionKey ? gameEditions.find(e => e.key === chosenEditionKey) : null;
             const showcaseCover = (chosenEdObj && chosenEdObj.image) ? chosenEdObj.image : resolveGameCover(game.image, game.title, game.id);
             const showcaseItem = {
+                offerUid: offerUid,
                 id: game.id,
                 title: game.title,
-                editionKey: chosenEditionKey || null,
+                editionKey: gameEditions.length > 0 ? chosenEditionKey : null,
                 editionName: chosenEditionName || null,
                 image: showcaseCover,
                 price: effectiveOfferPrice,
@@ -2943,7 +3058,7 @@ async function addGameToOffers() {
     renderAdminOffersView();
     filterGamesList();
     updateMetrics();
-    showToast(`¡"${game.title}${chosenEditionName ? ' (' + chosenEditionName + ')' : ''}" ahora está en Oferta!`, "success");
+    showToast(`¡"${game.title}${chosenEditionName ? ' (' + chosenEditionName + ')' : ''}" agregado con ID único ${offerUid}!`, "success");
 
     // Limpiar formulario rápido
     select.value = '';
@@ -2954,188 +3069,183 @@ async function addGameToOffers() {
     if (discountInput) discountInput.value = '';
 }
 
-async function removeGameFromOffers(gameId) {
-    const game = allGames.find(g => String(g.id) === String(gameId));
-    if (!game) return;
+async function removeGameFromOffers(offerUidOrGameId) {
+    const targetRaw = String(offerUidOrGameId || '').trim();
+    const targetLower = targetRaw.toLowerCase();
+    const targetShowcaseItem = Array.isArray(OFERTAS_SHOWCASE_DATA)
+        ? OFERTAS_SHOWCASE_DATA.find(c => getShowcaseOfferUid(c) === targetLower || String(c.id) === targetRaw)
+        : null;
 
-    if (!confirm(`¿Querés quitar "${game.title}" de la sección de ofertas?\n(El juego NO se eliminará del catálogo, solo dejará de ser oferta)`)) {
+    const game = findGameForOfferEntry(targetRaw, targetShowcaseItem ? targetShowcaseItem.title : '');
+    const displayLabel = targetShowcaseItem
+        ? `${targetShowcaseItem.title}${targetShowcaseItem.editionName ? ' (' + targetShowcaseItem.editionName + ')' : ''}`
+        : (game ? game.title : targetRaw);
+
+    if (!confirm(`¿Querés quitar únicamente "${displayLabel}" (ID: ${targetRaw}) de la sección de ofertas?\n(El juego y sus demás ediciones NO se borrarán)`)) {
         return;
     }
 
-    const titleKey = (game.title || '').toLowerCase().trim();
-    const rawKey = (game.rawTitle || '').toLowerCase().trim();
-    const normKeyVal = normalizeCatalogKey(game.title || '');
-
-    // 1. Desactivar oferta en memoria en todas las entradas coincidentes
-    const affectedGames = [];
-    allGames.forEach(g => {
-        const gTitle = (g.title || '').toLowerCase().trim();
-        const gNorm = normalizeCatalogKey(g.title || '');
-        if (String(g.id) === String(gameId) || (titleKey && gTitle === titleKey) || (normKeyVal && gNorm === normKeyVal)) {
-            g.is_offer = false;
-            g.old_price_primary = null;
-            g.discount = null;
-            affectedGames.push(g);
-        }
-    });
-
-    // 2. Quitar del Carrusel (OFERTAS_SHOWCASE_DATA)
+    // 1. Quitar ÚNICAMENTE esta entrada específica por su offerUid del Carrusel
     if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
         OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(c => {
-            if (String(c.id) === String(game.id)) return false;
-            const cTitle = (c.title || '').toLowerCase().trim();
-            const cNorm = normalizeCatalogKey(c.title || '');
-            if (titleKey && cTitle === titleKey) return false;
-            if (rawKey && cTitle === rawKey) return false;
-            if (normKeyVal && cNorm === normKeyVal) return false;
-            return true;
+            if (!c) return false;
+            const cUid = getShowcaseOfferUid(c);
+            if (targetRaw.includes('__')) {
+                return cUid !== targetLower;
+            }
+            return String(c.id) !== targetRaw;
         });
     }
 
-    // 3. Persistir is_offer: false en ADMIN_CUSTOM_PRICES (__admin_overrides__)
-    if (!window.ADMIN_CUSTOM_PRICES) window.ADMIN_CUSTOM_PRICES = {};
-    const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || (normKeyVal ? window.ADMIN_CUSTOM_PRICES[normKeyVal] : null) || getUpdatedPriceForGame(game) || {};
-    const nonOfferOverride = {
-        ...existingOverride,
-        price_primary: game.price_primary,
-        price_secondary: game.price_secondary,
-        is_offer: false,
-        offer_edition_key: null,
-        offer_edition_name: null,
-        old_price_primary: null,
-        discount: null,
-        manual_after_fa2: true
-    };
-    if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = nonOfferOverride;
-    if (rawKey) window.ADMIN_CUSTOM_PRICES[rawKey] = nonOfferOverride;
-    if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = nonOfferOverride;
+    // 2. Comprobar si todavía quedan OTRAS ediciones de este mismo juego en el Carrusel
+    const stillHasOtherOfferEntries = game && Array.isArray(OFERTAS_SHOWCASE_DATA) && OFERTAS_SHOWCASE_DATA.some(c => {
+        if (!c) return false;
+        return String(c.id) === String(game.id) || normalizeCatalogKey(c.title) === normalizeCatalogKey(game.title);
+    });
 
-    // 4. Actualizar directamente en Supabase (tabla games + __admin_overrides__ + __offers_showcase__)
     const sb = initSupabase();
-    if (sb) {
-        try {
-            for (const ag of affectedGames) {
-                if (ag.id !== undefined && ag.id !== null) {
+
+    if (game && !stillHasOtherOfferEntries) {
+        const titleKey = (game.title || '').toLowerCase().trim();
+        const rawKey = (game.rawTitle || '').toLowerCase().trim();
+        const normKeyVal = normalizeCatalogKey(game.title || '');
+
+        game.is_offer = false;
+        game.offer_edition_key = null;
+        game.offer_edition_name = null;
+        game.old_price_primary = null;
+        game.discount = null;
+
+        if (!window.ADMIN_CUSTOM_PRICES) window.ADMIN_CUSTOM_PRICES = {};
+        const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || (normKeyVal ? window.ADMIN_CUSTOM_PRICES[normKeyVal] : null) || getUpdatedPriceForGame(game) || {};
+        const nonOfferOverride = {
+            ...existingOverride,
+            price_primary: game.price_primary,
+            price_secondary: game.price_secondary,
+            is_offer: false,
+            offer_edition_key: null,
+            offer_edition_name: null,
+            old_price_primary: null,
+            discount: null,
+            manual_after_fa2: true
+        };
+        if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = nonOfferOverride;
+        if (rawKey) window.ADMIN_CUSTOM_PRICES[rawKey] = nonOfferOverride;
+        if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = nonOfferOverride;
+
+        if (sb) {
+            try {
+                if (game.id !== undefined && game.id !== null) {
                     await sb.from('games').update({
                         is_offer: false,
                         old_price_primary: null,
                         discount: null,
                         updated_at: new Date().toISOString()
-                    }).eq('id', ag.id);
+                    }).eq('id', game.id);
                 }
+            } catch (err) {
+                console.warn("Aviso al desactivar oferta en tabla games:", err);
             }
-            if (game.title) {
-                await sb.from('games').update({
-                    is_offer: false,
-                    old_price_primary: null,
-                    discount: null,
-                    updated_at: new Date().toISOString()
-                }).ilike('title', game.title);
-            }
-            if (game.rawTitle && game.rawTitle.toLowerCase() !== (game.title || '').toLowerCase()) {
-                await sb.from('games').update({
-                    is_offer: false,
-                    old_price_primary: null,
-                    discount: null,
-                    updated_at: new Date().toISOString()
-                }).ilike('title', game.rawTitle);
-            }
-        } catch (err) {
-            console.warn("Aviso al desactivar oferta en tabla games:", err);
+            await persistAdminOverridesToSupabase(sb);
         }
-        await persistAdminOverridesToSupabase(sb);
     }
 
     await saveAllOffersChanges();
     renderAdminOffersView();
     filterGamesList();
     updateMetrics();
-    showToast(`"${game.title}" se quitó de las ofertas permanentemente`, "info");
+    showToast(`Se quitó únicamente "${displayLabel}" (ID: ${targetRaw}) sin afectar otras ediciones`, "info");
 }
 
-async function toggleCarouselOffer(gameId) {
-    const game = allGames.find(g => String(g.id) === String(gameId));
-    if (!game) return;
+async function toggleCarouselOffer(offerUidOrGameId) {
+    const targetRaw = String(offerUidOrGameId || '').trim();
+    const targetLower = targetRaw.toLowerCase();
 
     if (typeof OFERTAS_SHOWCASE_DATA === 'undefined' || !Array.isArray(OFERTAS_SHOWCASE_DATA)) {
         window.OFERTAS_SHOWCASE_DATA = [];
     }
 
-    const titleKey = (game.title || '').toLowerCase().trim();
-    const normKeyVal = normalizeCatalogKey(game.title || '');
-    const idx = OFERTAS_SHOWCASE_DATA.findIndex(c => 
-        String(c.id) === String(game.id) ||
-        (c.title && c.title.toLowerCase().trim() === titleKey) ||
-        (c.title && normKeyVal && normalizeCatalogKey(c.title) === normKeyVal)
-    );
+    const idx = OFERTAS_SHOWCASE_DATA.findIndex(c => getShowcaseOfferUid(c) === targetLower);
+    const game = findGameForOfferEntry(targetRaw, idx >= 0 ? OFERTAS_SHOWCASE_DATA[idx].title : '');
 
     if (idx >= 0) {
-        OFERTAS_SHOWCASE_DATA.splice(idx, 1);
-        showToast(`"${game.title}" quitado del carrusel`, "info");
-    } else {
+        const removed = OFERTAS_SHOWCASE_DATA.splice(idx, 1)[0];
+        showToast(`"${removed.title}${removed.editionName ? ' (' + removed.editionName + ')' : ''}" quitado del carrusel`, "info");
+    } else if (game) {
+        const edKey = targetRaw.includes('__') ? targetRaw.split('__')[1] : (game.offer_edition_key || 'standard');
+        const eds = getGameEditionsList(game);
+        const edObj = eds.find(e => String(e.key).toLowerCase() === edKey);
+        const offerUid = buildOfferUid(game.id, edKey);
+        const priceVal = (edObj && edObj.pricePrimary) ? edObj.pricePrimary : (game.price_primary || 0);
         OFERTAS_SHOWCASE_DATA.push({
+            offerUid,
             id: game.id,
             title: game.title,
-            image: resolveGameCover(game.image, game.title),
-            price: game.price_primary || 0,
-            newPrice: game.price_primary || 0,
-            oldPrice: game.old_price_primary || (game.price_primary ? Math.round(game.price_primary * 1.3) : 0),
+            editionKey: edObj ? edObj.key : null,
+            editionName: edObj ? edObj.name : null,
+            image: (edObj && edObj.image) ? edObj.image : resolveGameCover(game.image, game.title, game.id),
+            price: priceVal,
+            newPrice: priceVal,
+            oldPrice: game.old_price_primary || (priceVal ? Math.round(priceVal * 1.3) : 0),
             discount: game.discount || '-25%',
             platforms: game.platforms || ["PS4", "PS5"],
             description: game.description || "Oferta digital exclusiva",
             tag: "OFERTA DESTACADA"
         });
-        showToast(`"${game.title}" añadido al carrusel`, "success");
+        showToast(`"${game.title}${edObj ? ' (' + edObj.name + ')' : ''}" añadido al carrusel`, "success");
     }
 
     await saveAllOffersChanges();
     renderAdminOffersView();
 }
 
-async function updateOfferInlinePrice(gameId, field, value) {
-    const game = allGames.find(g => String(g.id) === String(gameId));
-    if (!game) return;
-
+async function updateOfferInlinePrice(offerUidOrGameId, field, value) {
+    const targetRaw = String(offerUidOrGameId || '').trim();
+    const targetLower = targetRaw.toLowerCase();
     const numVal = parseNumber(value);
-    game[field] = numVal;
 
-    // Recalcular descuento si tiene precio anterior y nuevo
-    if (game.price_primary && game.old_price_primary && game.price_primary < game.old_price_primary) {
-        const pct = Math.round(((game.old_price_primary - game.price_primary) / game.old_price_primary) * 100);
-        game.discount = `-${pct}%`;
+    const item = Array.isArray(OFERTAS_SHOWCASE_DATA)
+        ? OFERTAS_SHOWCASE_DATA.find(c => getShowcaseOfferUid(c) === targetLower)
+        : null;
+    const game = findGameForOfferEntry(targetRaw, item ? item.title : '');
+
+    if (item) {
+        if (field === 'price_primary') {
+            item.price = numVal;
+            item.newPrice = numVal;
+        }
+        if (field === 'old_price_primary') {
+            item.oldPrice = numVal;
+        }
+        if (item.newPrice && item.oldPrice && item.newPrice < item.oldPrice) {
+            const pct = Math.round(((item.oldPrice - item.newPrice) / item.oldPrice) * 100);
+            item.discount = `-${pct}%`;
+        }
     }
 
-    const titleKey = (game.title || '').toLowerCase().trim();
-    const normKeyVal = normalizeCatalogKey(game.title || '');
-
-    // Actualizar en ADMIN_CUSTOM_PRICES (__admin_overrides__)
-    if (!window.ADMIN_CUSTOM_PRICES) window.ADMIN_CUSTOM_PRICES = {};
-    const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || (normKeyVal ? window.ADMIN_CUSTOM_PRICES[normKeyVal] : null) || getUpdatedPriceForGame(game) || {};
-    const updatedOfferOverride = {
-        ...existingOverride,
-        price_primary: game.price_primary,
-        price_secondary: game.price_secondary,
-        is_offer: Boolean(game.is_offer),
-        old_price_primary: game.old_price_primary,
-        discount: game.discount
-    };
-    if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
-    if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
-
-    // Actualizar en OFERTAS_SHOWCASE_DATA si está
-    if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
-        const item = OFERTAS_SHOWCASE_DATA.find(c => 
-            String(c.id) === String(game.id) ||
-            (c.title && c.title.toLowerCase().trim() === titleKey) ||
-            (c.title && normKeyVal && normalizeCatalogKey(c.title) === normKeyVal)
-        );
-        if (item) {
-            if (field === 'price_primary') {
-                item.price = numVal;
-                item.newPrice = numVal;
+    if (game) {
+        const isPrimarySingle = !item || !item.editionKey || item.editionKey === 'standard';
+        if (isPrimarySingle) {
+            game[field] = numVal;
+            if (game.price_primary && game.old_price_primary && game.price_primary < game.old_price_primary) {
+                const pct = Math.round(((game.old_price_primary - game.price_primary) / game.old_price_primary) * 100);
+                game.discount = `-${pct}%`;
             }
-            if (field === 'old_price_primary') item.oldPrice = numVal;
-            if (game.discount) item.discount = game.discount;
+            const titleKey = (game.title || '').toLowerCase().trim();
+            const normKeyVal = normalizeCatalogKey(game.title || '');
+            if (!window.ADMIN_CUSTOM_PRICES) window.ADMIN_CUSTOM_PRICES = {};
+            const existingOverride = window.ADMIN_CUSTOM_PRICES[titleKey] || (normKeyVal ? window.ADMIN_CUSTOM_PRICES[normKeyVal] : null) || getUpdatedPriceForGame(game) || {};
+            const updatedOfferOverride = {
+                ...existingOverride,
+                price_primary: game.price_primary,
+                price_secondary: game.price_secondary,
+                is_offer: Boolean(game.is_offer),
+                old_price_primary: game.old_price_primary,
+                discount: game.discount,
+                manual_after_fa2: true
+            };
+            if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
+            if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
         }
     }
 

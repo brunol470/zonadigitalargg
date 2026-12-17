@@ -361,6 +361,29 @@ function isGameHiddenFromCatalog(game) {
     return false;
 }
 
+function buildDeletedNormSet() {
+    const restoredSet = new Set((window.RESTORED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t)));
+    const set = new Set([
+        ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t)),
+        ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
+    ]);
+    restoredSet.forEach(rk => {
+        const adminOv = window.ADMIN_CUSTOM_PRICES && (window.ADMIN_CUSTOM_PRICES[rk] || Object.entries(window.ADMIN_CUSTOM_PRICES).find(([k]) => normalizeCatalogKey(k) === rk)?.[1]);
+        if (!(adminOv && adminOv.manual_after_fa2 === true && adminOv.deleted === true)) {
+            set.delete(rk);
+        }
+    });
+    return set;
+}
+
+function getShowcaseOfferUid(item) {
+    if (!item) return '';
+    if (item.offerUid) return String(item.offerUid).toLowerCase().trim();
+    const nk = normalizeCatalogKey(item.title || '');
+    const edKey = String(item.editionKey || 'standard').toLowerCase().trim();
+    return `${nk}__${edKey}`;
+}
+
 function applyAdminOverridesToLocalGames() {
     if (typeof GAMES_DATA === 'undefined' || !Array.isArray(GAMES_DATA)) return;
     if (window.ADMIN_CUSTOM_PRICES && typeof window.ADMIN_CUSTOM_PRICES === 'object') {
@@ -374,10 +397,7 @@ function applyAdminOverridesToLocalGames() {
             }
         });
     }
-    const deletedNormSet = new Set([
-        ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t)),
-        ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
-    ]);
+    const deletedNormSet = buildDeletedNormSet();
 
     for (let i = GAMES_DATA.length - 1; i >= 0; i--) {
         const g = GAMES_DATA[i];
@@ -435,7 +455,13 @@ function getUpdatedPriceForGame(game) {
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
         const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
         if (adminOv) {
-            if (adminOv.deleted === true || adminOv.manual_after_fa2 === true || !bf2Ov) {
+            if (adminOv.manual_after_fa2 === true) {
+                return adminOv;
+            }
+            if (adminOv.deleted === true && !(bf2Ov && bf2Ov.deleted === false)) {
+                return adminOv;
+            }
+            if (!bf2Ov) {
                 return adminOv;
             }
             return { ...adminOv, ...bf2Ov };
@@ -764,12 +790,9 @@ async function syncCatalogWithSupabase() {
             });
         }
 
-        const deletedNormSet = new Set([
-            ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t)),
-            ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
-        ]);
+        const deletedNormSet = buildDeletedNormSet();
 
-        // Limpiar OFERTAS_SHOWCASE_DATA de juegos eliminados, duplicados o con is_offer: false explícito
+        // Limpiar OFERTAS_SHOWCASE_DATA de juegos eliminados, duplicados (por ID único juego+edición) o con is_offer: false explícito
         if (typeof OFERTAS_SHOWCASE_DATA !== 'undefined' && Array.isArray(OFERTAS_SHOWCASE_DATA)) {
             if (Array.isArray(window.FEATURED_NEW_CAROUSEL_OFFERS)) {
                 window.FEATURED_NEW_CAROUSEL_OFFERS.slice().reverse().forEach(feat => {
@@ -777,19 +800,21 @@ async function syncCatalogWithSupabase() {
                     if (deletedNormSet.has(fNk)) return;
                     const ov = getUpdatedPriceForGame(feat);
                     if (ov && (ov.deleted === true || ov.is_offer === false || (ov.availability === 'sin_stock' && ov.out_of_stock_visibility === 'ocultar'))) return;
-                    const exists = OFERTAS_SHOWCASE_DATA.some(c => normalizeCatalogKey(c.title) === fNk);
-                    if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat });
+                    const fUid = getShowcaseOfferUid(feat);
+                    const exists = OFERTAS_SHOWCASE_DATA.some(c => getShowcaseOfferUid(c) === fUid || normalizeCatalogKey(c.title) === fNk);
+                    if (!exists) OFERTAS_SHOWCASE_DATA.unshift({ ...feat, offerUid: feat.offerUid || `${feat.id}__${feat.editionKey || 'standard'}` });
                 });
             }
-            const seenShowcaseKeys = new Set();
+            const seenShowcaseUids = new Set();
             OFERTAS_SHOWCASE_DATA = OFERTAS_SHOWCASE_DATA.filter(item => {
                 if (!item || !item.title) return false;
                 const nk = normalizeCatalogKey(item.title);
                 if (deletedNormSet.has(nk)) return false;
-                if (seenShowcaseKeys.has(nk)) return false;
+                const uid = getShowcaseOfferUid(item);
+                if (seenShowcaseUids.has(uid)) return false;
                 const ov = getUpdatedPriceForGame(item);
                 if (ov && (ov.deleted === true || ov.is_offer === false || (ov.availability === 'sin_stock' && ov.out_of_stock_visibility === 'ocultar'))) return false;
-                seenShowcaseKeys.add(nk);
+                seenShowcaseUids.add(uid);
                 return true;
             });
             if (typeof renderOffersShowcase === 'function') renderOffersShowcase();
@@ -935,10 +960,7 @@ async function syncCatalogWithSupabase() {
 
         // Fusionar juegos de Supabase con los locales (excluyendo juegos eliminados y «Español Latino»)
         if (typeof GAMES_DATA !== 'undefined') {
-            const deletedNormSet = new Set([
-                ...(window.DELETED_GAMES_LIST || []).map(t => normalizeCatalogKey(t)),
-                ...(window.RETIRED_CATALOG_TITLES || []).map(t => normalizeCatalogKey(t))
-            ]);
+            const deletedNormSet = buildDeletedNormSet();
             const validDbGames = ps4ps5Games.filter(g => {
                 if (isEspanolLatinoTitle(g.title) || isEspanolLatinoTitle(g.rawTitle)) return false;
                 if (deletedNormSet.has(normalizeCatalogKey(g.title)) || deletedNormSet.has(normalizeCatalogKey(g.rawTitle))) return false;
@@ -3556,7 +3578,9 @@ function renderOffersShowcase() {
             effectiveDiscount = `-${pct}%`;
         }
 
-        const effectiveCover = resolveGameCover(offer.image || (matchedGame ? matchedGame.image : ''), offer.title, offer.id);
+        const effectiveCover = (offer.editionKey && offer.image)
+            ? offer.image
+            : resolveGameCover(offer.image || (matchedGame ? matchedGame.image : ''), offer.title, offer.id);
         const effectivePlatform = offer.platform || (matchedGame && matchedGame.platforms ? matchedGame.platforms.join(' / ') : 'PS4 / PS5');
         const displayTitle = matchedGame ? matchedGame.title : offer.title;
         const cleanTag = (offer.tag && !offer.tag.toLowerCase().includes('edition') && !offer.tag.toLowerCase().includes('edición'))

@@ -43,7 +43,16 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <link rel="stylesheet" href="style.css?v=12.0">
+    <link rel="stylesheet" href="style.css?v=13.0">
+    <style>
+        @media (max-width: 768px) {
+            .game-card, .card-body { min-width: 0; overflow: hidden; }
+            .card-pricing { overflow: hidden; box-sizing: border-box; width: 100%; }
+            .price-row { flex-wrap: wrap; gap: 2px 4px; min-width: 0; }
+            .price-amount-group { display: inline-flex !important; flex-direction: column !important; align-items: flex-end !important; gap: 1px !important; line-height: 1.1 !important; margin-left: auto !important; max-width: 100% !important; }
+            .old-price { display: block !important; font-size: 0.62rem !important; line-height: 1 !important; }
+        }
+    </style>
 </head>
 <body>
 

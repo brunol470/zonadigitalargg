@@ -961,9 +961,13 @@ async function syncCatalogWithSupabase() {
         // Fusionar juegos de Supabase con los locales (excluyendo juegos eliminados y «Español Latino»)
         if (typeof GAMES_DATA !== 'undefined') {
             const deletedNormSet = buildDeletedNormSet();
+            const seenDbNormKeys = new Set();
             const validDbGames = ps4ps5Games.filter(g => {
                 if (isEspanolLatinoTitle(g.title) || isEspanolLatinoTitle(g.rawTitle)) return false;
-                if (deletedNormSet.has(normalizeCatalogKey(g.title)) || deletedNormSet.has(normalizeCatalogKey(g.rawTitle))) return false;
+                const gnk = normalizeCatalogKey(g.title);
+                if (deletedNormSet.has(gnk) || deletedNormSet.has(normalizeCatalogKey(g.rawTitle))) return false;
+                if (seenDbNormKeys.has(gnk)) return false;
+                seenDbNormKeys.add(gnk);
                 return true;
             });
             const dbKeys = new Set();

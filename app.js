@@ -369,7 +369,7 @@ function buildDeletedNormSet() {
     ]);
     restoredSet.forEach(rk => {
         const adminOv = window.ADMIN_CUSTOM_PRICES && (window.ADMIN_CUSTOM_PRICES[rk] || Object.entries(window.ADMIN_CUSTOM_PRICES).find(([k]) => normalizeCatalogKey(k) === rk)?.[1]);
-        if (!(adminOv && adminOv.manual_after_fa2 === true && adminOv.deleted === true)) {
+        if (!(adminOv && adminOv.manual_after_nav26 === true && adminOv.deleted === true)) {
             set.delete(rk);
         }
     });
@@ -455,7 +455,7 @@ function getUpdatedPriceForGame(game) {
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
         const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
         if (adminOv) {
-            if (adminOv.manual_after_fa2 === true) {
+            if (adminOv.manual_after_nav26 === true) {
                 return adminOv;
             }
             if (adminOv.deleted === true && !(bf2Ov && bf2Ov.deleted === false)) {

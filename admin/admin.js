@@ -112,7 +112,7 @@ function buildDeletedNormSet() {
     ]);
     restoredSet.forEach(rk => {
         const adminOv = window.ADMIN_CUSTOM_PRICES && (window.ADMIN_CUSTOM_PRICES[rk] || Object.entries(window.ADMIN_CUSTOM_PRICES).find(([k]) => normalizeCatalogKey(k) === rk)?.[1]);
-        if (!(adminOv && adminOv.manual_after_fa2 === true && adminOv.deleted === true)) {
+        if (!(adminOv && adminOv.manual_after_nav26 === true && adminOv.deleted === true)) {
             set.delete(rk);
         }
     });
@@ -265,7 +265,7 @@ function getUpdatedPriceForGame(game) {
     if (typeof window !== 'undefined' && window.ADMIN_CUSTOM_PRICES) {
         const adminOv = window.ADMIN_CUSTOM_PRICES[t] || (nk ? window.ADMIN_CUSTOM_PRICES[nk] : null);
         if (adminOv) {
-            if (adminOv.manual_after_fa2 === true) {
+            if (adminOv.manual_after_nav26 === true) {
                 return adminOv;
             }
             if (adminOv.deleted === true && !(bf2Ov && bf2Ov.deleted === false)) {
@@ -1428,7 +1428,7 @@ async function changeAvailability(gameId, newStatus, selectElement) {
                 ...existingOverride,
                 availability: newStatus,
                 out_of_stock_visibility: existingOverride.out_of_stock_visibility || game.out_of_stock_visibility || 'mostrar',
-                manual_after_fa2: true
+                manual_after_nav26: true
             };
             window.ADMIN_CUSTOM_PRICES[titleKey] = updatedEntry;
             if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedEntry;
@@ -1464,7 +1464,7 @@ async function changeOutOfStockVisibility(gameId, visibilityMode, selectElement)
             ...existingOverride,
             availability: game.availability || 'sin_stock',
             out_of_stock_visibility: mode,
-            manual_after_fa2: true
+            manual_after_nav26: true
         };
         window.ADMIN_CUSTOM_PRICES[titleKey] = updatedEntry;
         if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedEntry;
@@ -1998,7 +1998,7 @@ async function saveGame(e) {
             has_editions: hasEditions,
             editions_list: hasEditions ? validatedEditions : [],
             deleted: false,
-            manual_after_fa2: true
+            manual_after_nav26: true
         };
         if (hasEditions && validatedEditions.length >= 2) {
             customPriceEntry.price_primary_ultimate = validatedEditions[1].pricePrimary;
@@ -3010,7 +3010,7 @@ async function addGameToOffers() {
         offer_edition_name: chosenEditionName || null,
         old_price_primary: game.old_price_primary,
         discount: game.discount,
-        manual_after_fa2: true
+        manual_after_nav26: true
     };
     window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
     if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;
@@ -3127,7 +3127,7 @@ async function removeGameFromOffers(offerUidOrGameId) {
             offer_edition_name: null,
             old_price_primary: null,
             discount: null,
-            manual_after_fa2: true
+            manual_after_nav26: true
         };
         if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = nonOfferOverride;
         if (rawKey) window.ADMIN_CUSTOM_PRICES[rawKey] = nonOfferOverride;
@@ -3242,7 +3242,7 @@ async function updateOfferInlinePrice(offerUidOrGameId, field, value) {
                 is_offer: Boolean(game.is_offer),
                 old_price_primary: game.old_price_primary,
                 discount: game.discount,
-                manual_after_fa2: true
+                manual_after_nav26: true
             };
             if (titleKey) window.ADMIN_CUSTOM_PRICES[titleKey] = updatedOfferOverride;
             if (normKeyVal) window.ADMIN_CUSTOM_PRICES[normKeyVal] = updatedOfferOverride;

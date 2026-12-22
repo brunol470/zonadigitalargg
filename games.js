@@ -74,8 +74,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "deportes",
-        "pricePrimary": 55000,
-        "priceSecondary": 35000,
+        "pricePrimary": 28700,
+        "priceSecondary": 16600,
         "pricePrimaryPS4": 40000,
         "priceSecondaryPS4": 35000,
         "isOffer": false,
@@ -95,8 +95,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 55000,
-                "priceSecondary": 35000,
+                "pricePrimary": 28700,
+                "priceSecondary": 16600,
                 "image": "fc 27sta.avif",
                 "id": "1__standard"
             },
@@ -203,10 +203,10 @@ let GAMES_DATA = [
         "genre": "Acción / Superhéroes / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 98 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -250,7 +250,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9500,
+                "image": "gta 5.jpg",
+                "id": "6__standard"
+            },
+            {
+                "id": "6__great_white_shark_ps5",
+                "key": "great_white_shark_ps5",
+                "name": "Great White Shark Bundle (PS5)",
+                "pricePrimary": 25900,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0815/f89463273ffb99f1c4030315c4fdddcdc01535223a80721c.png"
+            }
+        ]
     },
     {
         "id": 7,
@@ -260,10 +279,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 25000,
-        "priceSecondary": 17500,
-        "pricePrimaryPS4": 19000,
-        "priceSecondaryPS4": 11000,
+        "pricePrimary": 29900,
+        "priceSecondary": 17300,
+        "pricePrimaryPS4": 25100,
+        "priceSecondaryPS4": 14600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -272,10 +291,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Mitología nórdica",
         "languages": "Español, Inglés",
         "size": "Aprox. 84 GB en PS5 / 106 GB en PS4",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 8,
@@ -284,41 +303,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "sparking-zero.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2216/cbb03393f0ab1149f2b89a8194ce19e596a24fa5bec6526a.png",
         "description": "El sucesor legendario de la saga Budokai Tenkaichi. Batallas tridimensionales con más de 180 guerreros con poderes destructivos, transformaciones en tiempo real y gráficos de última generación.",
         "genre": "Lucha / Anime / Competitivo",
         "languages": "Voces en Japonés e Inglés, Textos en Español",
         "size": "Aprox. 30 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29892,
-                "priceSecondary": 21500,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2216/cbb03393f0ab1149f2b89a8194ce19e596a24fa5bec6526a.png",
                 "id": "8__standard"
             },
             {
-                "key": "legendaria",
-                "name": "Edición Legendaria",
-                "pricePrimary": 77380,
-                "priceSecondary": 55700,
-                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2422/2d17d481310a0b5d110d0533aea79988ce05e3cb930775b4.png",
-                "id": "8__legendaria"
+                "id": "8__legendary",
+                "key": "legendary",
+                "name": "Legendary Edition",
+                "pricePrimary": 71600,
+                "priceSecondary": 41500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2422/2d17d481310a0b5d110d0533aea79988ce05e3cb930775b4.png"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 9,
@@ -327,10 +346,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 9300,
+        "priceSecondary": 5400,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -376,10 +395,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 39000,
+        "priceSecondary": 22600,
+        "pricePrimaryPS4": 39000,
+        "priceSecondaryPS4": 22600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -388,10 +407,10 @@ let GAMES_DATA = [
         "genre": "Rol de Acción (RPG) / Souls-like / Fantasía",
         "languages": "Voces en Inglés, Textos en Español",
         "size": "Aprox. 60 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 12,
@@ -401,10 +420,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 11000,
-        "priceSecondary": 7900,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7900,
+        "pricePrimary": 11600,
+        "priceSecondary": 6700,
+        "pricePrimaryPS4": 11600,
+        "priceSecondaryPS4": 6700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -426,10 +445,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 11000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 8800,
+        "priceSecondary": 5100,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -438,10 +457,10 @@ let GAMES_DATA = [
         "genre": "Rol de Acción / Mundo Abierto / Magia",
         "languages": "Español, Inglés",
         "size": "Aprox. 80 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 14,
@@ -451,10 +470,10 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "aventura",
-        "pricePrimary": 17066,
-        "priceSecondary": 12300,
-        "pricePrimaryPS4": 17066,
-        "priceSecondaryPS4": 12300,
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
+        "pricePrimaryPS4": 16500,
+        "priceSecondaryPS4": 9600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -476,10 +495,10 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "accion",
-        "pricePrimary": 15000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 15000,
-        "priceSecondaryPS4": 10000,
+        "pricePrimary": 8700,
+        "priceSecondary": 5000,
+        "pricePrimaryPS4": 8700,
+        "priceSecondaryPS4": 5000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -488,10 +507,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Superhéroes / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 53 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 16,
@@ -501,10 +520,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 10070,
-        "priceSecondary": 7300,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 7300,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
+        "pricePrimaryPS4": 9800,
+        "priceSecondaryPS4": 5700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -513,10 +532,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Cooperativo / Plataformas",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 17,
@@ -588,10 +607,10 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos en tercera persona / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 15 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 20,
@@ -601,10 +620,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8162,
-        "priceSecondary": 5900,
-        "pricePrimaryPS4": 8162,
-        "priceSecondaryPS4": 5900,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -613,10 +632,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Superhéroes / Sigilo",
         "languages": "Español, Inglés",
         "size": "Aprox. 75 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 21,
@@ -626,10 +645,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 8162,
-        "priceSecondary": 5900,
-        "pricePrimaryPS4": 8162,
-        "priceSecondaryPS4": 5900,
+        "pricePrimary": 7500,
+        "priceSecondary": 4400,
+        "pricePrimaryPS4": 7500,
+        "priceSecondaryPS4": 4400,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -750,8 +769,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 25122,
-        "priceSecondary": 18100,
+        "pricePrimary": 18800,
+        "priceSecondary": 10900,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -762,10 +781,10 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 90 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 27,
@@ -775,10 +794,10 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "accion",
-        "pricePrimary": 20670,
-        "priceSecondary": 14900,
-        "pricePrimaryPS4": 20670,
-        "priceSecondaryPS4": 14900,
+        "pricePrimary": 20800,
+        "priceSecondary": 12100,
+        "pricePrimaryPS4": 20800,
+        "priceSecondaryPS4": 12100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -787,10 +806,10 @@ let GAMES_DATA = [
         "genre": "Acción / Mundo Abierto / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 28,
@@ -800,10 +819,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 9000,
-        "priceSecondary": 8200,
-        "pricePrimaryPS4": 9000,
-        "priceSecondaryPS4": 8200,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": 30500,
+        "priceSecondaryPS4": 17700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -812,10 +831,10 @@ let GAMES_DATA = [
         "genre": "RPG / Acción / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 35 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 29,
@@ -874,8 +893,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 16500,
-        "priceSecondary": 9500,
+        "pricePrimary": 10600,
+        "priceSecondary": 6100,
         "pricePrimaryPS4": 16500,
         "priceSecondaryPS4": 9500,
         "isOffer": false,
@@ -895,8 +914,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 16500,
-                "priceSecondary": 9500,
+                "pricePrimary": 10600,
+                "priceSecondary": 6100,
                 "image": "assasimvalha.jpg",
                 "id": "31__standard"
             },
@@ -915,6 +934,14 @@ let GAMES_DATA = [
                 "priceSecondary": 17800,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2206/TEWtiC5LVtpSL7fEGQhGCOEu.png",
                 "id": "31__ragnarok"
+            },
+            {
+                "id": "31__complete",
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 4400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/0415/ftIpLCoyHCsWzH3EjYH6B9Mh.png"
             }
         ]
     },
@@ -951,10 +978,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 7314,
-        "priceSecondary": 5300,
-        "pricePrimaryPS4": 7314,
-        "priceSecondaryPS4": 5300,
+        "pricePrimary": 7000,
+        "priceSecondary": 4100,
+        "pricePrimaryPS4": 7000,
+        "priceSecondaryPS4": 4100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -963,10 +990,10 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 34,
@@ -1001,8 +1028,8 @@ let GAMES_DATA = [
             "PS4"
         ],
         "category": "accion",
-        "pricePrimary": 36676,
-        "priceSecondary": 26400,
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
         "pricePrimaryPS4": 36676,
         "priceSecondaryPS4": 26400,
         "isOffer": true,
@@ -1013,10 +1040,29 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Zombis / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 100 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Zombies Chronicles Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "codblack3.jpg",
+                "id": "35__standard"
+            },
+            {
+                "id": "35__deluxe",
+                "key": "deluxe",
+                "name": "Zombies Chronicles Deluxe",
+                "pricePrimary": 35400,
+                "priceSecondary": 20500,
+                "image": "codblack3.jpg"
+            }
+        ]
     },
     {
         "id": 42,
@@ -1053,12 +1099,12 @@ let GAMES_DATA = [
                 "id": "42__standard"
             },
             {
-                "key": "years_1_2",
+                "key": "fighters_1_2",
                 "name": "Years 1-2 Fighters Edition",
-                "pricePrimary": 37100,
-                "priceSecondary": 26700,
+                "pricePrimary": 39000,
+                "priceSecondary": 22600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2004/19a29163af7681e5a48728d018de9539d00eb08a6738adec.png",
-                "id": "42__years_1_2"
+                "id": "42__fighters_1_2"
             }
         ]
     },
@@ -1093,22 +1139,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 34874,
-        "priceSecondary": 25100,
+        "pricePrimary": 24300,
+        "priceSecondary": 14100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "borderlands-4.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/7c5546b3439d6f2a871b6d1e957b1718fe629bb5b064b8da.png",
         "description": "La legendaria saga de looter-shooters regresa con una entrega colosal en PlayStation 5. Explorá un nuevo planeta desconocido, dominá miles de millones de armas extravagantes y jugá en solitario o en cooperativo para derrotar a las nuevas y peligrosas amenazas del universo.",
         "genre": "Acción / Disparos en primera persona / RPG / Cooperativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 75 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 24300,
+                "priceSecondary": 14100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/7c5546b3439d6f2a871b6d1e957b1718fe629bb5b064b8da.png",
+                "id": "46__standard"
+            },
+            {
+                "id": "46__super_deluxe",
+                "key": "super_deluxe",
+                "name": "Super Deluxe Edition",
+                "pricePrimary": 43100,
+                "priceSecondary": 25000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/f6d5bad2e5f3ac0e4955c13922699c918917d271fada7fbb.png"
+            }
+        ]
     },
     {
         "id": 47,
@@ -1142,41 +1207,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 48442,
-        "priceSecondary": 34900,
+        "pricePrimary": 42200,
+        "priceSecondary": 24500,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "lego-batman.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/3302f35b66691aa405aee31624c0c95fe73081be8e0c75bb.png",
         "description": "Recorré las calles de Gotham City junto al Dúo Dinámico y la Liga de la Justicia. Resolvé acertijos, desbloqueá decenas de trajes y villanos clásicos de DC con el inigualable humor y diversión cooperativa de LEGO para toda la familia.",
         "genre": "Aventura / Acción / Familiar / Superhéroes",
         "languages": "Español, Inglés",
         "size": "Aprox. 25 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 48442,
-                "priceSecondary": 34900,
+                "pricePrimary": 42200,
+                "priceSecondary": 24500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/3302f35b66691aa405aee31624c0c95fe73081be8e0c75bb.png",
                 "id": "48__standard"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
-                "pricePrimary": 62646,
-                "priceSecondary": 45100,
+                "pricePrimary": 53400,
+                "priceSecondary": 31000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1118/04a1dccd62834eabfac097824ab1c352ea2b39ca8a092228.png",
                 "id": "48__deluxe"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 49,
@@ -1210,65 +1275,84 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 9116,
-        "priceSecondary": 6600,
+        "pricePrimary": 8800,
+        "priceSecondary": 5100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "nfs-unbound.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/wN4mS0adbyqFvKLTTgdBor67.png",
         "description": "Competí contra el reloj, burlá a la policía y participá en las eliminatorias semanales para llegar a The Grand, la carrera callejera definitiva de Lakeshore. Llená tu garaje de autos personalizados con un estilo visual graffiti revolucionario y banda sonora de primer nivel.",
         "genre": "Carreras / Conducción / Tuning / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 35 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8800,
+                "priceSecondary": 5100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/wN4mS0adbyqFvKLTTgdBor67.png",
+                "id": "50__standard"
+            },
+            {
+                "id": "50__ultimate_collection",
+                "key": "ultimate_collection",
+                "name": "Ultimate Collection",
+                "pricePrimary": 14500,
+                "priceSecondary": 8400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1419/14c01a05e7a3897365d77740cec4ed287e95b33a143ff89f.png"
+            }
+        ]
     },
     {
         "id": 51,
-        "title": "Forza Horizon 5: Edición Deluxe",
+        "title": "Forza Horizon 5",
         "platforms": [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 25546,
-        "priceSecondary": 18400,
+        "pricePrimary": 25100,
+        "priceSecondary": 14600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "forza-horizon-5.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
         "description": "Explorá los paisajes cambiantes y vibrantes de México en un mundo abierto sin límites con cientos de los mejores autos del mundo. La Edición Deluxe incluye el juego completo y el pase de autos con decenas de vehículos exclusivos adicionales.",
         "genre": "Carreras / Conducción / Mundo Abierto / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 110 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 25546,
-                "priceSecondary": 18400,
+                "pricePrimary": 25100,
+                "priceSecondary": 14600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
                 "id": "51__standard"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
-                "pricePrimary": 39220,
-                "priceSecondary": 28200,
+                "pricePrimary": 39900,
+                "priceSecondary": 23100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0323/d808653f2c2453e79433628e31f673ef3976c6771d39228a.png",
                 "id": "51__premium"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 52,
@@ -1304,9 +1388,9 @@ let GAMES_DATA = [
         ],
         "category": "accion",
         "pricePrimary": 16500,
-        "priceSecondary": 9500,
+        "priceSecondary": 9600,
         "pricePrimaryPS4": 16500,
-        "priceSecondaryPS4": 9500,
+        "priceSecondaryPS4": 9600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1315,10 +1399,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Mitología / RPG",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 55,
@@ -1378,10 +1462,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 11872,
-        "priceSecondary": 8500,
-        "pricePrimaryPS4": 11872,
-        "priceSecondaryPS4": 8500,
+        "pricePrimary": 13900,
+        "priceSecondary": 8100,
+        "pricePrimaryPS4": 13900,
+        "priceSecondaryPS4": 8100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1390,10 +1474,10 @@ let GAMES_DATA = [
         "genre": "Terror / Suspenso / Puzles / Plataformas",
         "languages": "Español, Inglés",
         "size": "Aprox. 15 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 58,
@@ -1402,22 +1486,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 70000,
-        "priceSecondary": 45000,
+        "pricePrimary": 48400,
+        "priceSecondary": 28100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://gtygbsxaeqeaqdliduno.supabase.co/storage/v1/object/public/game-covers/covers/1792434698719_gr1ldb.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
         "description": "El nuevo y definitivo capítulo de la saga bélica más aclamada. Uníte al Capitán Price y la Fuerza Operativa 141 en una campaña global de alto impacto, combate táctico hiperrealista en PlayStation 5, multijugador renovado y el arsenal más avanzado jamás visto.",
         "genre": "Acción / Disparos en primera persona / Multijugador / Guerra moderna",
         "languages": "Español, Inglés",
         "size": "Aprox. 120 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 48400,
+                "priceSecondary": 28100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
+                "id": "58__standard"
+            },
+            {
+                "id": "58__vault",
+                "key": "vault",
+                "name": "Vault Edition",
+                "pricePrimary": 74200,
+                "priceSecondary": 43000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png"
+            }
+        ]
     },
     {
         "id": 59,
@@ -1427,10 +1530,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 15700,
-        "priceSecondary": 11300,
-        "pricePrimaryPS4": 15700,
-        "priceSecondaryPS4": 11300,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
+        "pricePrimaryPS4": 21000,
+        "priceSecondaryPS4": 12200,
         "isOffer": true,
         "oldPricePrimary": 22000,
         "discount": "-25%",
@@ -1464,10 +1567,10 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Cinemático / Narrativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 46 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -1570,10 +1673,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 16500,
-        "priceSecondary": 9500,
-        "pricePrimaryPS4": 16500,
-        "priceSecondaryPS4": 9500,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": 21000,
+        "priceSecondaryPS4": 12200,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1582,10 +1685,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Mundo Abierto / RPG",
         "languages": "Español, Inglés",
         "size": "Aprox. 90 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 66,
@@ -1595,10 +1698,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 19000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
+        "pricePrimaryPS4": 21000,
+        "priceSecondaryPS4": 12200,
         "isOffer": true,
         "oldPricePrimary": 25000,
         "discount": "-24%",
@@ -1607,16 +1710,16 @@ let GAMES_DATA = [
         "genre": "RPG / Acción / Mundo Abierto / Ciencia Ficción",
         "languages": "Español, Inglés",
         "size": "Aprox. 60 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 19000,
-                "priceSecondary": 10000,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/cKZ4tKNFj9C00giTzYtH8PF1.png",
                 "id": "66__standard"
             },
@@ -1629,7 +1732,7 @@ let GAMES_DATA = [
                 "id": "66__ultimate_ps5"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 67,
@@ -1704,7 +1807,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 5500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/Xz6kd2CORZxe8JnfNJwvA35A.png",
+                "id": "69__standard"
+            },
+            {
+                "id": "69__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 8800,
+                "priceSecondary": 5100,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307N1Juv68y8uNp4wQSfMgsCkchOdKIxajevhh8K8-4F00hO-gJw_fy9-SYdKSDO8zj1fvwnLYvrbKmMNS-wv0hLIyZM1P.png"
+            }
+        ]
     },
     {
         "id": 70,
@@ -1714,10 +1836,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 7800,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 7800,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 7000,
+        "priceSecondary": 4100,
+        "pricePrimaryPS4": 7000,
+        "priceSecondaryPS4": 4100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1726,10 +1848,10 @@ let GAMES_DATA = [
         "genre": "Acción / Terror / Disparos en tercera persona / Cooperativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 20 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 71,
@@ -1751,10 +1873,10 @@ let GAMES_DATA = [
         "genre": "Lucha / Acción / Anime / Combate 3D",
         "languages": "Español, Inglés, Japonés",
         "size": "Aprox. 40 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 72,
@@ -1764,10 +1886,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11872,
-        "priceSecondary": 8500,
-        "pricePrimaryPS4": 11872,
-        "priceSecondaryPS4": 8500,
+        "pricePrimary": 11600,
+        "priceSecondary": 6700,
+        "pricePrimaryPS4": 11600,
+        "priceSecondaryPS4": 6700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -1776,10 +1898,10 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Ciencia Ficción / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 55 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 73,
@@ -1908,14 +2030,14 @@ let GAMES_DATA = [
     },
     {
         "id": 78,
-        "title": "Back 4 Blood (Edición Ultimate)",
+        "title": "Back 4 Blood",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 6148,
-        "priceSecondary": 4400,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
         "pricePrimaryPS4": 6148,
         "priceSecondaryPS4": 4400,
         "isOffer": false,
@@ -1926,10 +2048,29 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Zombis / Cooperativo online",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "back-4-blood-ultimate.jpg",
+                "id": "78__standard"
+            },
+            {
+                "id": "78__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 6100,
+                "priceSecondary": 3500,
+                "image": "back-4-blood-ultimate.jpg"
+            }
+        ]
     },
     {
         "id": 79,
@@ -1976,10 +2117,10 @@ let GAMES_DATA = [
         "genre": "Action RPG / Souls-like / Fantasía oscura / Terror gótico",
         "languages": "Español, Inglés",
         "size": "Aprox. 30 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -2058,10 +2199,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 28500,
-        "priceSecondary": 20500,
-        "pricePrimaryPS4": 28500,
-        "priceSecondaryPS4": 20500,
+        "pricePrimary": 29900,
+        "priceSecondary": 17300,
+        "pricePrimaryPS4": 29900,
+        "priceSecondaryPS4": 17300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2095,10 +2236,37 @@ let GAMES_DATA = [
         "genre": "Terror / Asimétrico / Multijugador online / Supervivencia",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16000,
+                "priceSecondary": 9500,
+                "image": "dead-by-daylight.jpg",
+                "id": "85__standard"
+            },
+            {
+                "id": "85__jason",
+                "key": "jason",
+                "name": "Jason Edition",
+                "pricePrimary": 17200,
+                "priceSecondary": 10000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0822/88433457256d7973d3bc95c82d339a2567031c63a8119a7e.png"
+            },
+            {
+                "id": "85__anniversary_10",
+                "key": "anniversary_10",
+                "name": "10th Anniversary Edition",
+                "pricePrimary": 25900,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/858895e6d994bd1ea0b70e4782258ea548eb9b8710b25e73.png"
+            }
+        ]
     },
     {
         "id": 86,
@@ -2107,22 +2275,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 31000,
-        "priceSecondary": 20000,
+        "pricePrimary": 20700,
+        "priceSecondary": 12000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/IgwsFz9BiBrFvyV7pIWpoVgd.png",
         "description": "Experimentá una obra maestra del terror psicológico totalmente reconstruida para PlayStation 5. Tras recibir una carta de su difunta esposa, James se dirige al misterioso pueblo de Silent Hill, donde la culpa y las pesadillas cobran vida en Unreal Engine 5 con audio 3D inmersivo.",
         "genre": "Terror psicológico / Survival Horror",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 20700,
+                "priceSecondary": 12000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/IgwsFz9BiBrFvyV7pIWpoVgd.png",
+                "id": "86__standard"
+            },
+            {
+                "id": "86__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 25800,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2513/cbb048cb3953c4316cb64d7cd30310707206f4f46e94a8d6.png"
+            }
+        ]
     },
     {
         "id": 92,
@@ -2156,10 +2343,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 35000,
-        "priceSecondary": 20000,
-        "pricePrimaryPS4": 35000,
-        "priceSecondaryPS4": 20000,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": 30500,
+        "priceSecondaryPS4": 17700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2168,14 +2355,14 @@ let GAMES_DATA = [
         "genre": "Carreras / Conducción / Simulación / Formula 1",
         "languages": "Español, Inglés",
         "size": "Aprox. 60 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 99,
-        "title": "Atomic Heart - Gold Edition",
+        "title": "Atomic Heart",
         "platforms": [
             "PS4",
             "PS5"
@@ -2183,8 +2370,8 @@ let GAMES_DATA = [
         "category": "accion",
         "pricePrimary": 19398,
         "priceSecondary": 14000,
-        "pricePrimaryPS4": null,
-        "priceSecondaryPS4": null,
+        "pricePrimaryPS4": 30500,
+        "priceSecondaryPS4": 17700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2193,8 +2380,8 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
@@ -2213,9 +2400,17 @@ let GAMES_DATA = [
                 "priceSecondary": 25100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0713/3c4732ba6bad2bc03e092fa09fa450ae405039fe8bf88ab5.png",
                 "id": "99__ultimate"
+            },
+            {
+                "id": "99__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 104,
@@ -2269,47 +2464,47 @@ let GAMES_DATA = [
     },
     {
         "id": 108,
-        "title": "Borderlands 3: Ultimate Edition",
+        "title": "Borderlands 3",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 4558,
-        "priceSecondary": 3300,
+        "pricePrimary": 4500,
+        "priceSecondary": 2600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
         "description": "Disfrutá de la máxima acción y adrenalina con Borderlands 3: Ultimate Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 4558,
-                "priceSecondary": 3300,
+                "pricePrimary": 4500,
+                "priceSecondary": 2600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
                 "id": "108__standard"
             },
             {
                 "key": "super_deluxe",
                 "name": "Super Deluxe Edition",
-                "pricePrimary": 14310,
-                "priceSecondary": 10300,
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2322/4hbCDBET2tJsBEszKxO8o33c.png",
                 "id": "108__super_deluxe"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 109,
@@ -2355,10 +2550,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 116,
@@ -2367,8 +2562,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 9116,
-        "priceSecondary": 6600,
+        "pricePrimary": 8800,
+        "priceSecondary": 5100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -2379,10 +2574,10 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 117,
@@ -2403,10 +2598,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 118,
@@ -2415,8 +2610,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 15690,
-        "priceSecondary": 9400,
+        "pricePrimary": 44800,
+        "priceSecondary": 26000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -2427,10 +2622,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 124,
@@ -2539,10 +2734,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
-        "pricePrimaryPS4": 29892,
-        "priceSecondaryPS4": 21500,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": 30500,
+        "priceSecondaryPS4": 17700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2551,10 +2746,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 131,
@@ -2576,10 +2771,10 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 132,
@@ -2589,10 +2784,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 10000,
-        "priceSecondary": 7500,
-        "pricePrimaryPS4": 10000,
-        "priceSecondaryPS4": 7500,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
+        "pricePrimaryPS4": 21000,
+        "priceSecondaryPS4": 12200,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2601,10 +2796,10 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 133,
@@ -2639,10 +2834,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 5406,
-        "priceSecondary": 3900,
-        "pricePrimaryPS4": 5406,
-        "priceSecondaryPS4": 3900,
+        "pricePrimary": 6200,
+        "priceSecondary": 3600,
+        "pricePrimaryPS4": 6200,
+        "priceSecondaryPS4": 3600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2651,10 +2846,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 136,
@@ -2713,8 +2908,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 29000,
-        "priceSecondary": 20900,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -2734,16 +2929,16 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29000,
-                "priceSecondary": 20900,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
                 "id": "138__standard"
             },
             {
                 "key": "gold",
                 "name": "Gold Edition",
-                "pricePrimary": 56000,
-                "priceSecondary": 40300,
+                "pricePrimary": 58800,
+                "priceSecondary": 34100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1001/aa8f10d14de307b2ae92afdabb0a94efa1b08bf9ceadc052.png",
                 "id": "138__gold"
             }
@@ -2757,10 +2952,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11000,
-        "priceSecondary": 7900,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7900,
+        "pricePrimary": 11600,
+        "priceSecondary": 6700,
+        "pricePrimaryPS4": 11600,
+        "priceSecondaryPS4": 6700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2794,10 +2989,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 144,
@@ -2807,10 +3002,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 9300,
-        "priceSecondary": 6700,
-        "pricePrimaryPS4": 9300,
-        "priceSecondaryPS4": 6700,
+        "pricePrimary": 10600,
+        "priceSecondary": 6100,
+        "pricePrimaryPS4": 10600,
+        "priceSecondaryPS4": 6100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2855,8 +3050,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 48440,
-        "priceSecondary": 29100,
+        "pricePrimary": 44800,
+        "priceSecondary": 26000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -2867,10 +3062,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 148,
@@ -2880,10 +3075,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 5410,
-        "priceSecondary": 3200,
-        "pricePrimaryPS4": 5410,
-        "priceSecondaryPS4": 3200,
+        "pricePrimary": 5300,
+        "priceSecondary": 3100,
+        "pricePrimaryPS4": 5300,
+        "priceSecondaryPS4": 3100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2892,34 +3087,53 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 149,
-        "title": "RoboCop: Rogue City - Alex Murphy Edition",
+        "title": "RoboCop: Rogue City",
         "platforms": [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 6360,
-        "priceSecondary": 4600,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/YQbnDNnMNAkVx5CFdOvNyaXH.png",
         "description": "Disfrutá de la máxima acción y adrenalina con RoboCop: Rogue City - Alex Murphy Edition. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/YQbnDNnMNAkVx5CFdOvNyaXH.png",
+                "id": "149__standard"
+            },
+            {
+                "id": "149__collection",
+                "key": "collection",
+                "name": "Collection",
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2014/464a4d7b4ec33c958e8c6649331687c94b21c1315544a60f.png"
+            }
+        ]
     },
     {
         "id": 151,
@@ -2929,10 +3143,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 6360,
-        "priceSecondary": 3800,
-        "pricePrimaryPS4": 6360,
-        "priceSecondaryPS4": 3800,
+        "pricePrimary": 6200,
+        "priceSecondary": 3600,
+        "pricePrimaryPS4": 6200,
+        "priceSecondaryPS4": 3600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -2941,10 +3155,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 155,
@@ -2966,10 +3180,10 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 156,
@@ -3028,14 +3242,14 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 17066,
-        "priceSecondary": 12300,
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png",
         "description": "Disfrutá de la máxima acción y adrenalina con Avatar: Frontiers of Pandora™ Edición Desde las Cenizas. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
@@ -3048,16 +3262,16 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 17066,
-                "priceSecondary": 12300,
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png",
                 "id": "163__standard"
             },
             {
                 "key": "complete",
                 "name": "Complete Edition",
-                "pricePrimary": 29892,
-                "priceSecondary": 21500,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/3009/e551516408647e86f667c4326b12d31b3f4c6cd8419ba86a.png",
                 "id": "163__complete"
             },
@@ -3117,10 +3331,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 178,
@@ -3178,8 +3392,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 43672,
-        "priceSecondary": 31400,
+        "pricePrimary": 42200,
+        "priceSecondary": 24500,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3190,10 +3404,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 186,
@@ -3240,10 +3454,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 190,
@@ -3252,8 +3466,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 25546,
-        "priceSecondary": 18400,
+        "pricePrimary": 27700,
+        "priceSecondary": 16100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3264,11 +3478,19 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
+            {
+                "id": "190__royal",
+                "key": "royal",
+                "name": "Royal Edition",
+                "pricePrimary": 27700,
+                "priceSecondary": 16100,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg"
+            },
             {
                 "key": "standard",
                 "name": "Standard Edition",
@@ -3286,7 +3508,7 @@ let GAMES_DATA = [
                 "id": "190__saga_bundle"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 191,
@@ -3296,10 +3518,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 6784,
-        "priceSecondary": 4900,
-        "pricePrimaryPS4": 6784,
-        "priceSecondaryPS4": 4900,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -3308,10 +3530,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 197,
@@ -3371,14 +3593,14 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 9300,
-        "priceSecondary": 6700,
+        "pricePrimary": 11872,
+        "priceSecondary": 8500,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/60641aa29bb861e3e5df9819ccf03bac7acc996c1c99e4b5.png",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1702/6k8UAbDhMZOU9GdlsCB4lvdp.png",
         "description": "Disfrutá de la máxima acción y adrenalina con Monster Hunter Rise + Sunbreak. Un título imperdible con gráficos de vanguardia y jugabilidad electrizante.",
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
@@ -3405,20 +3627,20 @@ let GAMES_DATA = [
                 "id": "202__sunbreak_deluxe"
             },
             {
-                "key": "rise_standard",
+                "key": "rise",
                 "name": "Monster Hunter Rise",
-                "pricePrimary": 9300,
-                "priceSecondary": 6700,
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1504/KzeHCTuoWLV4Cl7wkDA2YwCo.png",
-                "id": "202__rise_standard"
+                "id": "202__rise"
             },
             {
-                "key": "sunbreak",
+                "key": "rise_sunbreak",
                 "name": "Rise + Sunbreak",
-                "pricePrimary": 10700,
-                "priceSecondary": 7700,
+                "pricePrimary": 11200,
+                "priceSecondary": 6500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/60641aa29bb861e3e5df9819ccf03bac7acc996c1c99e4b5.png",
-                "id": "202__sunbreak"
+                "id": "202__rise_sunbreak"
             }
         ],
         "outOfStockVisibility": "mostrar"
@@ -3466,10 +3688,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -3510,10 +3732,10 @@ let GAMES_DATA = [
         "genre": "Carreras / Simulación / Velocidad",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -3577,10 +3799,10 @@ let GAMES_DATA = [
         "genre": "Deportes / Competición / Simulación",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 241,
@@ -3590,10 +3812,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 10070,
-        "priceSecondary": 6000,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 6000,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
+        "pricePrimaryPS4": 9800,
+        "priceSecondaryPS4": 5700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -3602,10 +3824,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 242,
@@ -3614,8 +3836,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 19820,
-        "priceSecondary": 11900,
+        "pricePrimary": 19200,
+        "priceSecondary": 11100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3626,10 +3848,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 244,
@@ -3638,10 +3860,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 27000,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 27000,
-        "priceSecondaryPS4": 10000,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -3650,10 +3872,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 246,
@@ -3662,8 +3884,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8900,
-        "priceSecondary": 6400,
+        "pricePrimary": 11870,
+        "priceSecondary": 7100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3691,8 +3913,8 @@ let GAMES_DATA = [
             {
                 "key": "vergil",
                 "name": "DMC 5 + Vergil",
-                "pricePrimary": 8900,
-                "priceSecondary": 6400,
+                "pricePrimary": 9300,
+                "priceSecondary": 5400,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3011/rYaiuh9eo4KaCjUjwQsA2xMP.png",
                 "id": "246__vergil"
             },
@@ -3772,10 +3994,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 14310,
-        "priceSecondary": 10300,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 10300,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -3784,53 +4006,53 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 256,
-        "title": "Dying Light: The Beast Deluxe Edition",
+        "title": "Dying Light: The Beast",
         "platforms": [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png",
         "description": "Viví una experiencia aterradora y llena de suspenso en Dying Light: The Beast Deluxe Edition. Supervivencia al límite, atmósfera opresiva y misterios oscuros por descubrir.",
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29892,
-                "priceSecondary": 21500,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png",
                 "id": "256__standard"
             },
             {
-                "key": "rl_definitive",
-                "name": "RL Definitive Edition",
-                "pricePrimary": 44096,
-                "priceSecondary": 31700,
-                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/756ea11bae4aa2e1af95b779079a58e1d56b6d3fd106789d.png",
-                "id": "256__rl_definitive"
+                "id": "256__definitive",
+                "key": "definitive",
+                "name": "Definitive Edition",
+                "pricePrimary": 44800,
+                "priceSecondary": 26000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/756ea11bae4aa2e1af95b779079a58e1d56b6d3fd106789d.png"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 261,
@@ -3852,10 +4074,10 @@ let GAMES_DATA = [
         "genre": "Lucha / Combate / Acción",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 262,
@@ -3890,10 +4112,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 9300,
-        "priceSecondary": 6700,
-        "pricePrimaryPS4": 9300,
-        "priceSecondaryPS4": 6700,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
+        "pricePrimaryPS4": 9800,
+        "priceSecondaryPS4": 5700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -3915,10 +4137,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 19800,
-        "priceSecondary": 14300,
-        "pricePrimaryPS4": 19800,
-        "priceSecondaryPS4": 14300,
+        "pricePrimary": 20800,
+        "priceSecondary": 12100,
+        "pricePrimaryPS4": 20800,
+        "priceSecondaryPS4": 12100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -3939,8 +4161,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 37900,
-        "priceSecondary": 27300,
+        "pricePrimary": 39800,
+        "priceSecondary": 23100,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -3964,10 +4186,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 11000,
-        "priceSecondary": 7900,
-        "pricePrimaryPS4": 11000,
-        "priceSecondaryPS4": 7900,
+        "pricePrimary": 11600,
+        "priceSecondary": 6700,
+        "pricePrimaryPS4": 11600,
+        "priceSecondaryPS4": 6700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4025,10 +4247,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 279,
@@ -4050,10 +4272,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 282,
@@ -4088,10 +4310,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 7314,
-        "priceSecondary": 5300,
-        "pricePrimaryPS4": 7314,
-        "priceSecondaryPS4": 5300,
+        "pricePrimary": 7000,
+        "priceSecondary": 4100,
+        "pricePrimaryPS4": 7000,
+        "priceSecondaryPS4": 4100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4100,10 +4322,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 284,
@@ -4113,10 +4335,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 7314,
-        "priceSecondary": 5300,
-        "pricePrimaryPS4": 7314,
-        "priceSecondaryPS4": 5300,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4125,10 +4347,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 287,
@@ -4200,10 +4422,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 293,
@@ -4227,7 +4449,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8900,
+                "priceSecondary": 6400,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg",
+                "id": "293__standard"
+            },
+            {
+                "id": "293__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 12500,
+                "priceSecondary": 7200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3008/14981b706fb092042e01696cdce2af4d9c4ded0dd345578c.png"
+            }
+        ]
     },
     {
         "id": 294,
@@ -4249,10 +4490,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 295,
@@ -4261,8 +4502,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 20670,
-        "priceSecondary": 14900,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -4273,10 +4514,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 296,
@@ -4298,54 +4539,54 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 300,
-        "title": "LEGO® Star Wars™: The Skywalker Saga Deluxe Edition",
+        "title": "LEGO Star Wars: The Skywalker Saga",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "infantiles",
-        "pricePrimary": 8162,
-        "priceSecondary": 5900,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
         "description": "Diversión asegurada para toda la familia en LEGO® Star Wars™: The Skywalker Saga Deluxe Edition. Aventuras coloridas, risas y desafíos para jugadores de todas las edades.",
         "genre": "Familiar / Plataformas / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 8162,
-                "priceSecondary": 5900,
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
                 "id": "300__standard"
             },
             {
                 "key": "galactic",
                 "name": "Galactic Edition",
-                "pricePrimary": 10070,
-                "priceSecondary": 7300,
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/nsr5lNmBzoKtqx8SkzagdRKF.png",
                 "id": "300__galactic"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 305,
@@ -4367,10 +4608,10 @@ let GAMES_DATA = [
         "genre": "Carreras / Simulación / Velocidad",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 306,
@@ -4395,7 +4636,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 5500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2510/VOSSvGjCpMF0uj9qQtmW6AnH.png",
+                "id": "306__standard"
+            },
+            {
+                "id": "306__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 9900,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/cdn/UP0006/CUSA05999_00/1kc41QDibiE675TsA4EDBnlgx8NcWgFL.png"
+            }
+        ]
     },
     {
         "id": 307,
@@ -4405,10 +4665,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 7600,
-        "priceSecondary": 5500,
-        "pricePrimaryPS4": 7600,
-        "priceSecondaryPS4": 5500,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4442,10 +4702,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 310,
@@ -4455,10 +4715,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 18020,
-        "priceSecondary": 10800,
-        "pricePrimaryPS4": 18020,
-        "priceSecondaryPS4": 10800,
+        "pricePrimary": 17400,
+        "priceSecondary": 10100,
+        "pricePrimaryPS4": 17400,
+        "priceSecondaryPS4": 10100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4467,10 +4727,10 @@ let GAMES_DATA = [
         "genre": "RPG / Rol / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 312,
@@ -4480,10 +4740,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 44100,
-        "priceSecondary": 26500,
-        "pricePrimaryPS4": 44100,
-        "priceSecondaryPS4": 26500,
+        "pricePrimary": 19200,
+        "priceSecondary": 11100,
+        "pricePrimaryPS4": 19200,
+        "priceSecondaryPS4": 11100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4492,10 +4752,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 313,
@@ -4517,10 +4777,10 @@ let GAMES_DATA = [
         "genre": "Familiar / Plataformas / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 315,
@@ -4554,8 +4814,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 37700,
-        "priceSecondary": 27100,
+        "pricePrimary": 39600,
+        "priceSecondary": 23000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -4615,10 +4875,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Acción / Cinemático",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 320,
@@ -4653,10 +4913,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 10070,
-        "priceSecondary": 7300,
-        "pricePrimaryPS4": 10070,
-        "priceSecondaryPS4": 7300,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
+        "pricePrimaryPS4": 9800,
+        "priceSecondaryPS4": 5700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4665,10 +4925,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 326,
@@ -4678,10 +4938,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 12932,
-        "priceSecondary": 9300,
-        "pricePrimaryPS4": 14734,
-        "priceSecondaryPS4": 10600,
+        "pricePrimary": 12500,
+        "priceSecondary": 7200,
+        "pricePrimaryPS4": 14300,
+        "priceSecondaryPS4": 8300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4690,10 +4950,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 327,
@@ -4783,10 +5043,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 331,
@@ -4808,10 +5068,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 337,
@@ -4833,10 +5093,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 338,
@@ -4846,10 +5106,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 18440,
-        "priceSecondary": 11100,
-        "pricePrimaryPS4": 18440,
-        "priceSecondaryPS4": 11100,
+        "pricePrimary": 11400,
+        "priceSecondary": 6600,
+        "pricePrimaryPS4": 11400,
+        "priceSecondaryPS4": 6600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4858,10 +5118,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Disparos",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 339,
@@ -4871,10 +5131,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 9646,
-        "priceSecondary": 6900,
-        "pricePrimaryPS4": 9646,
-        "priceSecondaryPS4": 6900,
+        "pricePrimary": 11600,
+        "priceSecondary": 6700,
+        "pricePrimaryPS4": 11600,
+        "priceSecondaryPS4": 6700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -4883,10 +5143,10 @@ let GAMES_DATA = [
         "genre": "Terror / Supervivencia / Suspenso",
         "languages": "Español, Inglés",
         "size": "Aprox. 45 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 401,
@@ -4907,10 +5167,10 @@ let GAMES_DATA = [
         "genre": "Plataformas 3D / Aventura / Exclusivo PS5",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -4938,8 +5198,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 29900,
-        "priceSecondary": 20900,
+        "pricePrimary": 12400,
+        "priceSecondary": 7200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -4950,10 +5210,10 @@ let GAMES_DATA = [
         "genre": "Acción / Superhéroes / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 403,
@@ -4998,10 +5258,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura Cinemática / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -5113,10 +5373,10 @@ let GAMES_DATA = [
         "genre": "RPG de Acción / Mundo Abierto / Samuráis",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -5145,10 +5405,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 29900,
-        "priceSecondary": 20900,
-        "pricePrimaryPS4": 29900,
-        "priceSecondaryPS4": 20900,
+        "pricePrimary": 28700,
+        "priceSecondary": 16600,
+        "pricePrimaryPS4": 28700,
+        "priceSecondaryPS4": 16600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5157,10 +5417,10 @@ let GAMES_DATA = [
         "genre": "Sigilo / Acción / Estrategia",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 410,
@@ -5170,10 +5430,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 14300,
-        "priceSecondary": 10000,
-        "pricePrimaryPS4": 14300,
-        "priceSecondaryPS4": 10000,
+        "pricePrimary": 13900,
+        "priceSecondary": 8100,
+        "pricePrimaryPS4": 13900,
+        "priceSecondaryPS4": 8100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5182,10 +5442,10 @@ let GAMES_DATA = [
         "genre": "Acción / Sigilo Táctico / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 411,
@@ -5195,10 +5455,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 14400,
-        "priceSecondary": 10100,
-        "pricePrimaryPS4": 14400,
-        "priceSecondaryPS4": 10100,
+        "pricePrimary": 13900,
+        "priceSecondary": 8100,
+        "pricePrimaryPS4": 13900,
+        "priceSecondaryPS4": 8100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5207,10 +5467,10 @@ let GAMES_DATA = [
         "genre": "Acción / Sigilo / Clásicos",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 412,
@@ -5294,10 +5554,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8200,
-        "priceSecondary": 5700,
-        "pricePrimaryPS4": 8200,
-        "priceSecondaryPS4": 5700,
+        "pricePrimary": 6200,
+        "priceSecondary": 3600,
+        "pricePrimaryPS4": 6200,
+        "priceSecondaryPS4": 3600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5306,10 +5566,10 @@ let GAMES_DATA = [
         "genre": "Acción Sobrenatural / Aventura",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 417,
@@ -5419,10 +5679,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 13000,
-        "priceSecondary": 9100,
-        "pricePrimaryPS4": 13000,
-        "priceSecondaryPS4": 9100,
+        "pricePrimary": 10600,
+        "priceSecondary": 6100,
+        "pricePrimaryPS4": 10600,
+        "priceSecondaryPS4": 6100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5431,10 +5691,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Clásico de Rockstar",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 422,
@@ -5488,28 +5748,47 @@ let GAMES_DATA = [
     },
     {
         "id": 426,
-        "title": "Assassin's Creed® Odyssey - Gold Edition",
+        "title": "Assassin's Creed Odyssey",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 25546,
-        "priceSecondary": 18400,
+        "pricePrimary": 13900,
+        "priceSecondary": 8100,
         "pricePrimaryPS4": 25546,
         "priceSecondaryPS4": 18400,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg",
+        "image": "https://image.api.playstation.com/cdn/UP0001/CUSA09311_00/2XEenNH5pD4Ro375xwOG8tBwC9xMfEAE.png",
         "description": "Escribí tu propia odisea épica en la Antigua Grecia. La Gold Edition incluye el juego completo, el Pase de Temporada con dos grandes expansiones y Assassin's Creed III Remastered.",
         "genre": "RPG de Acción / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/cdn/UP0001/CUSA09311_00/2XEenNH5pD4Ro375xwOG8tBwC9xMfEAE.png",
+                "id": "426__standard"
+            },
+            {
+                "id": "426__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 4400,
+                "image": "https://image.api.playstation.com/cdn/EP0001/CUSA12041_00/GVmA6CvvOJfjkQsXB7bbhnMQsfNfJfgp.png"
+            }
+        ]
     },
     {
         "id": 427,
@@ -5544,10 +5823,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 17066,
-        "priceSecondary": 12300,
-        "pricePrimaryPS4": 17066,
-        "priceSecondaryPS4": 12300,
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
+        "pricePrimaryPS4": 16500,
+        "priceSecondaryPS4": 9600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5556,10 +5835,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 429,
@@ -5594,10 +5873,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 15688,
-        "priceSecondary": 11300,
-        "pricePrimaryPS4": 15688,
-        "priceSecondaryPS4": 11300,
+        "pricePrimary": 15200,
+        "priceSecondary": 8800,
+        "pricePrimaryPS4": 15200,
+        "priceSecondaryPS4": 8800,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5606,10 +5885,10 @@ let GAMES_DATA = [
         "genre": "Disparos en Primera Persona / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 431,
@@ -5644,10 +5923,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 12900,
-        "priceSecondary": 9000,
-        "pricePrimaryPS4": 12900,
-        "priceSecondaryPS4": 9000,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5656,10 +5935,10 @@ let GAMES_DATA = [
         "genre": "Disparos en Primera Persona / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 433,
@@ -5669,10 +5948,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 10706,
-        "priceSecondary": 7700,
-        "pricePrimaryPS4": 10706,
-        "priceSecondaryPS4": 7700,
+        "pricePrimary": 10400,
+        "priceSecondary": 6000,
+        "pricePrimaryPS4": 10400,
+        "priceSecondaryPS4": 6000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5681,10 +5960,10 @@ let GAMES_DATA = [
         "genre": "Acción / Supervivencia / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 434,
@@ -5794,10 +6073,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 29900,
-        "priceSecondary": 20900,
-        "pricePrimaryPS4": 29900,
-        "priceSecondaryPS4": 20900,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": 30500,
+        "priceSecondaryPS4": 17700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -5806,10 +6085,10 @@ let GAMES_DATA = [
         "genre": "RPG de Acción / Hack and Slash / Cooperativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 439,
@@ -5868,8 +6147,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 11900,
-        "priceSecondary": 8300,
+        "pricePrimary": 11400,
+        "priceSecondary": 6600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -5889,8 +6168,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 11900,
-                "priceSecondary": 8300,
+                "pricePrimary": 11400,
+                "priceSecondary": 6600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2307/5b5caedff1afc1f8e36bafb49abe2a55baf873e0fd84fcd8.png",
                 "id": "441__standard"
             },
@@ -5980,14 +6259,14 @@ let GAMES_DATA = [
     },
     {
         "id": 446,
-        "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS Deluxe Edition",
+        "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 27300,
-        "priceSecondary": 19100,
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
         "pricePrimaryPS4": 27300,
         "priceSecondaryPS4": 19100,
         "isOffer": false,
@@ -5998,10 +6277,29 @@ let GAMES_DATA = [
         "genre": "Lucha / Anime / Acción",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg",
+                "id": "446__standard"
+            },
+            {
+                "id": "446__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 26500,
+                "priceSecondary": 15400,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg"
+            }
+        ]
     },
     {
         "id": 447,
@@ -6012,9 +6310,9 @@ let GAMES_DATA = [
         ],
         "category": "lucha",
         "pricePrimary": 29900,
-        "priceSecondary": 20900,
+        "priceSecondary": 17300,
         "pricePrimaryPS4": 29900,
-        "priceSecondaryPS4": 20900,
+        "priceSecondaryPS4": 17300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6023,10 +6321,10 @@ let GAMES_DATA = [
         "genre": "Lucha / Anime / Colección 4 en 1",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 448,
@@ -6196,22 +6494,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 20700,
-        "priceSecondary": 14500,
+        "pricePrimary": 12500,
+        "priceSecondary": 7200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/e81b1e0b80b2001d8a5070c5c465cbc7246e02d1da39fe76.png",
         "description": "Una nueva historia de terror psicológico ambientada en el Japón de los años 60, escrita por Ryukishi07. Encontrá la belleza en el terror mientras una niebla siniestra consume el pueblo de Ebisugaoka.",
         "genre": "Terror Psicológico / Supervivencia",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": true,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 12500,
+                "priceSecondary": 7200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/e81b1e0b80b2001d8a5070c5c465cbc7246e02d1da39fe76.png",
+                "id": "455__standard"
+            },
+            {
+                "id": "455__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 25800,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0614/a01c437341a76a26b82895aa2028f53bafe73a787383ca63.png"
+            }
+        ]
     },
     {
         "id": 456,
@@ -6345,8 +6662,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 27000,
-        "priceSecondary": 18900,
+        "pricePrimary": 26100,
+        "priceSecondary": 15100,
         "pricePrimaryPS4": 27000,
         "priceSecondaryPS4": 18900,
         "isOffer": false,
@@ -6366,8 +6683,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 27000,
-                "priceSecondary": 18900,
+                "pricePrimary": 26100,
+                "priceSecondary": 15100,
                 "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
                 "id": "462__standard"
             },
@@ -6425,8 +6742,8 @@ let GAMES_DATA = [
             {
                 "key": "25th_anniversary_deluxe",
                 "name": "25th Anniversary Digital Deluxe Edition",
-                "pricePrimary": 39220,
-                "priceSecondary": 28200,
+                "pricePrimary": 39600,
+                "priceSecondary": 23000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png",
                 "id": "463__25th_anniversary_deluxe"
             }
@@ -6490,8 +6807,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 44096,
-        "priceSecondary": 31700,
+        "pricePrimary": 44800,
+        "priceSecondary": 26000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -6502,10 +6819,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Piratas",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 469,
@@ -6514,22 +6831,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
+        "pricePrimary": 28700,
+        "priceSecondary": 16600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202412/2018/6d3fddf363563ef352c729c8f5077056ab342fd0a9daae9b.png",
         "description": "Explorá el Japón feudal como la shinobi Naoe y el legendario samurái Yasuke en una historia épica de sigilo, combate y mundo abierto.",
         "genre": "Acción / Aventura / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 28700,
+                "priceSecondary": 16600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202412/2018/6d3fddf363563ef352c729c8f5077056ab342fd0a9daae9b.png",
+                "id": "469__standard"
+            },
+            {
+                "id": "469__premium",
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 48900,
+                "priceSecondary": 28400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2815/823fe7dc9bccf2a6158871332fc63409e0b4671613a275c0.png"
+            }
+        ]
     },
     {
         "id": 470,
@@ -6539,14 +6875,14 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 17066,
-        "priceSecondary": 12300,
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633230/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/phwiQjbJddEg979YucUoP3Vr.png",
         "description": "Volvé a las raíces clásicas de la saga en la Bagdad del siglo IX encarnando a Basim en una aventura centrada en el sigilo y el parkour.",
         "genre": "Acción / Aventura / Sigilo",
         "languages": "Español, Inglés",
@@ -6559,16 +6895,16 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 17066,
-                "priceSecondary": 12300,
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/phwiQjbJddEg979YucUoP3Vr.png",
                 "id": "470__standard"
             },
             {
                 "key": "master_assassin",
                 "name": "Master Assassin Edition",
-                "pricePrimary": 28726,
-                "priceSecondary": 20700,
+                "pricePrimary": 27700,
+                "priceSecondary": 16100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1616/d14eefb1f917461bb74c9ef9c823cffe6cf2b41b732a16b4.png",
                 "id": "470__master_assassin"
             },
@@ -6591,8 +6927,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 4770,
-        "priceSecondary": 3400,
+        "pricePrimary": 10600,
+        "priceSecondary": 6100,
         "pricePrimaryPS4": 4770,
         "priceSecondaryPS4": 3400,
         "isOffer": false,
@@ -6611,9 +6947,9 @@ let GAMES_DATA = [
         "editionsList": [
             {
                 "key": "standard",
-                "name": "Gold Edition",
-                "pricePrimary": 4770,
-                "priceSecondary": 3400,
+                "name": "Standard Edition",
+                "pricePrimary": 10600,
+                "priceSecondary": 6100,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
                 "id": "471__standard"
             },
@@ -6624,6 +6960,14 @@ let GAMES_DATA = [
                 "priceSecondary": 8600,
                 "image": "https://image.api.playstation.com/cdn/JP0001/CUSA05640_00/cA59ncBqS6twiLeNgBLxMJ8Kc0elKZhR.png",
                 "id": "471__deluxe"
+            },
+            {
+                "id": "471__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 4700,
+                "priceSecondary": 2700,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg"
             }
         ]
     },
@@ -6635,10 +6979,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 11872,
-        "priceSecondary": 8500,
-        "pricePrimaryPS4": 11872,
-        "priceSecondaryPS4": 8500,
+        "pricePrimary": 11600,
+        "priceSecondary": 6700,
+        "pricePrimaryPS4": 11600,
+        "priceSecondaryPS4": 6700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6647,10 +6991,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Historia",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 473,
@@ -6660,10 +7004,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 25546,
-        "priceSecondary": 18400,
-        "pricePrimaryPS4": 25546,
-        "priceSecondaryPS4": 18400,
+        "pricePrimary": 23700,
+        "priceSecondary": 13700,
+        "pricePrimaryPS4": 23700,
+        "priceSecondaryPS4": 13700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6672,10 +7016,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Colección 3 en 1",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 474,
@@ -6708,8 +7052,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 48442,
-        "priceSecondary": 34900,
+        "pricePrimary": 47600,
+        "priceSecondary": 27600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -6720,10 +7064,10 @@ let GAMES_DATA = [
         "genre": "Acción / Sobrenatural / Ciencia Ficción",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 476,
@@ -6733,10 +7077,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 7738,
-        "priceSecondary": 5600,
-        "pricePrimaryPS4": 7738,
-        "priceSecondaryPS4": 5600,
+        "pricePrimary": 7700,
+        "priceSecondary": 4500,
+        "pricePrimaryPS4": 7700,
+        "priceSecondaryPS4": 4500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6745,10 +7089,10 @@ let GAMES_DATA = [
         "genre": "Plataformas / Carreras / Familiar",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 477,
@@ -6758,10 +7102,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 7632,
-        "priceSecondary": 5500,
-        "pricePrimaryPS4": 7632,
-        "priceSecondaryPS4": 5500,
+        "pricePrimary": 7700,
+        "priceSecondary": 4500,
+        "pricePrimaryPS4": 7700,
+        "priceSecondaryPS4": 4500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6789,13 +7133,13 @@ let GAMES_DATA = [
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/346673e154a94c7d1dba15de4040b8f148dd3aafda800100.png",
         "description": "La brutal precuela de DOOM (2016) y DOOM Eternal. Empuñá el Escudo Sierra y desatá la furia del Slayer en una guerra medieval contra el Infierno.",
         "genre": "Acción / FPS / Fantasía Oscura",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
         "hasEditions": true,
         "editionsList": [
@@ -6810,13 +7154,13 @@ let GAMES_DATA = [
             {
                 "key": "premium",
                 "name": "Premium Edition",
-                "pricePrimary": 34874,
-                "priceSecondary": 25100,
+                "pricePrimary": 35400,
+                "priceSecondary": 20500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/5a9411754439a02d29f43dc71e6a5a953a087111c863d381.png",
                 "id": "478__premium"
             }
         ],
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 479,
@@ -6826,8 +7170,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 16536,
-        "priceSecondary": 11900,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
         "pricePrimaryPS4": 16536,
         "priceSecondaryPS4": 11900,
         "isOffer": false,
@@ -6847,8 +7191,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "FighterZ Edition",
-                "pricePrimary": 16536,
-                "priceSecondary": 11900,
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
                 "id": "479__standard"
             },
@@ -6895,10 +7239,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 7738,
-        "priceSecondary": 5600,
-        "pricePrimaryPS4": 7738,
-        "priceSecondaryPS4": 5600,
+        "pricePrimary": 7700,
+        "priceSecondary": 4500,
+        "pricePrimaryPS4": 7700,
+        "priceSecondaryPS4": 4500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -6907,10 +7251,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Colección 3 en 1",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 482,
@@ -6945,8 +7289,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11872,
-        "priceSecondary": 8500,
+        "pricePrimary": 5000,
+        "priceSecondary": 2900,
         "pricePrimaryPS4": 11872,
         "priceSecondaryPS4": 8500,
         "isOffer": false,
@@ -6966,8 +7310,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Deluxe Edition",
-                "pricePrimary": 11872,
-                "priceSecondary": 8500,
+                "pricePrimary": 5000,
+                "priceSecondary": 2900,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg",
                 "id": "483__standard"
             },
@@ -7022,10 +7366,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 44096,
-        "priceSecondary": 31700,
-        "pricePrimaryPS4": 44096,
-        "priceSecondaryPS4": 31700,
+        "pricePrimary": 44800,
+        "priceSecondary": 26000,
+        "pricePrimaryPS4": 44800,
+        "priceSecondaryPS4": 26000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7034,10 +7378,10 @@ let GAMES_DATA = [
         "genre": "RPG de Acción / Aventura / Colección",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 486,
@@ -7047,10 +7391,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 8162,
-        "priceSecondary": 5900,
-        "pricePrimaryPS4": 7314,
-        "priceSecondaryPS4": 5300,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 7000,
+        "priceSecondaryPS4": 4100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7059,10 +7403,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Familiar / Cooperativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 487,
@@ -7072,10 +7416,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "familiar",
-        "pricePrimary": 11024,
-        "priceSecondary": 7900,
-        "pricePrimaryPS4": 11024,
-        "priceSecondaryPS4": 7900,
+        "pricePrimary": 10600,
+        "priceSecondary": 6100,
+        "pricePrimaryPS4": 10600,
+        "priceSecondaryPS4": 6100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7084,10 +7428,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Superhéroes / Colección 3 en 1",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 488,
@@ -7097,10 +7441,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 11024,
-        "priceSecondary": 7900,
-        "pricePrimaryPS4": 11024,
-        "priceSecondaryPS4": 7900,
+        "pricePrimary": 10600,
+        "priceSecondary": 6100,
+        "pricePrimaryPS4": 10600,
+        "priceSecondaryPS4": 6100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7109,10 +7453,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Superhéroes",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 489,
@@ -7145,8 +7489,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "deportes",
-        "pricePrimary": 33496,
-        "priceSecondary": 24100,
+        "pricePrimary": 28700,
+        "priceSecondary": 16600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7157,10 +7501,10 @@ let GAMES_DATA = [
         "genre": "Deportes / Básquet / Competitivo",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 491,
@@ -7170,10 +7514,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 4876,
-        "priceSecondary": 3500,
-        "pricePrimaryPS4": 4876,
-        "priceSecondaryPS4": 3500,
+        "pricePrimary": 4800,
+        "priceSecondary": 2800,
+        "pricePrimaryPS4": 4800,
+        "priceSecondaryPS4": 2800,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7182,10 +7526,10 @@ let GAMES_DATA = [
         "genre": "Carreras / Arcade / Persecuciones",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 492,
@@ -7220,10 +7564,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 8162,
-        "priceSecondary": 5900,
-        "pricePrimaryPS4": 8162,
-        "priceSecondaryPS4": 5900,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7232,10 +7576,10 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Multijugador",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 494,
@@ -7270,10 +7614,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 20670,
-        "priceSecondary": 14900,
-        "pricePrimaryPS4": 20670,
-        "priceSecondaryPS4": 14900,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
+        "pricePrimaryPS4": 21000,
+        "priceSecondaryPS4": 12200,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7282,10 +7626,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 496,
@@ -7320,10 +7664,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 14310,
-        "priceSecondary": 10300,
-        "pricePrimaryPS4": 14310,
-        "priceSecondaryPS4": 10300,
+        "pricePrimary": 13900,
+        "priceSecondary": 8100,
+        "pricePrimaryPS4": 13900,
+        "priceSecondaryPS4": 8100,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7332,10 +7676,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Plataformas / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 498,
@@ -7370,8 +7714,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 25546,
-        "priceSecondary": 18400,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
         "pricePrimaryPS4": 25546,
         "priceSecondaryPS4": 18400,
         "isOffer": false,
@@ -7391,8 +7735,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 25546,
-                "priceSecondary": 18400,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg",
                 "id": "499__standard"
             },
@@ -7512,10 +7856,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 9116,
-        "priceSecondary": 6600,
-        "pricePrimaryPS4": 8162,
-        "priceSecondaryPS4": 5900,
+        "pricePrimary": 5300,
+        "priceSecondary": 3100,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7524,10 +7868,10 @@ let GAMES_DATA = [
         "genre": "Acción / FPS / Multijugador Masivo",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 505,
@@ -7635,14 +7979,14 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 20670,
-        "priceSecondary": 14900,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1704/JzL1NLQvok7Pghe9W5PP2XNV.png",
         "description": "Convertite en la espada que destruye demonios reviviendo la historia de Tanjiro Kamado con combates espectaculares.",
         "genre": "Lucha / Anime / Acción",
         "languages": "Español, Inglés",
@@ -7655,8 +7999,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 20670,
-                "priceSecondary": 14900,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1704/JzL1NLQvok7Pghe9W5PP2XNV.png",
                 "id": "509__standard"
             },
@@ -7687,14 +8031,14 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "lucha",
-        "pricePrimary": 25546,
-        "priceSecondary": 18400,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928600/f8a7d046233fb84b20fc546c98b8e2d3f3439033/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/5838807383baec8d94aaad989ca3f7c654e1efc2a1da66c2.png",
         "description": "La secuela oficial de Demon Slayer con los arcos del Distrito del Entretenimiento, la Aldea de los Herreros y el Entrenamiento Pilar.",
         "genre": "Lucha / Anime / Acción",
         "languages": "Español, Inglés",
@@ -7707,8 +8051,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 25546,
-                "priceSecondary": 18400,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/5838807383baec8d94aaad989ca3f7c654e1efc2a1da66c2.png",
                 "id": "510__standard"
             },
@@ -7758,28 +8102,63 @@ let GAMES_DATA = [
     },
     {
         "id": 512,
-        "title": "FINAL FANTASY VII REMAKE Digital Deluxe Edition",
+        "title": "FINAL FANTASY VII REMAKE",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 11872,
-        "priceSecondary": 8500,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
         "pricePrimaryPS4": 11872,
         "priceSecondaryPS4": 8500,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/img/cfn/11307-dNapclgq_VqNtQ98Xp_LxovvAdjd5AknZhd_-k2Cckq9FPtKDXAHk-ODCfvDKChH6hkEO0VLtj7Vk4E-Z8G707oe0N.png",
         "description": "Reviví la inolvidable aventura de Cloud Strife en Midgar con gráficos espectaculares y contenido Digital Deluxe.",
         "genre": "RPG de Acción / Historia / Fantasía",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307-dNapclgq_VqNtQ98Xp_LxovvAdjd5AknZhd_-k2Cckq9FPtKDXAHk-ODCfvDKChH6hkEO0VLtj7Vk4E-Z8G707oe0N.png",
+                "id": "512__standard"
+            },
+            {
+                "id": "512__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 11600,
+                "priceSecondary": 6700,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307T0vPiiGfDpR_Ni5Un5FbQVxwIajUBC9pqjcdLh9pMc8bG6HiVSuqpR8SdJ-_6AiJMKhnX2j6QenTHzFrxWKIJ0X4Sdx.png"
+            },
+            {
+                "id": "512__intergrade",
+                "key": "intergrade",
+                "name": "INTERGRADE (PS5)",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/0GxrqnoNV8rIHsGCE1hjAKSF.png"
+            },
+            {
+                "id": "512__intergrade_deluxe",
+                "key": "intergrade_deluxe",
+                "name": "INTERGRADE Deluxe (PS5)",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1804/Cr3MBavGa1JoZnnfzZ8Urzej.png"
+            }
+        ]
     },
     {
         "id": 513,
@@ -7812,8 +8191,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 19822,
-        "priceSecondary": 14300,
+        "pricePrimary": 25100,
+        "priceSecondary": 14600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7824,10 +8203,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Mitología Griega",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 516,
@@ -7905,10 +8284,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 5724,
-        "priceSecondary": 4100,
-        "pricePrimaryPS4": 5724,
-        "priceSecondaryPS4": 4100,
+        "pricePrimary": 5700,
+        "priceSecondary": 3300,
+        "pricePrimaryPS4": 5700,
+        "priceSecondaryPS4": 3300,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7917,10 +8296,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Policial / Rockstar",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 519,
@@ -7954,10 +8333,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 11024,
-        "priceSecondary": 7900,
-        "pricePrimaryPS4": 11024,
-        "priceSecondaryPS4": 7900,
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -7966,10 +8345,10 @@ let GAMES_DATA = [
         "genre": "RPG / Ciencia Ficción / Trilogía",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 521,
@@ -7978,8 +8357,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "carreras",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
+        "pricePrimary": 25100,
+        "priceSecondary": 14600,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -7990,10 +8369,10 @@ let GAMES_DATA = [
         "genre": "Carreras / Motos / Simulación",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 522,
@@ -8027,8 +8406,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 20670,
-        "priceSecondary": 14900,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8039,10 +8418,10 @@ let GAMES_DATA = [
         "genre": "Acción / Hack and Slash / Unreal Engine 5",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 524,
@@ -8051,8 +8430,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 34874,
-        "priceSecondary": 25100,
+        "pricePrimary": 35400,
+        "priceSecondary": 20500,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8063,10 +8442,10 @@ let GAMES_DATA = [
         "genre": "Acción / Hack and Slash / PS5",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 525,
@@ -8100,22 +8479,41 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 34874,
-        "priceSecondary": 25100,
+        "pricePrimary": 29300,
+        "priceSecondary": 17000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0401/835b207c01d1b02c29229e73fba0da13b914148c8b8bd4ed.png",
         "description": "La tercera entrega de la aclamada saga de acción samurái de Team NINJA en exclusiva generación PS5.",
         "genre": "RPG de Acción / Souls-like / Samurái",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29300,
+                "priceSecondary": 17000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0401/835b207c01d1b02c29229e73fba0da13b914148c8b8bd4ed.png",
+                "id": "526__standard"
+            },
+            {
+                "id": "526__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 54300,
+                "priceSecondary": 31500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0402/f742d7b3a1c0306e927c807bf218e5d65a9f82c128a35bcf.png"
+            }
+        ]
     },
     {
         "id": 527,
@@ -8161,10 +8559,37 @@ let GAMES_DATA = [
         "genre": "JRPG / Historia / Turnos",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar",
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 23214,
+                "priceSecondary": 16700,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+                "id": "528__standard"
+            },
+            {
+                "id": "528__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 25500,
+                "priceSecondary": 14800,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2807/5c56b94067d4469d428d6d259adb6f800b1193b04a396dae.png"
+            },
+            {
+                "id": "528__premium",
+                "key": "premium",
+                "name": "Digital Premium Edition",
+                "pricePrimary": 32300,
+                "priceSecondary": 18700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2601/333c9751b0c84a97d59eb6237a328c73df2a4066d43dded7.png"
+            }
+        ]
     },
     {
         "id": 529,
@@ -8198,10 +8623,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
-        "pricePrimaryPS4": 29892,
-        "priceSecondaryPS4": 21500,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": 30500,
+        "priceSecondaryPS4": 17700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -8210,10 +8635,10 @@ let GAMES_DATA = [
         "genre": "Acción / Souls-like / GOTY",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 531,
@@ -8246,8 +8671,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "aventura",
-        "pricePrimary": 29892,
-        "priceSecondary": 21500,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8258,10 +8683,10 @@ let GAMES_DATA = [
         "genre": "Aventura / Cooperativo / Pantalla Dividida",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 533,
@@ -8270,8 +8695,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 16112,
-        "priceSecondary": 11600,
+        "pricePrimary": 15600,
+        "priceSecondary": 9000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8291,8 +8716,8 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 16112,
-                "priceSecondary": 11600,
+                "pricePrimary": 15600,
+                "priceSecondary": 9000,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg",
                 "id": "533__standard"
             },
@@ -8311,6 +8736,14 @@ let GAMES_DATA = [
                 "priceSecondary": 16000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1316/a7c5647d750776261c79dd73777ca461fb434d64c5ff5baa.png",
                 "id": "533__gold"
+            },
+            {
+                "id": "533__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 33200,
+                "priceSecondary": 19300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1223/d11a049864364294cd1fba432f1f7723a2d2ed0a3256fcec.png"
             }
         ]
     },
@@ -8321,8 +8754,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 48442,
-        "priceSecondary": 34900,
+        "pricePrimary": 29900,
+        "priceSecondary": 17300,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8333,10 +8766,10 @@ let GAMES_DATA = [
         "genre": "Acción / Aventura / Ciencia Ficción",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": false,
-        "availability": "sin_stock",
+        "inStock": true,
+        "availability": "disponible",
         "isFeatured": false,
-        "outOfStockVisibility": "ocultar"
+        "outOfStockVisibility": "mostrar"
     },
     {
         "id": 535,
@@ -8382,10 +8815,10 @@ let GAMES_DATA = [
         "genre": "Acción / Táctico / Mundo Abierto",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": false,
-        "outOfStockVisibility": "mostrar",
+        "outOfStockVisibility": "ocultar",
         "hasEditions": true,
         "editionsList": [
             {
@@ -8534,10 +8967,10 @@ let GAMES_DATA = [
         "genre": "Acción / Plataformas / Cooperativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 6 GB",
-        "inStock": true,
-        "availability": "disponible",
+        "inStock": false,
+        "availability": "sin_stock",
         "isFeatured": true,
-        "outOfStockVisibility": "mostrar"
+        "outOfStockVisibility": "ocultar"
     },
     {
         "id": 542,
@@ -8583,9 +9016,9 @@ let GAMES_DATA = [
         "genre": "Acción / Disparos / Cooperativo Online",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -8608,9 +9041,9 @@ let GAMES_DATA = [
         "genre": "Acción / Terror / Zombis / Cooperativo",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -8620,8 +9053,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 29000,
-        "priceSecondary": 20900,
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8641,16 +9074,16 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29000,
-                "priceSecondary": 20900,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202311/0203/37bd2f7293cecbc4045d33578d487127ccaa1840eb15eeb5.png",
                 "id": "545__standard"
             },
             {
                 "key": "dark_arisen",
                 "name": "Dark Arisen Edition",
-                "pricePrimary": 38000,
-                "priceSecondary": 27400,
+                "pricePrimary": 39900,
+                "priceSecondary": 23100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1204/2f72b83944616f297926b77b592b7edd51e2e4954b7a3755.png",
                 "id": "545__dark_arisen"
             }
@@ -8663,8 +9096,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 52600,
-        "priceSecondary": 37900,
+        "pricePrimary": 55200,
+        "priceSecondary": 32000,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8684,24 +9117,24 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 52600,
-                "priceSecondary": 37900,
+                "pricePrimary": 55200,
+                "priceSecondary": 32000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/79a186e6a055909cfeb66264230ad3d76915587b0269cd0d.png",
                 "id": "546__standard"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
-                "pricePrimary": 59900,
-                "priceSecondary": 43100,
+                "pricePrimary": 62900,
+                "priceSecondary": 36500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1506/e744ab1621033c0313ceaa214b54669115b5beb784d12330.png",
                 "id": "546__deluxe"
             },
             {
                 "key": "premium_deluxe",
                 "name": "Premium Deluxe Edition",
-                "pricePrimary": 68200,
-                "priceSecondary": 49100,
+                "pricePrimary": 71600,
+                "priceSecondary": 41500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0405/b5922ef518aa4ec1687304ad63a1eb6cc8a9c81b11059b70.png",
                 "id": "546__premium_deluxe"
             }
@@ -8726,9 +9159,9 @@ let GAMES_DATA = [
         "genre": "Acción / Roguelike / Ciencia Ficción",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -8754,7 +9187,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "outOfStockVisibility": "mostrar",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13200,
+                "priceSecondary": 9500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0701/de64753172dca1b06fc9ec1cd4abaeaa7f12ff7ac98f5a19.png",
+                "id": "548__standard"
+            },
+            {
+                "id": "548__complete",
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0420/722bdd56a1f4f1b9acc640077ea38feeb70313635de728f9.png"
+            }
+        ]
     },
     {
         "id": 549,
@@ -8775,9 +9227,9 @@ let GAMES_DATA = [
         "genre": "Aventura / Supervivencia / Colección Completa",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -8787,8 +9239,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 20000,
-        "priceSecondary": 14400,
+        "pricePrimary": 21000,
+        "priceSecondary": 12200,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8871,7 +9323,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "outOfStockVisibility": "mostrar",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 5800,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg",
+                "id": "552__standard"
+            },
+            {
+                "id": "552__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1915/lKKNJq4hSkwXmlQ5hGAT8GXl.png"
+            }
+        ]
     },
     {
         "id": 553,
@@ -8893,9 +9364,9 @@ let GAMES_DATA = [
         "genre": "RPG de Acción / Souls-like / Samurái",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -8918,9 +9389,9 @@ let GAMES_DATA = [
         "genre": "Lucha / Peleas / 3v3 Online",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -8930,8 +9401,8 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 36700,
-        "priceSecondary": 26400,
+        "pricePrimary": 38500,
+        "priceSecondary": 22300,
         "pricePrimaryPS4": null,
         "priceSecondaryPS4": null,
         "isOffer": false,
@@ -8951,16 +9422,16 @@ let GAMES_DATA = [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 36700,
-                "priceSecondary": 26400,
+                "pricePrimary": 38500,
+                "priceSecondary": 22300,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1005/d3bddde70d5167a8df11eb231c2ec045f7b8dcb89559ad6c.png",
                 "id": "555__standard"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
-                "pricePrimary": 46600,
-                "priceSecondary": 33600,
+                "pricePrimary": 48900,
+                "priceSecondary": 28400,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1609/62c9579907144edad22ce0bfae8114a17602c43375bb0189.png",
                 "id": "555__deluxe"
             }
@@ -8985,9 +9456,9 @@ let GAMES_DATA = [
         "genre": "JRPG / Clásico Remasterizado / Fantasía",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -9009,27 +9480,27 @@ let GAMES_DATA = [
         "genre": "JRPG / Aventura / Fantasía",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
         "id": 558,
-        "title": "Like a Dragon: Infinite Wealth Ultimate Edition",
+        "title": "Like a Dragon: Infinite Wealth",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "rpg",
-        "pricePrimary": 22200,
-        "priceSecondary": 16000,
+        "pricePrimary": 15600,
+        "priceSecondary": 9000,
         "pricePrimaryPS4": 22200,
         "priceSecondaryPS4": 16000,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0521/b6a1c3a05915412cc9f41d8c46aebdcd496e70a2b8a4f928.png",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2906/6f49857e453aaebe72a7b32f07d2ae999be69fac5bbda1ea.png",
         "description": "Ichiban Kasuga y Kazuma Kiryu se unen en una inolvidable aventura RPG desde Japón hasta Hawái con todo el contenido Ultimate.",
         "genre": "RPG / Aventura / Mundo Abierto",
         "languages": "Español, Inglés",
@@ -9037,24 +9508,43 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "outOfStockVisibility": "mostrar",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "id": "558__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 15600,
+                "priceSecondary": 9000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2906/6f49857e453aaebe72a7b32f07d2ae999be69fac5bbda1ea.png"
+            },
+            {
+                "id": "558__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 22200,
+                "priceSecondary": 16000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0521/b6a1c3a05915412cc9f41d8c46aebdcd496e70a2b8a4f928.png"
+            }
+        ]
     },
     {
         "id": 559,
-        "title": "Like a Dragon: Pirate Yakuza in Hawaii Deluxe Edition",
+        "title": "Like a Dragon: Pirate Yakuza in Hawaii",
         "platforms": [
             "PS4",
             "PS5"
         ],
         "category": "accion",
-        "pricePrimary": 18900,
-        "priceSecondary": 13600,
+        "pricePrimary": 13900,
+        "priceSecondary": 8100,
         "pricePrimaryPS4": 18900,
         "priceSecondaryPS4": 13600,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
-        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2002/1bd8838ee5dbd6e83af7427dd3dea692b4ca5561d9469b79.png",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
         "description": "Ponte en la piel de Goro Majima como capitán pirata en Hawái con combates explosivos en tierra y batallas navales.",
         "genre": "Acción / Aventura / Piratas",
         "languages": "Español, Inglés",
@@ -9062,7 +9552,26 @@ let GAMES_DATA = [
         "inStock": true,
         "availability": "disponible",
         "outOfStockVisibility": "mostrar",
-        "isFeatured": false
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "id": "559__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png"
+            },
+            {
+                "id": "559__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 18900,
+                "priceSecondary": 13600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2002/1bd8838ee5dbd6e83af7427dd3dea692b4ca5561d9469b79.png"
+            }
+        ]
     },
     {
         "id": 560,
@@ -9084,9 +9593,9 @@ let GAMES_DATA = [
         "genre": "Aventura / Historia / Emotivo",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
-        "inStock": true,
-        "availability": "disponible",
-        "outOfStockVisibility": "mostrar",
+        "inStock": false,
+        "availability": "sin_stock",
+        "outOfStockVisibility": "ocultar",
         "isFeatured": false
     },
     {
@@ -9097,10 +9606,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 9300,
-        "priceSecondary": 6700,
-        "pricePrimaryPS4": 9300,
-        "priceSecondaryPS4": 6700,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
+        "pricePrimaryPS4": 9800,
+        "priceSecondaryPS4": 5700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -9122,10 +9631,10 @@ let GAMES_DATA = [
             "PS5"
         ],
         "category": "terror",
-        "pricePrimary": 9300,
-        "priceSecondary": 6700,
-        "pricePrimaryPS4": 9300,
-        "priceSecondaryPS4": 6700,
+        "pricePrimary": 9800,
+        "priceSecondary": 5700,
+        "pricePrimaryPS4": 9800,
+        "priceSecondaryPS4": 5700,
         "isOffer": false,
         "oldPricePrimary": null,
         "discount": null,
@@ -9134,6 +9643,575 @@ let GAMES_DATA = [
         "genre": "Survival Horror / Acción / Zombis",
         "languages": "Español, Inglés",
         "size": "Aprox. 50 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 564,
+        "title": "Black Myth: Wukong",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 42200,
+        "priceSecondary": 24500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png",
+        "description": "RPG de acción inspirado en la mitología china y Viaje al Oeste. Enfrentá jefes colosales con combate fluido y gráficos de nueva generación en PS5.",
+        "genre": "Acción / RPG / Mitología",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "id": "564__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 42200,
+                "priceSecondary": 24500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png"
+            },
+            {
+                "id": "564__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 48400,
+                "priceSecondary": 28100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2122/ac63f546eed35848f4a155a9fa9ee64f0bcd7b2a175dbd78.png"
+            }
+        ]
+    },
+    {
+        "id": 565,
+        "title": "Baldur's Gate 3",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 45400,
+        "priceSecondary": 26300,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
+        "description": "Ganador del Juego del Año. Reunite con tu grupo y volvé a los Reinos Olvidados en una historia épica de decisiones, magia y combate táctico.",
+        "genre": "RPG / Aventura / Estrategia",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 566,
+        "title": "Ghost of Yōtei™ Complete Edition",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 49000,
+        "priceSecondary": 28400,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png",
+        "description": "La esperada secuela espiritual de Ghost of Tsushima ambientada en las tierras salvajes alrededor del Monte Yōtei en PS5.",
+        "genre": "Acción / Aventura / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 567,
+        "title": "ELDEN RING NIGHTREIGN",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 28700,
+        "priceSecondary": 16600,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2901/9ff4b9fde2b7dce20fa282961454b7a81695d598eb5c7404.png",
+        "description": "Aventura independiente en el universo de Elden Ring diseñada para sobrevivir en solitario o en cooperativo enfrentando terrores nocturnos.",
+        "genre": "Acción / RPG / Cooperativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "id": "567__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 28700,
+                "priceSecondary": 16600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2901/9ff4b9fde2b7dce20fa282961454b7a81695d598eb5c7404.png"
+            },
+            {
+                "id": "567__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 41600,
+                "priceSecondary": 24100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2921/8e28bd3de2aa24394a07a9f7e0b61a86fd33e37e6461528f.png"
+            }
+        ]
+    },
+    {
+        "id": 568,
+        "title": "Call of Duty: Black Ops 6",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 28700,
+        "priceSecondary": 16600,
+        "pricePrimaryPS4": 28700,
+        "priceSecondaryPS4": 16600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2921/4b45cf4b319a65e05f6e4f87a22c7b91d2e7e8aeb247b61f.png",
+        "description": "Thriller de espionaje de los años 90 con campaña cinematográfica, multijugador con omnimovimiento y el clásico modo Zombis por rondas.",
+        "genre": "Disparos / Acción / Multijugador",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 569,
+        "title": "Call of Duty: Black Ops 7",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 35400,
+        "priceSecondary": 20500,
+        "pricePrimaryPS4": 35400,
+        "priceSecondaryPS4": 20500,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2119/8c163e488e9e46b842889e773a8d6807b52f9d0e00b05652.png",
+        "description": "La nueva entrega de la saga Black Ops con campaña cooperativa, multijugador competitivo renovado y Zombis para PS4 y PS5.",
+        "genre": "Disparos / Acción / Multijugador",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 570,
+        "title": "METAL GEAR SOLID Δ: SNAKE EATER",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/d35b305652ee922a72b4020bd5d6ef36675cf526dd4945d1.png",
+        "description": "Remake fiel en Unreal Engine 5 del legendario Metal Gear Solid 3. Viví el origen de Big Boss con gráficos hiperrealistas y jugabilidad modernizada.",
+        "genre": "Sigilo / Acción / Aventura",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 571,
+        "title": "Minecraft",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
+        "pricePrimaryPS4": 16500,
+        "priceSecondaryPS4": 9600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png",
+        "description": "Explorá mundos infinitos y construí todo lo que imagines, desde casas simples hasta castillos épicos, solo o con amigos online.",
+        "genre": "Sandbox / Aventura / Creativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 572,
+        "title": "Hollow Knight: Silksong",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
+        "pricePrimaryPS4": 16500,
+        "priceSecondaryPS4": 9600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/a560ebf6368c109fb1d883bb2231f5ca2597e9aec435d742.png",
+        "description": "Encarná a Hornet y ascendé por un vasto reino embrujado repleto de combates acrobáticos, secretos y jefes memorables.",
+        "genre": "Metroidvania / Acción / Plataformas",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 573,
+        "title": "Starfield",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "rpg",
+        "pricePrimary": 25900,
+        "priceSecondary": 15000,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2416/936885b92da764db51a40d174c4d36453f7a2581aa495ffd.png",
+        "description": "Explorá más de mil planetas en el vasto RPG espacial de Bethesda. Creá tu personaje, construí tu nave y forjá tu destino entre las estrellas.",
+        "genre": "RPG / Ciencia Ficción / Mundo Abierto",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 574,
+        "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 30500,
+        "priceSecondary": 17700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/f9336cf87ddc9d5996606fd2e7f5e4e6a6bbc5131845d665.png",
+        "description": "Armá y personalizá tu mecha en trepidantes batallas tridimensionales creadas por FromSoftware.",
+        "genre": "Acción / Mechas / Combate",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "id": "574__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/f9336cf87ddc9d5996606fd2e7f5e4e6a6bbc5131845d665.png"
+            },
+            {
+                "id": "574__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 35400,
+                "priceSecondary": 20500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/028dc00001bdd99d6ca4357abf66a476a121e86bf7d80d88.png"
+            }
+        ]
+    },
+    {
+        "id": 575,
+        "title": "ARK: Survival Ascended",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 13200,
+        "priceSecondary": 7700,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3119/62c379ea2d70eeffdaa610992087f7162ceb5d036a49aa9a.png",
+        "description": "ARK reimaginado desde cero en Unreal Engine 5. Domá dinosaurios, construí tu base y sobreviví en una isla prehistórica espectacular.",
+        "genre": "Supervivencia / Mundo Abierto / Dinosaurios",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 576,
+        "title": "SILENT HILL: Townfall",
+        "platforms": [
+            "PS5"
+        ],
+        "category": "terror",
+        "pricePrimary": 35400,
+        "priceSecondary": 20500,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1407/420dcf45979ace1b7c97122a2dc0eb479428590ecab89c2b.png",
+        "description": "Una nueva historia escalofriante dentro del universo Silent Hill cargada de suspenso psicológico y atmósfera opresiva en PS5.",
+        "genre": "Terror Psicológico / Misterio",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 577,
+        "title": "Mortal Kombat: Elder God Bundle",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 25100,
+        "priceSecondary": 14600,
+        "pricePrimaryPS4": 25100,
+        "priceSecondaryPS4": 14600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2318/12e5e1f3bdbeb4f489ca18a20a99d03ac4973a8b81261c98.png",
+        "description": "Paquete definitivo de Mortal Kombat cargado de luchadores icónicos, Fatalities brutales y contenido extra para horas de combate.",
+        "genre": "Lucha / Acción / Multijugador",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 578,
+        "title": "Mafia: Definitive Edition",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 8000,
+        "priceSecondary": 4600,
+        "pricePrimaryPS4": 8000,
+        "priceSecondaryPS4": 4600,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1023/35jaBRLW6kV4wfF3bi0nxRIH.png",
+        "description": "Remake completo del clásico de la mafia de los años 30 en Lost Heaven. Historia cinematográfica, tiroteos y conducción de época.",
+        "genre": "Acción / Mundo Abierto / Historia",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 579,
+        "title": "SONIC X SHADOW GENERATIONS",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 14300,
+        "priceSecondary": 8300,
+        "pricePrimaryPS4": 14300,
+        "priceSecondaryPS4": 8300,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2308/1efd5c197776d8dd5d5c79261559cd5947b0d52fc23e1174.png",
+        "description": "Dos aventuras en un solo juego: la nueva campaña independiente de Shadow y la remasterización completa de Sonic Generations.",
+        "genre": "Plataformas / Acción / Velocidad",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 580,
+        "title": "SONIC SUPERSTARS",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 19200,
+        "priceSecondary": 11100,
+        "pricePrimaryPS4": 19200,
+        "priceSecondaryPS4": 11100,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/9fb7d209dbb62357ddd5c305f6019a97238fc1bd1b540560.png",
+        "description": "Aventura clásica de Sonic en 2D con gráficos modernos, poderes Esmeralda y modo cooperativo local para hasta 4 jugadores.",
+        "genre": "Plataformas / Familiar / Cooperativo",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 581,
+        "title": "Sniper Elite 5",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "accion",
+        "pricePrimary": 16500,
+        "priceSecondary": 9600,
+        "pricePrimaryPS4": null,
+        "priceSecondaryPS4": null,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2116/59jHCjMBRhuRhPUKUUy2gkNd.png",
+        "description": "Infiltrate en la Francia de 1944 con balística avanzada, cámara de rayos X y misiones tácticas en solitario o cooperativo.",
+        "genre": "Acción / Sigilo / Francotirador",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false,
+        "hasEditions": true,
+        "editionsList": [
+            {
+                "id": "581__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2116/59jHCjMBRhuRhPUKUUy2gkNd.png"
+            },
+            {
+                "id": "581__complete",
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 28200,
+                "priceSecondary": 16400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/956739611c65cb2e57aa6a87b0cea02b9293f5018a2f67f8.png"
+            }
+        ]
+    },
+    {
+        "id": 582,
+        "title": "Subnautica",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "aventura",
+        "pricePrimary": 9300,
+        "priceSecondary": 5400,
+        "pricePrimaryPS4": 9300,
+        "priceSecondaryPS4": 5400,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/img/rnd/202009/3006/C76j3lYg8BNBWJRSYtI2ONbo.png",
+        "description": "Sumergite en las profundidades de un planeta oceánico alienígena. Explorá arrecifes, construí submarinos y descubrí sus misterios.",
+        "genre": "Supervivencia / Exploración Submarina",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
+        "inStock": true,
+        "availability": "disponible",
+        "outOfStockVisibility": "mostrar",
+        "isFeatured": false
+    },
+    {
+        "id": 583,
+        "title": "Injustice™ 2",
+        "platforms": [
+            "PS4",
+            "PS5"
+        ],
+        "category": "lucha",
+        "pricePrimary": 7000,
+        "priceSecondary": 4100,
+        "pricePrimaryPS4": 7000,
+        "priceSecondaryPS4": 4100,
+        "isOffer": false,
+        "oldPricePrimary": null,
+        "discount": null,
+        "image": "https://image.api.playstation.com/vulcan/img/cfn/11307E5KevhsRf1A5fO5J5E6EyFwwYnr6PfrU-17MkMzM7lQz-m0j3Ozngwgx2dRUSpQNOHegfxi7c8dz9nl2DtRdkwDstMw.png",
+        "description": "Armá y mejorá a tus héroes y villanos favoritos de DC en espectaculares combates con historia cinematográfica de NetherRealm.",
+        "genre": "Lucha / Superhéroes / Acción",
+        "languages": "Español, Inglés",
+        "size": "Aprox. 60 GB",
         "inStock": true,
         "availability": "disponible",
         "outOfStockVisibility": "mostrar",
@@ -9291,7 +10369,6 @@ const RETIRED_CATALOG_TITLES = [
     "Resident Evil Revelations 2 Deluxe Edition",
     "SONIC SUPERSTARS - Edición digital Deluxe en colaboración con LEGO®",
     "SONIC X SHADOW GENERATIONS Digital Deluxe Edition",
-    "Subnautica",
     "Castle Crashers Remastered",
     "Spyro™ Reignited Trilogy",
     "Alien: Isolation - THE COLLECTION",
@@ -9306,7 +10383,7 @@ const MASTER_COVER_OVERRIDES = {
     "marvel s spider man 2": "spiderman2.jpg",
     "grand theft auto v": "gta 5.jpg",
     "god of war ragnarok": "gow-ragnarok.jpg",
-    "dragon ball sparking zero": "sparking-zero.jpg",
+    "dragon ball sparking zero": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2216/cbb03393f0ab1149f2b89a8194ce19e596a24fa5bec6526a.png",
     "mortal kombat 1": "mk1.jpg",
     "the last of us parte i remake": "tlou-part1.jpg",
     "elden ring shadow of the erdtree edition": "https://image.api.playstation.com/vulcan/ap/rnd/202402/0817/d5e8b643b2699b03423d721de1f7359b3203c9dbe7e9795e.png",
@@ -9337,19 +10414,19 @@ const MASTER_COVER_OVERRIDES = {
     "ufc 6": "https://gtygbsxaeqeaqdliduno.supabase.co/storage/v1/object/public/game-covers/covers/1792008720547_xbg1sb.webp",
     "street fighter 6": "streetfig6.webp",
     "arc raiders": "arc-raiders.jpg",
-    "borderlands 4": "borderlands-4.jpg",
+    "borderlands 4": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/7c5546b3439d6f2a871b6d1e957b1718fe629bb5b064b8da.png",
     "clair obscur expedition 33": "expedition-33.jpg",
-    "lego batman el legado del caballero de la noche": "lego-batman.jpg",
+    "lego batman el legado del caballero de la noche": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/3302f35b66691aa405aee31624c0c95fe73081be8e0c75bb.png",
     "uncharted the nathan drake collection": "uncharted-collection.jpg",
-    "need for speed unbound": "nfs-unbound.jpg",
-    "forza horizon 5 edicion deluxe": "forza-horizon-5.jpg",
+    "need for speed unbound": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/wN4mS0adbyqFvKLTTgdBor67.png",
+    "forza horizon 5 edicion deluxe": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
     "mafia trilogy": "mafia-trilogy.jpg",
     "mafia edicion definitiva": "mafia-definitive.jpg",
     "god of war edicion digital deluxe": "god-of-war-deluxe.jpg",
     "naruto shippuden ultimate ninja storm trilogy": "naruto-storm-trilogy.jpg",
     "motogp 25": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3077390/header.jpg",
     "little nightmares ii": "little-nightmares-2.jpg",
-    "call of duty modern warfare 4": "https://gtygbsxaeqeaqdliduno.supabase.co/storage/v1/object/public/game-covers/covers/1792434698719_gr1ldb.jpg",
+    "call of duty modern warfare 4": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
     "dirt rally 2 0": "dirt-rally-2.jpg",
     "until dawn version 2015 ps4": "until-dawn-2015.jpg",
     "until dawn": "until-dawn-2015.jpg",
@@ -9378,7 +10455,7 @@ const MASTER_COVER_OVERRIDES = {
     "resident evil remake trilogy": "re-remake-trilogy.jpg",
     "dead by daylight edicion jason": "dead-by-daylight.jpg",
     "dead by daylight": "dead-by-daylight.jpg",
-    "silent hill 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg",
+    "silent hill 2": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/IgwsFz9BiBrFvyV7pIWpoVgd.png",
     "mortal kombat 1 definitive edition": "mk1-definitive.jpg",
     "formula 1 25 pack 2026": "formula-1-pack-2026.jpg",
     "amnesia collection": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/57300/header.jpg",
@@ -9391,7 +10468,7 @@ const MASTER_COVER_OVERRIDES = {
     "blasphemous": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg",
     "bleach rebirth of souls": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1689620/header.jpg",
     "borderlands 3 next level bundle": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg",
-    "borderlands 3 ultimate edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg",
+    "borderlands 3 ultimate edition": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
     "borderlands legendary collection": "https://image.api.playstation.com/vulcan/img/cfn/11307_kAlBbq5qZ1xM8kYXACaoHOktbd0SJqFG9e3eetL-4sOU2n1Taw_MIQMsV2qEGK3yOXyqANMp4MCHH0_pJJjo85ExFP.png",
     "borderlands the handsome collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261640/header.jpg",
     "cronos the new dawn": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/header.jpg",
@@ -9432,7 +10509,7 @@ const MASTER_COVER_OVERRIDES = {
     "reanimal": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/header.jpg",
     "resonance a plague tale legacy": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713000/fd497979801c646561040243e1aa64a73d11f13a/header.jpg",
     "rise of the tomb raider 20 aniversario": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391220/header.jpg",
-    "robocop rogue city alex murphy edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/header.jpg",
+    "robocop rogue city alex murphy edition": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/YQbnDNnMNAkVx5CFdOvNyaXH.png",
     "saints row the third remastered": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978300/header.jpg",
     "shadow of the tomb raider definitive edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750920/header.jpg",
     "south park the video game collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/header.jpg",
@@ -9486,7 +10563,7 @@ const MASTER_COVER_OVERRIDES = {
     "mass effect andromeda deluxe recruit edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238000/header.jpg",
     "matchpoint tennis championships legends edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345760/header.jpg",
     "mega man x legacy collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/743890/header.jpg",
-    "monster hunter rise sunbreak": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/60641aa29bb861e3e5df9819ccf03bac7acc996c1c99e4b5.png",
+    "monster hunter rise sunbreak": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1702/6k8UAbDhMZOU9GdlsCB4lvdp.png",
     "monster hunter rise": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
     "motogp 23": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2100160/header.jpg",
     "moving out": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/996770/header.jpg",
@@ -9537,7 +10614,7 @@ const MASTER_COVER_OVERRIDES = {
     "dishonored definitive edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/header.jpg",
     "dishonored death of the outsider lote deluxe": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/614570/header.jpg",
     "dying light 2 stay human digital extras edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg",
-    "dying light the beast deluxe edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/header.jpg",
+    "dying light the beast deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png",
     "fallout 4 game of the year edition subtitulado": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
     "fallout 4 game of the year edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
     "fatal frame ii crimson butterfly remake": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/f0ca97688410ecb4effbde0b77431443a5172cf8/header.jpg",
@@ -9576,7 +10653,7 @@ const MASTER_COVER_OVERRIDES = {
     "infamous first light": "https://image.api.playstation.com/cdn/UP9000/CUSA00575_00/ckxb96CizzzMlK4MQ9RCRSzinkHx3QfW.png",
     "lego ninjago la pelicula video game": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640590/header.jpg",
     "lego star wars the force awakens deluxe edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438640/header.jpg",
-    "lego star wars the skywalker saga deluxe edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg",
+    "lego star wars the skywalker saga deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
     "lego the incredibles": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg",
     "life is strange 2 temporada completa": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532210/header.jpg",
     "mega man 11": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg",
@@ -9643,7 +10720,7 @@ const MASTER_COVER_OVERRIDES = {
     "max payne": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/12140/header.jpg",
     "assassin s creed the ezio collection": "https://image.api.playstation.com/cdn/UP0001/CUSA05008_00/4M2SL5I24y6PCYbyFpQJOGzq14NJXGsw.png",
     "assassin s creed odyssey gold edition espanol": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg",
-    "assassin s creed odyssey gold edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg",
+    "assassin s creed odyssey gold edition": "https://image.api.playstation.com/cdn/UP0001/CUSA09311_00/2XEenNH5pD4Ro375xwOG8tBwC9xMfEAE.png",
     "assassin s creed unity": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289650/header.jpg",
     "assassin s creed syndicate": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368500/header.jpg",
     "assassin s creed rogue remastered": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311560/header.jpg",
@@ -9672,11 +10749,11 @@ const MASTER_COVER_OVERRIDES = {
     "the crew motorfest deluxe edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2698940/header.jpg",
     "the crew 2 special edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646910/header.jpg",
     "wreckfest": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228380/header.jpg",
-    "silent hill f": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg",
+    "silent hill f": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/e81b1e0b80b2001d8a5070c5c465cbc7246e02d1da39fe76.png",
     "the quarry deluxe edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1577120/header.jpg",
     "phasmophobia": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/739630/header.jpg",
     "the forest": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg",
-    "subnautica": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
+    "subnautica": "https://image.api.playstation.com/vulcan/img/rnd/202009/3006/C76j3lYg8BNBWJRSYtI2ONbo.png",
     "dead island definitive edition": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/383150/header.jpg",
     "stray": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1332010/header.jpg",
     "sackboy a big adventure": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
@@ -9687,8 +10764,8 @@ const MASTER_COVER_OVERRIDES = {
     "teenage mutant ninja turtles shredder s revenge": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361510/header.jpg",
     "grand theft auto vi": "gta6-rockstar-official.jpg",
     "assassin s creed black flag resynced": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/0962bc91a4952e6433367fcfec38b7e0655c6bd29b431712.png",
-    "assassin s creed shadows": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/header.jpg",
-    "assassin s creed mirage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg",
+    "assassin s creed shadows": "https://image.api.playstation.com/vulcan/ap/rnd/202412/2018/6d3fddf363563ef352c729c8f5077056ab342fd0a9daae9b.png",
+    "assassin s creed mirage": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/phwiQjbJddEg979YucUoP3Vr.png",
     "assassin s creed origins gold edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
     "assassin s creed iii remastered": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/911400/header.jpg",
     "assassin s creed triple pack black flag unity syndicate": "https://image.api.playstation.com/cdn/UP0001/CUSA02389_00/xHAziVxDjR4Y3XVGxafPAt2W0Olb4cUp.png",
@@ -9696,7 +10773,7 @@ const MASTER_COVER_OVERRIDES = {
     "control resonant": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg",
     "crash bandicoot bundle n sane trilogy ctr nitro fueled": "https://image.api.playstation.com/vulcan/img/cfn/11307iJs-Ep_n_cx8jipRTakObh2Ve0GnSyyvGGHvZRgjlPMcjzP0LBCIq2qEkPZrNrJLxAeAkjbsLuuvKVtv1A74WIY0lMp.png",
     "crash team racing nitro fueled spyro game bundle": "https://image.api.playstation.com/vulcan/img/cfn/11307bJJuTo3QQpiyOQvDANqB0dVR421HchsSQxgmkKzgs6EJqODRtwD-1rtmMMQglCia5TV5MaL4dUQQNLfqSroUYkj6n4N.png",
-    "doom the dark ages": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg",
+    "doom the dark ages": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/346673e154a94c7d1dba15de4040b8f148dd3aafda800100.png",
     "dragon ball fighterz fighterz edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
     "dragon ball xenoverse time travel edition": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323470/header.jpg",
     "ea star wars triple bundle": "https://image.api.playstation.com/vulcan/ap/rnd/202011/2414/copGTNiYBEI8pQ4lb2LAeCsO.png",
@@ -9727,10 +10804,10 @@ const MASTER_COVER_OVERRIDES = {
     "clive barker s hellraiser revival": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg",
     "crimson desert enhanced": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
     "crysis remastered trilogy": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0918/3fCbQEdSfvtpcrqESCX7e0gA.png",
-    "demon slayer kimetsu no yaiba the hinokami chronicles": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/header.jpg",
-    "demon slayer kimetsu no yaiba the hinokami chronicles 2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928600/f8a7d046233fb84b20fc546c98b8e2d3f3439033/header.jpg",
+    "demon slayer kimetsu no yaiba the hinokami chronicles": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1704/JzL1NLQvok7Pghe9W5PP2XNV.png",
+    "demon slayer kimetsu no yaiba the hinokami chronicles 2": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/5838807383baec8d94aaad989ca3f7c654e1efc2a1da66c2.png",
     "devil may cry hd collection 4se bundle": "https://image.api.playstation.com/cdn/UP0102/CUSA09407_00/EPWah8q3QqBhWFwFRs1sgHF42oZjNrtm.png",
-    "final fantasy vii remake digital deluxe edition": "https://image.api.playstation.com/vulcan/img/cfn/11307T0vPiiGfDpR_Ni5Un5FbQVxwIajUBC9pqjcdLh9pMc8bG6HiVSuqpR8SdJ-_6AiJMKhnX2j6QenTHzFrxWKIJ0X4Sdx.png",
+    "final fantasy vii remake digital deluxe edition": "https://image.api.playstation.com/vulcan/img/cfn/11307-dNapclgq_VqNtQ98Xp_LxovvAdjd5AknZhd_-k2Cckq9FPtKDXAHk-ODCfvDKChH6hkEO0VLtj7Vk4E-Z8G707oe0N.png",
     "gears of war reloaded": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523720/2ba5d8203b18c38fb2d10b14e92a285a850f08ab/header.jpg",
     "god of war sons of sparta": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
     "gran turismo 7 25th anniversary digital deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png",
@@ -9744,7 +10821,7 @@ const MASTER_COVER_OVERRIDES = {
     "ninja gaiden 2 black": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/header.jpg",
     "ninja gaiden 4": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/header.jpg",
     "ninja gaiden master collection": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1580780/header.jpg",
-    "nioh 3": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg",
+    "nioh 3": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0401/835b207c01d1b02c29229e73fba0da13b914148c8b8bd4ed.png",
     "palworld": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg",
     "persona 3 reload": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
     "saros": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/78549217df5077bea107700e077d04be6a9a4b0dfbcd821a.png",
@@ -9777,8 +10854,8 @@ const MASTER_COVER_OVERRIDES = {
     "monster hunter stories 3 twisted reflection": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1005/d3bddde70d5167a8df11eb231c2ec045f7b8dcb89559ad6c.png",
     "dragon quest iii hd 2d remake": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/2d8a60c46eb99acc83c22ebd4024acec0beee526c5acb0cf.png",
     "dragon quest vii reimagined": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2811/b2e2d208028f8ab569e95d58f3903a9e7147ea8708b6d9c3.png",
-    "like a dragon infinite wealth ultimate edition": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0521/b6a1c3a05915412cc9f41d8c46aebdcd496e70a2b8a4f928.png",
-    "like a dragon pirate yakuza in hawaii deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2002/1bd8838ee5dbd6e83af7427dd3dea692b4ca5561d9469b79.png",
+    "like a dragon infinite wealth ultimate edition": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2906/6f49857e453aaebe72a7b32f07d2ae999be69fac5bbda1ea.png",
+    "like a dragon pirate yakuza in hawaii deluxe edition": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
     "the last guardian": "https://image.api.playstation.com/vulcan/img/rnd/202010/2318/3jnbbEumNaIlpdlyrq7pQUXe.png",
     "resident evil 2": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
     "resident evil 3": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
@@ -9788,7 +10865,37 @@ const MASTER_COVER_OVERRIDES = {
     "death stranding digital deluxe edition": "https://image.api.playstation.com/vulcan/img/rnd/202010/2715/ccTNECyr1IGEMh28b63gZzOv.png",
     "assassin s creed origins": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
     "far cry new dawn": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg",
-    "avatar frontiers of pandora": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/header.jpg"
+    "avatar frontiers of pandora": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png",
+    "black myth wukong": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png",
+    "baldur s gate 3": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
+    "ghost of yotei complete edition": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png",
+    "elden ring nightreign": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2901/9ff4b9fde2b7dce20fa282961454b7a81695d598eb5c7404.png",
+    "call of duty black ops 6": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2921/4b45cf4b319a65e05f6e4f87a22c7b91d2e7e8aeb247b61f.png",
+    "call of duty black ops 7": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2119/8c163e488e9e46b842889e773a8d6807b52f9d0e00b05652.png",
+    "metal gear solid snake eater": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/d35b305652ee922a72b4020bd5d6ef36675cf526dd4945d1.png",
+    "minecraft": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png",
+    "hollow knight silksong": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/a560ebf6368c109fb1d883bb2231f5ca2597e9aec435d742.png",
+    "starfield": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2416/936885b92da764db51a40d174c4d36453f7a2581aa495ffd.png",
+    "armored core vi fires of rubicon": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/f9336cf87ddc9d5996606fd2e7f5e4e6a6bbc5131845d665.png",
+    "ark survival ascended": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3119/62c379ea2d70eeffdaa610992087f7162ceb5d036a49aa9a.png",
+    "silent hill townfall": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1407/420dcf45979ace1b7c97122a2dc0eb479428590ecab89c2b.png",
+    "mortal kombat elder god bundle": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2318/12e5e1f3bdbeb4f489ca18a20a99d03ac4973a8b81261c98.png",
+    "mafia definitive edition": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1023/35jaBRLW6kV4wfF3bi0nxRIH.png",
+    "sonic x shadow generations": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2308/1efd5c197776d8dd5d5c79261559cd5947b0d52fc23e1174.png",
+    "sonic superstars": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/9fb7d209dbb62357ddd5c305f6019a97238fc1bd1b540560.png",
+    "sniper elite 5": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2116/59jHCjMBRhuRhPUKUUy2gkNd.png",
+    "injustice 2": "https://image.api.playstation.com/vulcan/img/cfn/11307E5KevhsRf1A5fO5J5E6EyFwwYnr6PfrU-17MkMzM7lQz-m0j3Ozngwgx2dRUSpQNOHegfxi7c8dz9nl2DtRdkwDstMw.png",
+    "like a dragon infinite wealth": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2906/6f49857e453aaebe72a7b32f07d2ae999be69fac5bbda1ea.png",
+    "like a dragon pirate yakuza in hawaii": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
+    "assassin s creed odyssey": "https://image.api.playstation.com/cdn/UP0001/CUSA09311_00/2XEenNH5pD4Ro375xwOG8tBwC9xMfEAE.png",
+    "back 4 blood": "back-4-blood-ultimate.jpg",
+    "borderlands 3": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
+    "dying light the beast": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png",
+    "final fantasy vii remake": "https://image.api.playstation.com/vulcan/img/cfn/11307-dNapclgq_VqNtQ98Xp_LxovvAdjd5AknZhd_-k2Cckq9FPtKDXAHk-ODCfvDKChH6hkEO0VLtj7Vk4E-Z8G707oe0N.png",
+    "forza horizon 5": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
+    "lego star wars the skywalker saga": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
+    "naruto x boruto ultimate ninja storm connections": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg",
+    "robocop rogue city": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/YQbnDNnMNAkVx5CFdOvNyaXH.png"
 };
 
 const MASTER_TITLE_OVERRIDES = {
@@ -9830,7 +10937,7 @@ const MASTER_TITLE_OVERRIDES = {
     "crash bandicoot quadrilogy bundle": "Crash Bandicoot™ - Quadrilogy Bundle",
     "lego ninjago la pelicula video game": "LEGO® NINJAGO® La Película: Video Game",
     "lego star wars the force awakens deluxe edition": "LEGO® Star Wars™: The Force Awakens Deluxe Edition",
-    "lego star wars the skywalker saga deluxe edition": "LEGO® Star Wars™: The Skywalker Saga Deluxe Edition",
+    "lego star wars the skywalker saga deluxe edition": "LEGO Star Wars: The Skywalker Saga",
     "lego the incredibles": "LEGO® The Incredibles",
     "mlb the show 26": "MLB® The Show™ 26",
     "need for speed deluxe edition": "Need for Speed™ Deluxe Edition",
@@ -9852,7 +10959,18 @@ const MASTER_TITLE_OVERRIDES = {
     "ride 5 special edition": "RIDE 5",
     "death stranding director s cut digital deluxe edition": "DEATH STRANDING Digital Deluxe Edition",
     "assassin s creed origins gold edition": "Assassin's Creed Origins",
-    "far cry new dawn deluxe edition": "Far Cry New Dawn"
+    "far cry new dawn deluxe edition": "Far Cry New Dawn",
+    "like a dragon infinite wealth ultimate edition": "Like a Dragon: Infinite Wealth",
+    "like a dragon pirate yakuza in hawaii deluxe edition": "Like a Dragon: Pirate Yakuza in Hawaii",
+    "assassin s creed odyssey gold edition": "Assassin's Creed Odyssey",
+    "back 4 blood edicion ultimate": "Back 4 Blood",
+    "borderlands 3 ultimate edition": "Borderlands 3",
+    "dying light the beast deluxe edition": "Dying Light: The Beast",
+    "final fantasy vii remake digital deluxe edition": "FINAL FANTASY VII REMAKE",
+    "forza horizon 5 edicion deluxe": "Forza Horizon 5",
+    "naruto x boruto ultimate ninja storm connections deluxe edition": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+    "robocop rogue city alex murphy edition": "RoboCop: Rogue City",
+    "atomic heart gold edition": "Atomic Heart"
 };
 
 // Mapa de precios, disponibilidad y ediciones actualizados (Lista Descuentos de Fin de Año 2 - Primaria lista / Secundaria 72%)
@@ -9866,20 +10984,41 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "assassin s creed odyssey gold edition": {
-        "price_primary": 25546,
-        "price_secondary": 18400,
-        "price_primary_ps4": 25546,
-        "price_secondary_ps4": 18400,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/cdn/UP0001/CUSA09311_00/2XEenNH5pD4Ro375xwOG8tBwC9xMfEAE.png",
+                "id": "426__standard"
+            },
+            {
+                "id": "426__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 4400,
+                "image": "https://image.api.playstation.com/cdn/EP0001/CUSA12041_00/GVmA6CvvOJfjkQsXB7bbhnMQsfNfJfgp.png"
+            }
+        ]
     },
     "assassin s creed syndicate": {
-        "price_primary": 17066,
-        "price_secondary": 12300,
-        "price_primary_ps4": 17066,
-        "price_secondary_ps4": 12300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": 16500,
+        "price_secondary_ps4": 9600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "assetto corsa competizione": {
         "price_primary": 6996,
@@ -9898,96 +11037,142 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "a way out": {
-        "price_primary": 8162,
-        "price_secondary": 5900,
-        "price_primary_ps4": 8162,
-        "price_secondary_ps4": 5900,
+        "price_primary": 7500,
+        "price_secondary": 4400,
+        "price_primary_ps4": 7500,
+        "price_secondary_ps4": 4400,
         "availability": "disponible",
         "out_of_stock_visibility": "mostrar",
         "deleted": false
     },
     "batman arkham collection": {
-        "price_primary": 8162,
-        "price_secondary": 5900,
-        "price_primary_ps4": 8162,
-        "price_secondary_ps4": 5900,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "battlefield 4 premium edition": {
-        "price_primary": 7314,
-        "price_secondary": 5300,
-        "price_primary_ps4": 7314,
-        "price_secondary_ps4": 5300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 7000,
+        "price_secondary": 4100,
+        "price_primary_ps4": 7000,
+        "price_secondary_ps4": 4100,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "battlefield 1": {
-        "price_primary": 7314,
-        "price_secondary": 5300,
-        "price_primary_ps4": 7314,
-        "price_secondary_ps4": 5300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 7000,
+        "price_secondary": 4100,
+        "price_primary_ps4": 7000,
+        "price_secondary_ps4": 4100,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "battlefield 6": {
-        "price_primary": 25122,
-        "price_secondary": 18100,
-        "price_primary_ps4": 25122,
-        "price_secondary_ps4": 18100,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 18800,
+        "price_secondary": 10900,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "battlefield v definitive edition": {
-        "price_primary": 7314,
-        "price_secondary": 5300,
-        "price_primary_ps4": 7314,
-        "price_secondary_ps4": 5300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "borderlands 3 ultimate edition": {
-        "price_primary": 4558,
-        "price_secondary": 3300,
+        "price_primary": 4500,
+        "price_secondary": 2600,
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 4558,
-                "priceSecondary": 3300,
+                "pricePrimary": 4500,
+                "priceSecondary": 2600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
                 "id": "108__standard"
             },
             {
                 "key": "super_deluxe",
                 "name": "Super Deluxe Edition",
-                "pricePrimary": 14310,
-                "priceSecondary": 10300,
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2322/4hbCDBET2tJsBEszKxO8o33c.png",
                 "id": "108__super_deluxe"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "borderlands 4": {
-        "price_primary": 34874,
-        "price_secondary": 25100,
-        "price_primary_ps4": 34874,
-        "price_secondary_ps4": 25100,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 24300,
+        "price_secondary": 14100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 24300,
+                "priceSecondary": 14100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/7c5546b3439d6f2a871b6d1e957b1718fe629bb5b064b8da.png",
+                "id": "46__standard"
+            },
+            {
+                "id": "46__super_deluxe",
+                "key": "super_deluxe",
+                "name": "Super Deluxe Edition",
+                "pricePrimary": 43100,
+                "priceSecondary": 25000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0210/f6d5bad2e5f3ac0e4955c13922699c918917d271fada7fbb.png"
+            }
+        ]
     },
     "call of duty black ops 3 con zombis": {
-        "price_primary": 36676,
-        "price_secondary": 26400,
-        "price_primary_ps4": 36676,
-        "price_secondary_ps4": 26400,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Zombies Chronicles Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "codblack3.jpg",
+                "id": "35__standard"
+            },
+            {
+                "id": "35__deluxe",
+                "key": "deluxe",
+                "name": "Zombies Chronicles Deluxe",
+                "pricePrimary": 35400,
+                "priceSecondary": 20500,
+                "image": "codblack3.jpg"
+            }
+        ]
     },
     "captain tsubasa rise of new champions ultimate edition": {
         "price_primary": 11872,
@@ -9998,15 +11183,15 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "cyberpunk 2077": {
-        "price_primary": 19000,
-        "price_secondary": 10000,
+        "price_primary": 21000,
+        "price_secondary": 12200,
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 19000,
-                "priceSecondary": 10000,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/cKZ4tKNFj9C00giTzYtH8PF1.png",
                 "id": "66__standard"
             },
@@ -10019,53 +11204,57 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "id": "66__ultimate_ps5"
             }
         ],
-        "price_primary_ps4": null,
-        "price_secondary_ps4": null,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary_ps4": 21000,
+        "price_secondary_ps4": 12200,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "dragon ball sparking zero": {
-        "price_primary": 29892,
-        "price_secondary": 21500,
+        "price_primary": 30500,
+        "price_secondary": 17700,
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29892,
-                "priceSecondary": 21500,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2216/cbb03393f0ab1149f2b89a8194ce19e596a24fa5bec6526a.png",
                 "id": "8__standard"
             },
             {
-                "key": "legendaria",
-                "name": "Edición Legendaria",
-                "pricePrimary": 77380,
-                "priceSecondary": 55700,
-                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2422/2d17d481310a0b5d110d0533aea79988ce05e3cb930775b4.png",
-                "id": "8__legendaria"
+                "id": "8__legendary",
+                "key": "legendary",
+                "name": "Legendary Edition",
+                "pricePrimary": 71600,
+                "priceSecondary": 41500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2422/2d17d481310a0b5d110d0533aea79988ce05e3cb930775b4.png"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "far cry primal": {
-        "price_primary": 10706,
-        "price_secondary": 7700,
-        "price_primary_ps4": 10706,
-        "price_secondary_ps4": 7700,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 10400,
+        "price_secondary": 6000,
+        "price_primary_ps4": 10400,
+        "price_secondary_ps4": 6000,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "far cry 5": {
-        "price_primary": 15688,
-        "price_secondary": 11300,
-        "price_primary_ps4": 15688,
-        "price_secondary_ps4": 11300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 15200,
+        "price_secondary": 8800,
+        "price_primary_ps4": 15200,
+        "price_secondary_ps4": 8800,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "far cry 6 gold edition": {
         "price_primary": 11130,
@@ -10076,61 +11265,73 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "forza horizon 5 edicion deluxe": {
-        "price_primary": 25546,
-        "price_secondary": 18400,
-        "availability": "sin_stock",
+        "price_primary": 25100,
+        "price_secondary": 14600,
+        "availability": "disponible",
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 25546,
-                "priceSecondary": 18400,
+                "pricePrimary": 25100,
+                "priceSecondary": 14600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
                 "id": "51__standard"
             },
             {
                 "key": "premium",
                 "name": "Premium Edition",
-                "pricePrimary": 39220,
-                "priceSecondary": 28200,
+                "pricePrimary": 39900,
+                "priceSecondary": 23100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0323/d808653f2c2453e79433628e31f673ef3976c6771d39228a.png",
                 "id": "51__premium"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "out_of_stock_visibility": "ocultar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "grand theft auto the trilogy definitive edition": {
-        "price_primary": 20670,
-        "price_secondary": 14900,
-        "price_primary_ps4": 20670,
-        "price_secondary_ps4": 14900,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 20800,
+        "price_secondary": 12100,
+        "price_primary_ps4": 20800,
+        "price_secondary_ps4": 12100,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "it takes two": {
-        "price_primary": 10070,
-        "price_secondary": 7300,
-        "price_primary_ps4": 10070,
-        "price_secondary_ps4": 7300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": 9800,
+        "price_secondary_ps4": 5700,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "kingdom come deliverance royal edition": {
-        "price_primary": 6784,
-        "price_secondary": 4900,
-        "price_primary_ps4": 6784,
-        "price_secondary_ps4": 4900,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "kingdom come deliverance ii royal edition": {
-        "price_primary": 25546,
-        "price_secondary": 18400,
+        "price_primary": 27700,
+        "price_secondary": 16100,
         "has_editions": true,
         "editions_list": [
+            {
+                "id": "190__royal",
+                "key": "royal",
+                "name": "Royal Edition",
+                "pricePrimary": 27700,
+                "priceSecondary": 16100,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg"
+            },
             {
                 "key": "standard",
                 "name": "Standard Edition",
@@ -10150,35 +11351,37 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "lego batman el legado del caballero de la noche": {
-        "price_primary": 48442,
-        "price_secondary": 34900,
-        "availability": "sin_stock",
+        "price_primary": 42200,
+        "price_secondary": 24500,
+        "availability": "disponible",
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 48442,
-                "priceSecondary": 34900,
+                "pricePrimary": 42200,
+                "priceSecondary": 24500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/3302f35b66691aa405aee31624c0c95fe73081be8e0c75bb.png",
                 "id": "48__standard"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
-                "pricePrimary": 62646,
-                "priceSecondary": 45100,
+                "pricePrimary": 53400,
+                "priceSecondary": 31000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1118/04a1dccd62834eabfac097824ab1c352ea2b39ca8a092228.png",
                 "id": "48__deluxe"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "out_of_stock_visibility": "ocultar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "lego dc super villains": {
         "price_primary": 9646,
@@ -10189,31 +11392,32 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "lego star wars the skywalker saga deluxe edition": {
-        "price_primary": 8162,
-        "price_secondary": 5900,
+        "price_primary": 8000,
+        "price_secondary": 4600,
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 8162,
-                "priceSecondary": 5900,
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
                 "id": "300__standard"
             },
             {
                 "key": "galactic",
                 "name": "Galactic Edition",
-                "pricePrimary": 10070,
-                "priceSecondary": 7300,
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/nsr5lNmBzoKtqx8SkzagdRKF.png",
                 "id": "300__galactic"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "mafia the old country definitive edition": {
         "price_primary": 29892,
@@ -10260,48 +11464,110 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 6400,
         "price_primary_ps4": 8900,
         "price_secondary_ps4": 6400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "need for speed heat": {
         "price_primary": 7600,
         "price_secondary": 5500,
-        "price_primary_ps4": 7600,
-        "price_secondary_ps4": 5500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 5500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/Xz6kd2CORZxe8JnfNJwvA35A.png",
+                "id": "69__standard"
+            },
+            {
+                "id": "69__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 8800,
+                "priceSecondary": 5100,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307N1Juv68y8uNp4wQSfMgsCkchOdKIxajevhh8K8-4F00hO-gJw_fy9-SYdKSDO8zj1fvwnLYvrbKmMNS-wv0hLIyZM1P.png"
+            }
+        ]
     },
     "need for speed payback": {
         "price_primary": 7600,
         "price_secondary": 5500,
-        "price_primary_ps4": 7600,
-        "price_secondary_ps4": 5500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 5500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2510/VOSSvGjCpMF0uj9qQtmW6AnH.png",
+                "id": "306__standard"
+            },
+            {
+                "id": "306__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 9900,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/cdn/UP0006/CUSA05999_00/1kc41QDibiE675TsA4EDBnlgx8NcWgFL.png"
+            }
+        ]
     },
     "need for speed rivals complete edition": {
-        "price_primary": 7600,
-        "price_secondary": 5500,
-        "price_primary_ps4": 7600,
-        "price_secondary_ps4": 5500,
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "need for speed unbound": {
-        "price_primary": 9116,
-        "price_secondary": 6600,
-        "price_primary_ps4": 9116,
-        "price_secondary_ps4": 6600,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8800,
+        "price_secondary": 5100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8800,
+                "priceSecondary": 5100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2212/wN4mS0adbyqFvKLTTgdBor67.png",
+                "id": "50__standard"
+            },
+            {
+                "id": "50__ultimate_collection",
+                "key": "ultimate_collection",
+                "name": "Ultimate Collection",
+                "pricePrimary": 14500,
+                "priceSecondary": 8400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1419/14c01a05e7a3897365d77740cec4ed287e95b33a143ff89f.png"
+            }
+        ]
     },
     "plants vs zombies battle for neighborville": {
-        "price_primary": 9300,
-        "price_secondary": 6700,
-        "price_primary_ps4": 9300,
-        "price_secondary_ps4": 6700,
+        "price_primary": 10600,
+        "price_secondary": 6100,
+        "price_primary_ps4": 10600,
+        "price_secondary_ps4": 6100,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "resident evil raccoon city edition": {
         "price_primary": 14310,
@@ -10320,53 +11586,58 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "red dead redemption 2": {
-        "price_primary": 17066,
-        "price_secondary": 12300,
-        "price_primary_ps4": 17066,
-        "price_secondary_ps4": 12300,
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": 16500,
+        "price_secondary_ps4": 9600,
         "availability": "disponible",
         "out_of_stock_visibility": "mostrar",
         "deleted": false
     },
     "resident evil 4 remake": {
-        "price_primary": 11000,
-        "price_secondary": 7900,
-        "price_primary_ps4": 11000,
-        "price_secondary_ps4": 7900,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
-    },
-    "resident evil 7 biohazard": {
-        "price_primary": 9300,
+        "price_primary": 11600,
         "price_secondary": 6700,
-        "price_primary_ps4": 9300,
+        "price_primary_ps4": 11600,
         "price_secondary_ps4": 6700,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "resident evil 7 biohazard": {
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": 9800,
+        "price_secondary_ps4": 5700,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "resident evil 7 gold edition village gold edition": {
-        "price_primary": 19800,
-        "price_secondary": 14300,
-        "price_primary_ps4": 19800,
-        "price_secondary_ps4": 14300,
+        "price_primary": 20800,
+        "price_secondary": 12100,
+        "price_primary_ps4": 20800,
+        "price_secondary_ps4": 12100,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "star wars jedi fallen order deluxe edition": {
-        "price_primary": 10070,
-        "price_secondary": 7300,
-        "price_primary_ps4": 10070,
-        "price_secondary_ps4": 7300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": 9800,
+        "price_secondary_ps4": 5700,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "star wars jedi survivor deluxe edition": {
-        "price_primary": 12932,
-        "price_secondary": 9300,
-        "price_primary_ps4": 14734,
-        "price_secondary_ps4": 10600,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 12500,
+        "price_secondary": 7200,
+        "price_primary_ps4": 14300,
+        "price_secondary_ps4": 8300,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "tekken 7 originals edition": {
         "price_primary": 11872,
@@ -10476,7 +11747,7 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
     "atomic heart gold edition": {
         "price_primary": 19398,
         "price_secondary": 14000,
-        "availability": "sin_stock",
+        "availability": "disponible",
         "has_editions": true,
         "editions_list": [
             {
@@ -10494,11 +11765,20 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "priceSecondary": 25100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0713/3c4732ba6bad2bc03e092fa09fa450ae405039fe8bf88ab5.png",
                 "id": "99__ultimate"
+            },
+            {
+                "id": "99__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg"
             }
         ],
-        "price_primary_ps4": null,
-        "price_secondary_ps4": null,
-        "out_of_stock_visibility": "ocultar"
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "avatar frontiers of pandora edicion desde las cenizas": {
         "price_primary": 17066,
@@ -10536,12 +11816,32 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "mostrar"
     },
     "back 4 blood edicion ultimate": {
-        "price_primary": 6148,
-        "price_secondary": 4400,
-        "price_primary_ps4": 6148,
-        "price_secondary_ps4": 4400,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "back-4-blood-ultimate.jpg",
+                "id": "78__standard"
+            },
+            {
+                "id": "78__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 6100,
+                "priceSecondary": 3500,
+                "image": "back-4-blood-ultimate.jpg"
+            }
+        ]
     },
     "clair obscur expedition 33": {
         "price_primary": 39220,
@@ -10552,40 +11852,43 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "dead space digital deluxe edition": {
-        "price_primary": 9116,
-        "price_secondary": 6600,
-        "price_primary_ps4": 9116,
-        "price_secondary_ps4": 6600,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8800,
+        "price_secondary": 5100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "dying light 2 stay human digital extras edition": {
-        "price_primary": 14310,
-        "price_secondary": 10300,
-        "price_primary_ps4": 14310,
-        "price_secondary_ps4": 10300,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "dying light essentials edition": {
-        "price_primary": 9646,
-        "price_secondary": 6900,
-        "price_primary_ps4": 9646,
-        "price_secondary_ps4": 6900,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 11600,
+        "price_secondary": 6700,
+        "price_primary_ps4": 11600,
+        "price_secondary_ps4": 6700,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "dying light the beast deluxe edition": {
-        "price_primary": 29892,
-        "price_secondary": 21500,
-        "availability": "sin_stock",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "availability": "disponible",
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29892,
-                "priceSecondary": 21500,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png",
                 "id": "256__standard"
             },
@@ -10596,11 +11899,20 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "priceSecondary": 31700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/756ea11bae4aa2e1af95b779079a58e1d56b6d3fd106789d.png",
                 "id": "256__rl_definitive"
+            },
+            {
+                "id": "256__definitive",
+                "key": "definitive",
+                "name": "Definitive Edition",
+                "pricePrimary": 44800,
+                "priceSecondary": 26000,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/header.jpg"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "out_of_stock_visibility": "ocultar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "final fantasy vii rebirth": {
         "price_primary": 8900,
@@ -10608,23 +11920,45 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8900,
+                "priceSecondary": 6400,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg",
+                "id": "293__standard"
+            },
+            {
+                "id": "293__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 12500,
+                "priceSecondary": 7200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3008/14981b706fb092042e01696cdce2af4d9c4ded0dd345578c.png"
+            }
+        ]
     },
     "final fantasy xvi complete edition": {
-        "price_primary": 20670,
-        "price_secondary": 14900,
-        "price_primary_ps4": 20670,
-        "price_secondary_ps4": 14900,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 21000,
+        "price_secondary": 12200,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "indiana jones and the great circle premium edition": {
-        "price_primary": 43672,
-        "price_secondary": 31400,
-        "price_primary_ps4": 43672,
-        "price_secondary_ps4": 31400,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 42200,
+        "price_secondary": 24500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "jurassic world evolution 2": {
         "price_primary": 16112,
@@ -10643,40 +11977,43 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "lies of p overture bundle": {
-        "price_primary": 29892,
-        "price_secondary": 21500,
-        "price_primary_ps4": 29892,
-        "price_secondary_ps4": 21500,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "little nightmares enhanced edition": {
         "price_primary": 6700,
         "price_secondary": 4800,
         "price_primary_ps4": 6700,
         "price_secondary_ps4": 4800,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "little nightmares ii": {
-        "price_primary": 11872,
-        "price_secondary": 8500,
-        "price_primary_ps4": 11872,
-        "price_secondary_ps4": 8500,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": 13900,
+        "price_secondary_ps4": 8100,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "metro exodus gold edition": {
-        "price_primary": 5406,
-        "price_secondary": 3900,
-        "price_primary_ps4": 5406,
-        "price_secondary_ps4": 3900,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 6200,
+        "price_secondary": 3600,
+        "price_primary_ps4": 6200,
+        "price_secondary_ps4": 3600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "monster hunter rise sunbreak": {
-        "price_primary": 9300,
-        "price_secondary": 6700,
+        "price_primary": 11872,
+        "price_secondary": 8500,
         "has_editions": true,
         "editions_list": [
             {
@@ -10696,42 +12033,64 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "id": "202__sunbreak_deluxe"
             },
             {
-                "key": "rise_standard",
+                "key": "rise",
                 "name": "Monster Hunter Rise",
-                "pricePrimary": 9300,
-                "priceSecondary": 6700,
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1504/KzeHCTuoWLV4Cl7wkDA2YwCo.png",
-                "id": "202__rise_standard"
+                "id": "202__rise"
             },
             {
-                "key": "sunbreak",
+                "key": "rise_sunbreak",
                 "name": "Rise + Sunbreak",
-                "pricePrimary": 10700,
-                "priceSecondary": 7700,
+                "pricePrimary": 11200,
+                "priceSecondary": 6500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/60641aa29bb861e3e5df9819ccf03bac7acc996c1c99e4b5.png",
-                "id": "202__sunbreak"
+                "id": "202__rise_sunbreak"
             }
         ],
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "monster hunter world iceborne master edition": {
-        "price_primary": 11000,
-        "price_secondary": 7900,
-        "price_primary_ps4": 11000,
-        "price_secondary_ps4": 7900,
+        "price_primary": 11600,
+        "price_secondary": 6700,
+        "price_primary_ps4": 11600,
+        "price_secondary_ps4": 6700,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "robocop rogue city alex murphy edition": {
-        "price_primary": 6360,
-        "price_secondary": 4600,
-        "price_primary_ps4": 6360,
-        "price_secondary_ps4": 4600,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/YQbnDNnMNAkVx5CFdOvNyaXH.png",
+                "id": "149__standard"
+            },
+            {
+                "id": "149__collection",
+                "key": "collection",
+                "name": "Collection",
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2014/464a4d7b4ec33c958e8c6649331687c94b21c1315544a60f.png"
+            }
+        ]
     },
     "sifu deluxe edition": {
         "price_primary": 11872,
@@ -10742,12 +12101,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "star wars battlefront 2": {
-        "price_primary": 11872,
-        "price_secondary": 8500,
-        "price_primary_ps4": 11872,
-        "price_secondary_ps4": 8500,
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "price_primary": 11600,
+        "price_secondary": 6700,
+        "price_primary_ps4": 11600,
+        "price_secondary_ps4": 6700,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "the quarry deluxe edition": {
         "price_primary": 9116,
@@ -10762,8 +12122,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 4800,
         "price_primary_ps4": 6700,
         "price_secondary_ps4": 4800,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "ufc 6 ultimate edition": {
         "price_primary": 43672,
@@ -10778,8 +12138,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 17200,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "watch dogs legion deluxe edition": {
         "price_primary": 25546,
@@ -10790,8 +12150,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "assassin s creed mirage": {
-        "price_primary": 17066,
-        "price_secondary": 12300,
+        "price_primary": 16500,
+        "price_secondary": 9600,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "has_editions": true,
@@ -10799,16 +12159,16 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 17066,
-                "priceSecondary": 12300,
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/phwiQjbJddEg979YucUoP3Vr.png",
                 "id": "470__standard"
             },
             {
                 "key": "master_assassin",
                 "name": "Master Assassin Edition",
-                "pricePrimary": 28726,
-                "priceSecondary": 20700,
+                "pricePrimary": 27700,
+                "priceSecondary": 16100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1616/d14eefb1f917461bb74c9ef9c823cffe6cf2b41b732a16b4.png",
                 "id": "470__master_assassin"
             },
@@ -10822,7 +12182,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             }
         ],
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "doom the dark ages": {
         "price_primary": 25546,
@@ -10842,18 +12203,19 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "premium",
                 "name": "Premium Edition",
-                "pricePrimary": 34874,
-                "priceSecondary": 25100,
+                "pricePrimary": 35400,
+                "priceSecondary": 20500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/5a9411754439a02d29f43dc71e6a5a953a087111c863d381.png",
                 "id": "478__premium"
             }
         ],
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "demon slayer kimetsu no yaiba the hinokami chronicles": {
-        "price_primary": 20670,
-        "price_secondary": 14900,
+        "price_primary": 21000,
+        "price_secondary": 12200,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "has_editions": true,
@@ -10861,8 +12223,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 20670,
-                "priceSecondary": 14900,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1704/JzL1NLQvok7Pghe9W5PP2XNV.png",
                 "id": "509__standard"
             },
@@ -10884,11 +12246,12 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             }
         ],
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "demon slayer kimetsu no yaiba the hinokami chronicles 2": {
-        "price_primary": 25546,
-        "price_secondary": 18400,
+        "price_primary": 21000,
+        "price_secondary": 12200,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "has_editions": true,
@@ -10896,8 +12259,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 25546,
-                "priceSecondary": 18400,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/5838807383baec8d94aaad989ca3f7c654e1efc2a1da66c2.png",
                 "id": "510__standard"
             },
@@ -10919,7 +12282,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             }
         ],
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "halo campaign evolved": {
         "price_primary": 29892,
@@ -10995,8 +12359,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "25th_anniversary_deluxe",
                 "name": "25th Anniversary Digital Deluxe Edition",
-                "pricePrimary": 39220,
-                "priceSecondary": 28200,
+                "pricePrimary": 39600,
+                "priceSecondary": 23000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0710/f6af4f523c9237bf301d969d188e1a5cfd592d923cb3d1cc.png",
                 "id": "463__25th_anniversary_deluxe"
             }
@@ -11047,44 +12411,98 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "is_offer": true,
         "old_price_primary": 25000,
         "discount": "-24%",
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "assassin s creed black flag resynced": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 44800,
+        "price_secondary": 26000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "assassin s creed shadows": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 28700,
+        "price_secondary": 16600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 28700,
+                "priceSecondary": 16600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202412/2018/6d3fddf363563ef352c729c8f5077056ab342fd0a9daae9b.png",
+                "id": "469__standard"
+            },
+            {
+                "id": "469__premium",
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 48900,
+                "priceSecondary": 28400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2815/823fe7dc9bccf2a6158871332fc63409e0b4671613a275c0.png"
+            }
+        ]
     },
     "assassin s creed iii remastered": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 11600,
+        "price_secondary": 6700,
+        "price_primary_ps4": 11600,
+        "price_secondary_ps4": 6700,
+        "deleted": false
     },
     "assassin s creed triple pack black flag unity syndicate": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 23700,
+        "price_secondary": 13700,
+        "price_primary_ps4": 23700,
+        "price_secondary_ps4": 13700,
+        "deleted": false
     },
     "alan wake 2 deluxe edition": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "control resonant": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 47600,
+        "price_secondary": 27600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "crash bandicoot bundle n sane trilogy ctr nitro fueled": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 7700,
+        "price_secondary": 4500,
+        "price_primary_ps4": 7700,
+        "price_secondary_ps4": 4500,
+        "deleted": false
     },
     "dragon ball xenoverse time travel edition": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "ea star wars triple bundle": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 7700,
+        "price_secondary": 4500,
+        "price_primary_ps4": 7700,
+        "price_secondary_ps4": 4500,
+        "deleted": false
     },
     "far cry 3 classic edition": {
         "availability": "sin_stock",
@@ -11095,56 +12513,101 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "kingdom hearts all in one package": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 44800,
+        "price_secondary": 26000,
+        "price_primary_ps4": 44800,
+        "price_secondary_ps4": 26000,
+        "deleted": false
     },
     "lego harry potter collection": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 7000,
+        "price_secondary_ps4": 4100,
+        "deleted": false
     },
     "lego marvel collection": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 10600,
+        "price_secondary": 6100,
+        "price_primary_ps4": 10600,
+        "price_secondary_ps4": 6100,
+        "deleted": false
     },
     "marvel s guardians of the galaxy": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 10600,
+        "price_secondary": 6100,
+        "price_primary_ps4": 10600,
+        "price_secondary_ps4": 6100,
+        "deleted": false
     },
     "metal gear solid master collection vol 2": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "nba 2k27": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 28700,
+        "price_secondary": 16600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "need for speed hot pursuit remastered": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 4800,
+        "price_secondary": 2800,
+        "price_primary_ps4": 4800,
+        "price_secondary_ps4": 2800,
+        "deleted": false
     },
     "overcooked all you can eat": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "plants vs zombies garden warfare 2": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "deleted": false
     },
     "plants vs zombies replanted": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "red dead redemption": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 21000,
+        "price_secondary": 12200,
+        "price_primary_ps4": 21000,
+        "price_secondary_ps4": 12200,
+        "deleted": false
     },
     "resident evil triple pack": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "sonic frontiers": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": 13900,
+        "price_secondary_ps4": 8100,
+        "deleted": false
     },
     "sonic mania": {
         "availability": "sin_stock",
@@ -11167,8 +12630,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "battlefield 2042": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 5300,
+        "price_secondary": 3100,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "deleted": false
     },
     "burnout paradise remastered": {
         "availability": "sin_stock",
@@ -11191,84 +12659,225 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "final fantasy vii remake digital deluxe edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307-dNapclgq_VqNtQ98Xp_LxovvAdjd5AknZhd_-k2Cckq9FPtKDXAHk-ODCfvDKChH6hkEO0VLtj7Vk4E-Z8G707oe0N.png",
+                "id": "512__standard"
+            },
+            {
+                "id": "512__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 11600,
+                "priceSecondary": 6700,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307T0vPiiGfDpR_Ni5Un5FbQVxwIajUBC9pqjcdLh9pMc8bG6HiVSuqpR8SdJ-_6AiJMKhnX2j6QenTHzFrxWKIJ0X4Sdx.png"
+            },
+            {
+                "id": "512__intergrade",
+                "key": "intergrade",
+                "name": "INTERGRADE (PS5)",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/0GxrqnoNV8rIHsGCE1hjAKSF.png"
+            },
+            {
+                "id": "512__intergrade_deluxe",
+                "key": "intergrade_deluxe",
+                "name": "INTERGRADE Deluxe (PS5)",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1804/Cr3MBavGa1JoZnnfzZ8Urzej.png"
+            }
+        ]
     },
     "gears of war reloaded": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "god of war sons of sparta": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 25100,
+        "price_secondary": 14600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "kingdom hearts iii": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "l a noire": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 5700,
+        "price_secondary": 3300,
+        "price_primary_ps4": 5700,
+        "price_secondary_ps4": 3300,
+        "deleted": false
     },
     "marvel tokon fighting souls": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "mass effect legendary edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "deleted": false
     },
     "motogp 26": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 25100,
+        "price_secondary": 14600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "naruto to boruto shinobi striker": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "ninja gaiden 2 black": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 21000,
+        "price_secondary": 12200,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "ninja gaiden 4": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 35400,
+        "price_secondary": 20500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "ninja gaiden master collection": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "nioh 3": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 29300,
+        "price_secondary": 17000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 29300,
+                "priceSecondary": 17000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0401/835b207c01d1b02c29229e73fba0da13b914148c8b8bd4ed.png",
+                "id": "526__standard"
+            },
+            {
+                "id": "526__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 54300,
+                "priceSecondary": 31500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0402/f742d7b3a1c0306e927c807bf218e5d65a9f82c128a35bcf.png"
+            }
+        ]
     },
     "palworld": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "persona 3 reload": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 23214,
+        "price_secondary": 16700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 23214,
+                "priceSecondary": 16700,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg",
+                "id": "528__standard"
+            },
+            {
+                "id": "528__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 25500,
+                "priceSecondary": 14800,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2807/5c56b94067d4469d428d6d259adb6f800b1193b04a396dae.png"
+            },
+            {
+                "id": "528__premium",
+                "key": "premium",
+                "name": "Digital Premium Edition",
+                "pricePrimary": 32300,
+                "priceSecondary": 18700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2601/333c9751b0c84a97d59eb6237a328c73df2a4066d43dded7.png"
+            }
+        ]
     },
     "saros": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "sekiro shadows die twice game of the year edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "deleted": false
     },
     "silent hill 2 silent hill f standard dual pack": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "split fiction": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "stellar blade edicion completa": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 29900,
+        "price_secondary": 17300,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "the first berserker khazan": {
         "availability": "sin_stock",
@@ -11283,8 +12892,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "ea sports fc 27": {
-        "price_primary": 55000,
-        "price_secondary": 35000,
+        "price_primary": 28700,
+        "price_secondary": 16600,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11294,8 +12903,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 55000,
-                "priceSecondary": 35000,
+                "pricePrimary": 28700,
+                "priceSecondary": 16600,
                 "image": "fc 27sta.avif",
                 "id": "1__standard"
             },
@@ -11315,8 +12924,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 18500,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11342,8 +12951,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 27400,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11369,8 +12978,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 27400,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11392,8 +13001,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         ]
     },
     "assassin s creed valhalla": {
-        "price_primary": 16500,
-        "price_secondary": 9500,
+        "price_primary": 10600,
+        "price_secondary": 6100,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11403,8 +13012,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 16500,
-                "priceSecondary": 9500,
+                "pricePrimary": 10600,
+                "priceSecondary": 6100,
                 "image": "assasimvalha.jpg",
                 "id": "31__standard"
             },
@@ -11423,8 +13032,17 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "priceSecondary": 17800,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2206/TEWtiC5LVtpSL7fEGQhGCOEu.png",
                 "id": "31__ragnarok"
+            },
+            {
+                "id": "31__complete",
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 4400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/0415/ftIpLCoyHCsWzH3EjYH6B9Mh.png"
             }
-        ]
+        ],
+        "deleted": false
     },
     "assassin s creed origins gold edition": {
         "price_primary": 4770,
@@ -11458,8 +13076,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 7500,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11586,8 +13204,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         ]
     },
     "monster hunter wilds": {
-        "price_primary": 29000,
-        "price_secondary": 20900,
+        "price_primary": 30500,
+        "price_secondary": 17700,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11597,24 +13215,25 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29000,
-                "priceSecondary": 20900,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
                 "id": "138__standard"
             },
             {
                 "key": "gold",
                 "name": "Gold Edition",
-                "pricePrimary": 56000,
-                "priceSecondary": 40300,
+                "pricePrimary": 58800,
+                "priceSecondary": 34100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1001/aa8f10d14de307b2ae92afdabb0a94efa1b08bf9ceadc052.png",
                 "id": "138__gold"
             }
-        ]
+        ],
+        "deleted": false
     },
     "star wars outlaws": {
-        "price_primary": 16112,
-        "price_secondary": 11600,
+        "price_primary": 15600,
+        "price_secondary": 9000,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11624,8 +13243,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 16112,
-                "priceSecondary": 11600,
+                "pricePrimary": 15600,
+                "priceSecondary": 9000,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg",
                 "id": "533__standard"
             },
@@ -11644,8 +13263,17 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "priceSecondary": 16000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1316/a7c5647d750776261c79dd73777ca461fb434d64c5ff5baa.png",
                 "id": "533__gold"
+            },
+            {
+                "id": "533__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 33200,
+                "priceSecondary": 19300,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1223/d11a049864364294cd1fba432f1f7723a2d2ed0a3256fcec.png"
             }
-        ]
+        ],
+        "deleted": false
     },
     "street fighter 6": {
         "price_primary": 20000,
@@ -11665,22 +13293,23 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "id": "42__standard"
             },
             {
-                "key": "years_1_2",
+                "key": "fighters_1_2",
                 "name": "Years 1-2 Fighters Edition",
-                "pricePrimary": 37100,
-                "priceSecondary": 26700,
+                "pricePrimary": 39000,
+                "priceSecondary": 22600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2004/19a29163af7681e5a48728d018de9539d00eb08a6738adec.png",
-                "id": "42__years_1_2"
+                "id": "42__fighters_1_2"
             }
-        ]
+        ],
+        "deleted": false
     },
     "tom clancy s ghost recon breakpoint": {
         "price_primary": 14310,
         "price_secondary": 10300,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11710,8 +13339,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         ]
     },
     "lords of the fallen": {
-        "price_primary": 11900,
-        "price_secondary": 8300,
+        "price_primary": 11400,
+        "price_secondary": 6600,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11721,8 +13350,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 11900,
-                "priceSecondary": 8300,
+                "pricePrimary": 11400,
+                "priceSecondary": 6600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2307/5b5caedff1afc1f8e36bafb49abe2a55baf873e0fd84fcd8.png",
                 "id": "441__standard"
             },
@@ -11734,15 +13363,16 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2308/e3e15c28b56aa40ea81bd6cd0218a056cbad1b6867793c80.png",
                 "id": "441__deluxe"
             }
-        ]
+        ],
+        "deleted": false
     },
     "ratchet clank rift apart": {
         "price_primary": 11450,
         "price_secondary": 6900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11768,8 +13398,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 20900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11791,8 +13421,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         ]
     },
     "sackboy a big adventure": {
-        "price_primary": 27000,
-        "price_secondary": 18900,
+        "price_primary": 26100,
+        "price_secondary": 15100,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11802,8 +13432,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 27000,
-                "priceSecondary": 18900,
+                "pricePrimary": 26100,
+                "priceSecondary": 15100,
                 "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
                 "id": "462__standard"
             },
@@ -11815,11 +13445,12 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "image": "https://image.api.playstation.com/vulcan/img/rnd/202010/2912/22iZlOcD9QSCuGoq6Mt1mkel.png",
                 "id": "462__digital_deluxe"
             }
-        ]
+        ],
+        "deleted": false
     },
     "sonic racing crossworlds": {
-        "price_primary": 25546,
-        "price_secondary": 18400,
+        "price_primary": 21000,
+        "price_secondary": 12200,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -11829,8 +13460,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 25546,
-                "priceSecondary": 18400,
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/05bd63661af5e8786b51aed30931af5012f8b762/header_alt_assets_20.jpg",
                 "id": "499__standard"
             },
@@ -11842,15 +13473,16 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1807/ae75bea0a40eecfeb2610d970cc4e5b344153bc314b2d546.png",
                 "id": "499__digital_deluxe"
             }
-        ]
+        ],
+        "deleted": false
     },
     "until dawn": {
         "price_primary": 7500,
         "price_secondary": 5900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -11899,28 +13531,31 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         ]
     },
     "resident evil village": {
-        "price_primary": 11000,
-        "price_secondary": 7900,
-        "price_primary_ps4": 11000,
-        "price_secondary_ps4": 7900,
+        "price_primary": 11600,
+        "price_secondary": 6700,
+        "price_primary_ps4": 11600,
+        "price_secondary_ps4": 6700,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "resident evil remake trilogy": {
-        "price_primary": 28500,
-        "price_secondary": 20500,
-        "price_primary_ps4": 28500,
-        "price_secondary_ps4": 20500,
+        "price_primary": 29900,
+        "price_secondary": 17300,
+        "price_primary_ps4": 29900,
+        "price_secondary_ps4": 17300,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "resident evil requiem": {
-        "price_primary": 37900,
-        "price_secondary": 27300,
+        "price_primary": 39800,
+        "price_secondary": 23100,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "the last of us parte 2": {
         "price_primary": 22200,
@@ -11936,24 +13571,25 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 8600,
         "price_primary_ps4": 11900,
         "price_secondary_ps4": 8600,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "pragmata": {
-        "price_primary": 37700,
-        "price_secondary": 27100,
+        "price_primary": 39600,
+        "price_secondary": 23000,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "cronos the new dawn": {
         "price_primary": 29000,
         "price_secondary": 20900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "detroit become human": {
         "price_primary": 11000,
@@ -11961,95 +13597,97 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_primary_ps4": 11000,
         "price_secondary_ps4": 7900,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "dirt rally 2 0": {
-        "price_primary": 15700,
-        "price_secondary": 11300,
-        "price_primary_ps4": 15700,
-        "price_secondary_ps4": 11300,
+        "price_primary": 21000,
+        "price_secondary": 12200,
+        "price_primary_ps4": 21000,
+        "price_secondary_ps4": 12200,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "doom 2016": {
         "price_primary": 5900,
         "price_secondary": 4200,
         "price_primary_ps4": 5900,
         "price_secondary_ps4": 4200,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "dragon quest xi s ecos de un pasado perdido edicion definitiva": {
         "price_primary": 20000,
         "price_secondary": 14400,
         "price_primary_ps4": 20000,
         "price_secondary_ps4": 14400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "far cry anthology bundle": {
         "price_primary": 35900,
         "price_secondary": 25800,
         "price_primary_ps4": 35900,
         "price_secondary_ps4": 25800,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "assassin s creed mythology pack": {
         "price_primary": 31200,
         "price_secondary": 22500,
         "price_primary_ps4": 31200,
         "price_secondary_ps4": 22500,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "infamous first light": {
         "price_primary": 8900,
         "price_secondary": 6400,
         "price_primary_ps4": 8900,
         "price_secondary_ps4": 6400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "just cause 4 gold edition": {
         "price_primary": 10100,
         "price_secondary": 7300,
         "price_primary_ps4": 10100,
         "price_secondary_ps4": 7300,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "mortal kombat legacy kollection": {
         "price_primary": 20000,
         "price_secondary": 14400,
         "price_primary_ps4": 20000,
         "price_secondary_ps4": 14400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "naruto shippuden ultimate ninja storm 4": {
         "price_primary": 9300,
         "price_secondary": 6700,
         "price_primary_ps4": 9300,
         "price_secondary_ps4": 6700,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "nier replicant": {
         "price_primary": 7500,
         "price_secondary": 5400,
         "price_primary_ps4": 7500,
         "price_secondary_ps4": 5400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "overcooked overcooked 2": {
         "price_primary": 13100,
         "price_secondary": 9400,
         "price_primary_ps4": 13100,
         "price_secondary_ps4": 9400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "persona 5 royal ultimate edition": {
         "price_primary": 18300,
@@ -12064,32 +13702,32 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 5500,
         "price_primary_ps4": 7600,
         "price_secondary_ps4": 5500,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "shadow of the colossus": {
         "price_primary": 11000,
         "price_secondary": 7900,
         "price_primary_ps4": 11000,
         "price_secondary_ps4": 7900,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "the evil within": {
         "price_primary": 6700,
         "price_secondary": 4800,
         "price_primary_ps4": 6700,
         "price_secondary_ps4": 4800,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "tomb raider definitive survivor trilogy": {
         "price_primary": 4200,
         "price_secondary": 3000,
         "price_primary_ps4": 4200,
         "price_secondary_ps4": 3000,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "uncharted the nathan drake collection": {
         "price_primary": 7600,
@@ -12097,15 +13735,16 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_primary_ps4": 7600,
         "price_secondary_ps4": 5500,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "watch dogs 1 watch dogs 2 gold editions bundle": {
         "price_primary": 14500,
         "price_secondary": 10400,
         "price_primary_ps4": 14500,
         "price_secondary_ps4": 10400,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "death stranding director s cut digital deluxe edition": {
         "price_primary": 22600,
@@ -12129,20 +13768,20 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 30700,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "dead island 2": {
         "price_primary": 6700,
         "price_secondary": 4800,
         "price_primary_ps4": 6700,
         "price_secondary_ps4": 4800,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "dragon s dogma 2": {
-        "price_primary": 29000,
-        "price_secondary": 20900,
+        "price_primary": 30500,
+        "price_secondary": 17700,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12152,24 +13791,25 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 29000,
-                "priceSecondary": 20900,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202311/0203/37bd2f7293cecbc4045d33578d487127ccaa1840eb15eeb5.png",
                 "id": "545__standard"
             },
             {
                 "key": "dark_arisen",
                 "name": "Dark Arisen Edition",
-                "pricePrimary": 38000,
-                "priceSecondary": 27400,
+                "pricePrimary": 39900,
+                "priceSecondary": 23100,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1204/2f72b83944616f297926b77b592b7edd51e2e4954b7a3755.png",
                 "id": "545__dark_arisen"
             }
-        ]
+        ],
+        "deleted": false
     },
     "onimusha way of the sword": {
-        "price_primary": 52600,
-        "price_secondary": 37900,
+        "price_primary": 55200,
+        "price_secondary": 32000,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12179,60 +13819,82 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 52600,
-                "priceSecondary": 37900,
+                "pricePrimary": 55200,
+                "priceSecondary": 32000,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/79a186e6a055909cfeb66264230ad3d76915587b0269cd0d.png",
                 "id": "546__standard"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
-                "pricePrimary": 59900,
-                "priceSecondary": 43100,
+                "pricePrimary": 62900,
+                "priceSecondary": 36500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1506/e744ab1621033c0313ceaa214b54669115b5beb784d12330.png",
                 "id": "546__deluxe"
             },
             {
                 "key": "premium_deluxe",
                 "name": "Premium Deluxe Edition",
-                "pricePrimary": 68200,
-                "priceSecondary": 49100,
+                "pricePrimary": 71600,
+                "priceSecondary": 41500,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0405/b5922ef518aa4ec1687304ad63a1eb6cc8a9c81b11059b70.png",
                 "id": "546__premium_deluxe"
             }
-        ]
+        ],
+        "deleted": false
     },
     "returnal digital deluxe edition": {
         "price_primary": 13900,
         "price_secondary": 10000,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "prince of persia the lost crown": {
         "price_primary": 13200,
         "price_secondary": 9500,
-        "price_primary_ps4": 13200,
-        "price_secondary_ps4": 9500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13200,
+                "priceSecondary": 9500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0701/de64753172dca1b06fc9ec1cd4abaeaa7f12ff7ac98f5a19.png",
+                "id": "548__standard"
+            },
+            {
+                "id": "548__complete",
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0420/722bdd56a1f4f1b9acc640077ea38feeb70313635de728f9.png"
+            }
+        ]
     },
     "the last of us complete": {
         "price_primary": 56000,
         "price_secondary": 40300,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "dead rising deluxe remaster": {
-        "price_primary": 20000,
-        "price_secondary": 14400,
+        "price_primary": 21000,
+        "price_secondary": 12200,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "hello neighbor 2": {
         "price_primary": 11000,
@@ -12265,30 +13927,50 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
     "immortals fenyx rising": {
         "price_primary": 8000,
         "price_secondary": 5800,
-        "price_primary_ps4": 8000,
-        "price_secondary_ps4": 5800,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 5800,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2221920/header.jpg",
+                "id": "552__standard"
+            },
+            {
+                "id": "552__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1915/lKKNJq4hSkwXmlQ5hGAT8GXl.png"
+            }
+        ]
     },
     "nioh the complete edition": {
         "price_primary": 22600,
         "price_secondary": 16300,
         "price_primary_ps4": 22600,
         "price_secondary_ps4": 16300,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "the king of fighters xv deluxe edition": {
         "price_primary": 11000,
         "price_secondary": 7900,
         "price_primary_ps4": 11000,
         "price_secondary_ps4": 7900,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "monster hunter stories 3 twisted reflection": {
-        "price_primary": 36700,
-        "price_secondary": 26400,
+        "price_primary": 38500,
+        "price_secondary": 22300,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12298,76 +13980,119 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 36700,
-                "priceSecondary": 26400,
+                "pricePrimary": 38500,
+                "priceSecondary": 22300,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1005/d3bddde70d5167a8df11eb231c2ec045f7b8dcb89559ad6c.png",
                 "id": "555__standard"
             },
             {
                 "key": "deluxe",
                 "name": "Deluxe Edition",
-                "pricePrimary": 46600,
-                "priceSecondary": 33600,
+                "pricePrimary": 48900,
+                "priceSecondary": 28400,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1609/62c9579907144edad22ce0bfae8114a17602c43375bb0189.png",
                 "id": "555__deluxe"
             }
-        ]
+        ],
+        "deleted": false
     },
     "dragon quest iii hd 2d remake": {
         "price_primary": 29000,
         "price_secondary": 20900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "dragon quest vii reimagined": {
         "price_primary": 37100,
         "price_secondary": 26700,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "like a dragon infinite wealth ultimate edition": {
-        "price_primary": 22200,
-        "price_secondary": 16000,
-        "price_primary_ps4": 22200,
-        "price_secondary_ps4": 16000,
+        "price_primary": 15600,
+        "price_secondary": 9000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "558__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 15600,
+                "priceSecondary": 9000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2906/6f49857e453aaebe72a7b32f07d2ae999be69fac5bbda1ea.png"
+            },
+            {
+                "id": "558__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 22200,
+                "priceSecondary": 16000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0521/b6a1c3a05915412cc9f41d8c46aebdcd496e70a2b8a4f928.png"
+            }
+        ]
     },
     "like a dragon pirate yakuza in hawaii deluxe edition": {
-        "price_primary": 18900,
-        "price_secondary": 13600,
-        "price_primary_ps4": 18900,
-        "price_secondary_ps4": 13600,
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "559__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png"
+            },
+            {
+                "id": "559__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 18900,
+                "priceSecondary": 13600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2002/1bd8838ee5dbd6e83af7427dd3dea692b4ca5561d9469b79.png"
+            }
+        ]
     },
     "the last guardian": {
         "price_primary": 11000,
         "price_secondary": 7900,
         "price_primary_ps4": 11000,
         "price_secondary_ps4": 7900,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "resident evil 2": {
-        "price_primary": 9300,
-        "price_secondary": 6700,
-        "price_primary_ps4": 9300,
-        "price_secondary_ps4": 6700,
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": 9800,
+        "price_secondary_ps4": 5700,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "resident evil 3": {
-        "price_primary": 9300,
-        "price_secondary": 6700,
-        "price_primary_ps4": 9300,
-        "price_secondary_ps4": 6700,
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": 9800,
+        "price_secondary_ps4": 5700,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     },
     "uncharted coleccion legado de ladrones": {
         "availability": "disponible",
@@ -12391,32 +14116,79 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
     "grand theft auto v": {
         "availability": "disponible",
         "out_of_stock_visibility": "mostrar",
-        "deleted": false
+        "deleted": false,
+        "price_primary": 16500,
+        "price_secondary": 9500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9500,
+                "image": "gta 5.jpg",
+                "id": "6__standard"
+            },
+            {
+                "id": "6__great_white_shark_ps5",
+                "key": "great_white_shark_ps5",
+                "name": "Great White Shark Bundle (PS5)",
+                "pricePrimary": 25900,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0815/f89463273ffb99f1c4030315c4fdddcdc01535223a80721c.png"
+            }
+        ]
     },
     "god of war ragnarok": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 29900,
+        "price_secondary": 17300,
+        "price_primary_ps4": 25100,
+        "price_secondary_ps4": 14600,
+        "deleted": false
     },
     "mortal kombat 1": {
         "availability": "disponible",
         "out_of_stock_visibility": "mostrar",
-        "deleted": false
+        "deleted": false,
+        "price_primary": 9300,
+        "price_secondary": 5400,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
     },
     "the last of us parte i remake": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "elden ring shadow of the erdtree edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 39000,
+        "price_secondary": 22600,
+        "price_primary_ps4": 39000,
+        "price_secondary_ps4": 22600,
+        "deleted": false
     },
     "hogwarts legacy": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8800,
+        "price_secondary": 5100,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "deleted": false
     },
     "marvel s spider man game of the year edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8700,
+        "price_secondary": 5000,
+        "price_primary_ps4": 8700,
+        "price_secondary_ps4": 5000,
+        "deleted": false
     },
     "uncharted 4 a thief s end": {
         "availability": "sin_stock",
@@ -12431,8 +14203,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "fallout 4": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "deleted": false
     },
     "resident evil 9": {
         "availability": "sin_stock",
@@ -12452,24 +14229,58 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "god of war edicion digital deluxe": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": 16500,
+        "price_secondary_ps4": 9600,
+        "deleted": false
     },
     "motogp 25": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "call of duty modern warfare 4": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 48400,
+        "price_secondary": 28100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 48400,
+                "priceSecondary": 28100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
+                "id": "58__standard"
+            },
+            {
+                "id": "58__vault",
+                "key": "vault",
+                "name": "Vault Edition",
+                "pricePrimary": 74200,
+                "priceSecondary": 43000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png"
+            }
+        ]
     },
     "infamous second son": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "horizon forbidden west": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": 21000,
+        "price_secondary_ps4": 12200,
+        "deleted": false
     },
     "wwe 2k26": {
         "availability": "sin_stock",
@@ -12480,8 +14291,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "resident evil 6": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 7000,
+        "price_secondary": 4100,
+        "price_primary_ps4": 7000,
+        "price_secondary_ps4": 4100,
+        "deleted": false
     },
     "lote de red dead redemption": {
         "availability": "sin_stock",
@@ -12505,20 +14321,81 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "dead by daylight": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 16000,
+        "price_secondary": 9500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16000,
+                "priceSecondary": 9500,
+                "image": "dead-by-daylight.jpg",
+                "id": "85__standard"
+            },
+            {
+                "id": "85__jason",
+                "key": "jason",
+                "name": "Jason Edition",
+                "pricePrimary": 17200,
+                "priceSecondary": 10000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0822/88433457256d7973d3bc95c82d339a2567031c63a8119a7e.png"
+            },
+            {
+                "id": "85__anniversary_10",
+                "key": "anniversary_10",
+                "name": "10th Anniversary Edition",
+                "pricePrimary": 25900,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/858895e6d994bd1ea0b70e4782258ea548eb9b8710b25e73.png"
+            }
+        ]
     },
     "silent hill 2": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 20700,
+        "price_secondary": 12000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 20700,
+                "priceSecondary": 12000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/IgwsFz9BiBrFvyV7pIWpoVgd.png",
+                "id": "86__standard"
+            },
+            {
+                "id": "86__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 25800,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2513/cbb048cb3953c4316cb64d7cd30310707206f4f46e94a8d6.png"
+            }
+        ]
     },
     "mortal kombat 1 definitive edition": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "formula 1 25 pack 2026": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "deleted": false
     },
     "blasphemous blasphemous 2 bundle": {
         "availability": "sin_stock",
@@ -12533,8 +14410,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "demon s souls digital deluxe edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 44800,
+        "price_secondary": 26000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "lego batman 3 mas alla de gotham edicion deluxe": {
         "availability": "sin_stock",
@@ -12549,8 +14431,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "little nightmares iii": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 21000,
+        "price_secondary": 12200,
+        "price_primary_ps4": 21000,
+        "price_secondary_ps4": 12200,
+        "deleted": false
     },
     "marvel vs capcom infinite deluxe edition": {
         "availability": "sin_stock",
@@ -12565,16 +14452,31 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "resonance a plague tale legacy": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 44800,
+        "price_secondary": 26000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "rise of the tomb raider 20 aniversario": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 5300,
+        "price_secondary": 3100,
+        "price_primary_ps4": 5300,
+        "price_secondary_ps4": 3100,
+        "deleted": false
     },
     "shadow of the tomb raider definitive edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 6200,
+        "price_secondary": 3600,
+        "price_primary_ps4": 6200,
+        "price_secondary_ps4": 3600,
+        "deleted": false
     },
     "ultimate marvel vs capcom 3": {
         "availability": "sin_stock",
@@ -12617,16 +14519,31 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "a plague tale innocence": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": 9800,
+        "price_secondary_ps4": 5700,
+        "deleted": false
     },
     "a plague tale requiem": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 19200,
+        "price_secondary": 11100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "days gone remastered": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 21000,
+        "price_secondary": 12200,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false
     },
     "diablo ii iii diablo prime evil collection": {
         "availability": "sin_stock",
@@ -12649,12 +14566,22 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "nier automata game of the yorha edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 17400,
+        "price_secondary": 10100,
+        "price_primary_ps4": 17400,
+        "price_secondary_ps4": 10100,
+        "deleted": false
     },
     "one piece pirate warriors 4 legendary edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 19200,
+        "price_secondary": 11100,
+        "price_primary_ps4": 19200,
+        "price_secondary_ps4": 11100,
+        "deleted": false
     },
     "payday 2 crimewave edition": {
         "availability": "sin_stock",
@@ -12665,29 +14592,53 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "doom eternal deluxe edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 11400,
+        "price_secondary": 6600,
+        "price_primary_ps4": 11400,
+        "price_secondary_ps4": 6600,
+        "deleted": false
     },
     "marvel s spider man miles morales ultimate edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar",
-        "deleted": false
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "price_primary": 12400,
+        "price_secondary": 7200,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null
     },
     "horizon zero dawn remastered": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "hitman world of assassination": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 28700,
+        "price_secondary": 16600,
+        "price_primary_ps4": 28700,
+        "price_secondary_ps4": 16600,
+        "deleted": false
     },
     "metal gear solid v the definitive experience": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": 13900,
+        "price_secondary_ps4": 8100,
+        "deleted": false
     },
     "metal gear solid master collection vol 1": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": 13900,
+        "price_secondary_ps4": 8100,
+        "deleted": false
     },
     "tom clancy s ghost recon wildlands": {
         "availability": "sin_stock",
@@ -12702,8 +14653,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "control ultimate edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 6200,
+        "price_secondary": 3600,
+        "price_primary_ps4": 6200,
+        "price_secondary_ps4": 3600,
+        "deleted": false
     },
     "just cause 3 xxl edition": {
         "availability": "sin_stock",
@@ -12722,8 +14678,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "bully canis canem edit": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 10600,
+        "price_secondary": 6100,
+        "price_primary_ps4": 10600,
+        "price_secondary_ps4": 6100,
+        "deleted": false
     },
     "the warriors": {
         "availability": "sin_stock",
@@ -12742,8 +14703,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "far cry 4 gold edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "deleted": false
     },
     "dark souls remastered": {
         "availability": "sin_stock",
@@ -12758,8 +14724,13 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "diablo iv standard edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "deleted": false
     },
     "the elder scrolls v skyrim special edition": {
         "availability": "sin_stock",
@@ -12782,20 +14753,73 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "naruto x boruto ultimate ninja storm connections deluxe edition": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg",
+                "id": "446__standard"
+            },
+            {
+                "id": "446__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 26500,
+                "priceSecondary": 15400,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg"
+            }
+        ]
     },
     "naruto shippuden ultimate ninja storm legacy": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 29900,
+        "price_secondary": 17300,
+        "price_primary_ps4": 29900,
+        "price_secondary_ps4": 17300,
+        "deleted": false
     },
     "captain tsubasa 2 world fighters": {
         "availability": "sin_stock",
         "out_of_stock_visibility": "ocultar"
     },
     "silent hill f": {
-        "availability": "sin_stock",
-        "out_of_stock_visibility": "ocultar"
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 12500,
+        "price_secondary": 7200,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 12500,
+                "priceSecondary": 7200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/e81b1e0b80b2001d8a5070c5c465cbc7246e02d1da39fe76.png",
+                "id": "455__standard"
+            },
+            {
+                "id": "455__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 25800,
+                "priceSecondary": 15000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0614/a01c437341a76a26b82895aa2028f53bafe73a787383ca63.png"
+            }
+        ]
     },
     "phasmophobia": {
         "availability": "sin_stock",
@@ -12824,7 +14848,11 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
     "crash team racing nitro fueled spyro game bundle": {
         "availability": "disponible",
         "out_of_stock_visibility": "mostrar",
-        "deleted": false
+        "deleted": false,
+        "price_primary": 7700,
+        "price_secondary": 4500,
+        "price_primary_ps4": 7700,
+        "price_secondary_ps4": 4500
     },
     "ea sports fc 25": {
         "price_primary": 14500,
@@ -12844,8 +14872,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "out_of_stock_visibility": "ocultar"
     },
     "dragon ball fighterz": {
-        "price_primary": 16536,
-        "price_secondary": 11900,
+        "price_primary": 8000,
+        "price_secondary": 4600,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12855,8 +14883,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "FighterZ Edition",
-                "pricePrimary": 16536,
-                "priceSecondary": 11900,
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/header.jpg",
                 "id": "479__standard"
             },
@@ -12868,11 +14896,12 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1611/ac1ad581df4da9bb4610aa8e468162cfa483d715a233ed83.png",
                 "id": "479__legendary"
             }
-        ]
+        ],
+        "deleted": false
     },
     "devil may cry 5": {
-        "price_primary": 8900,
-        "price_secondary": 6400,
+        "price_primary": 11870,
+        "price_secondary": 7100,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12890,8 +14919,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "vergil",
                 "name": "DMC 5 + Vergil",
-                "pricePrimary": 8900,
-                "priceSecondary": 6400,
+                "pricePrimary": 9300,
+                "priceSecondary": 5400,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3011/rYaiuh9eo4KaCjUjwQsA2xMP.png",
                 "id": "246__vergil"
             },
@@ -12911,15 +14940,16 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1710/UUnpHLJqLAIJX5HioswiPuAm.png",
                 "id": "246__special_ps5"
             }
-        ]
+        ],
+        "deleted": false
     },
     "ride 5": {
         "price_primary": 11000,
         "price_secondary": 7900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar",
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar",
         "has_editions": true,
         "editions_list": [
             {
@@ -12945,20 +14975,20 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_secondary": 16300,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "persona 5 royal": {
         "price_primary": 18300,
         "price_secondary": 13200,
         "price_primary_ps4": 18300,
         "price_secondary_ps4": 13200,
-        "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "availability": "sin_stock",
+        "out_of_stock_visibility": "ocultar"
     },
     "assassin s creed origins": {
-        "price_primary": 4770,
-        "price_secondary": 3400,
+        "price_primary": 10600,
+        "price_secondary": 6100,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12967,9 +14997,9 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "editions_list": [
             {
                 "key": "standard",
-                "name": "Gold Edition",
-                "pricePrimary": 4770,
-                "priceSecondary": 3400,
+                "name": "Standard Edition",
+                "pricePrimary": 10600,
+                "priceSecondary": 6100,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg",
                 "id": "471__standard"
             },
@@ -12980,12 +15010,21 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "priceSecondary": 8600,
                 "image": "https://image.api.playstation.com/cdn/JP0001/CUSA05640_00/cA59ncBqS6twiLeNgBLxMJ8Kc0elKZhR.png",
                 "id": "471__deluxe"
+            },
+            {
+                "id": "471__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 4700,
+                "priceSecondary": 2700,
+                "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg"
             }
-        ]
+        ],
+        "deleted": false
     },
     "far cry new dawn": {
-        "price_primary": 11872,
-        "price_secondary": 8500,
+        "price_primary": 5000,
+        "price_secondary": 2900,
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
@@ -12995,8 +15034,8 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
             {
                 "key": "standard",
                 "name": "Deluxe Edition",
-                "pricePrimary": 11872,
-                "priceSecondary": 8500,
+                "pricePrimary": 5000,
+                "priceSecondary": 2900,
                 "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939960/header.jpg",
                 "id": "483__standard"
             },
@@ -13016,26 +15055,27 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
                 "image": "https://image.api.playstation.com/cdn/UP0001/CUSA13917_00/bIbEMffR43bVPOG9o4S3DEwtsxAsccEv.png",
                 "id": "483__ultimate"
             }
-        ]
+        ],
+        "deleted": false
     },
     "avatar frontiers of pandora": {
-        "price_primary": 17066,
-        "price_secondary": 12300,
+        "price_primary": 16500,
+        "price_secondary": 9600,
         "has_editions": true,
         "editions_list": [
             {
                 "key": "standard",
                 "name": "Standard Edition",
-                "pricePrimary": 17066,
-                "priceSecondary": 12300,
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png",
                 "id": "163__standard"
             },
             {
                 "key": "complete",
                 "name": "Complete Edition",
-                "pricePrimary": 29892,
-                "priceSecondary": 21500,
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
                 "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/3009/e551516408647e86f667c4326b12d31b3f4c6cd8419ba86a.png",
                 "id": "163__complete"
             },
@@ -13051,7 +15091,624 @@ const BF2_PRICE_AND_EDITION_OVERRIDES = {
         "price_primary_ps4": null,
         "price_secondary_ps4": null,
         "availability": "disponible",
-        "out_of_stock_visibility": "mostrar"
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "black myth wukong": {
+        "price_primary": 42200,
+        "price_secondary": 24500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "564__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 42200,
+                "priceSecondary": 24500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png"
+            },
+            {
+                "id": "564__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 48400,
+                "priceSecondary": 28100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2122/ac63f546eed35848f4a155a9fa9ee64f0bcd7b2a175dbd78.png"
+            }
+        ]
+    },
+    "baldur s gate 3": {
+        "price_primary": 45400,
+        "price_secondary": 26300,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "ghost of yotei complete edition": {
+        "price_primary": 49000,
+        "price_secondary": 28400,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "elden ring nightreign": {
+        "price_primary": 28700,
+        "price_secondary": 16600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "567__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 28700,
+                "priceSecondary": 16600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2901/9ff4b9fde2b7dce20fa282961454b7a81695d598eb5c7404.png"
+            },
+            {
+                "id": "567__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 41600,
+                "priceSecondary": 24100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2921/8e28bd3de2aa24394a07a9f7e0b61a86fd33e37e6461528f.png"
+            }
+        ]
+    },
+    "call of duty black ops 6": {
+        "price_primary": 28700,
+        "price_secondary": 16600,
+        "price_primary_ps4": 28700,
+        "price_secondary_ps4": 16600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "call of duty black ops 7": {
+        "price_primary": 35400,
+        "price_secondary": 20500,
+        "price_primary_ps4": 35400,
+        "price_secondary_ps4": 20500,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "metal gear solid snake eater": {
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "minecraft": {
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": 16500,
+        "price_secondary_ps4": 9600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "hollow knight silksong": {
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": 16500,
+        "price_secondary_ps4": 9600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "starfield": {
+        "price_primary": 25900,
+        "price_secondary": 15000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "armored core vi fires of rubicon": {
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "574__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/f9336cf87ddc9d5996606fd2e7f5e4e6a6bbc5131845d665.png"
+            },
+            {
+                "id": "574__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 35400,
+                "priceSecondary": 20500,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/028dc00001bdd99d6ca4357abf66a476a121e86bf7d80d88.png"
+            }
+        ]
+    },
+    "ark survival ascended": {
+        "price_primary": 13200,
+        "price_secondary": 7700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "silent hill townfall": {
+        "price_primary": 35400,
+        "price_secondary": 20500,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "mortal kombat elder god bundle": {
+        "price_primary": 25100,
+        "price_secondary": 14600,
+        "price_primary_ps4": 25100,
+        "price_secondary_ps4": 14600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "mafia definitive edition": {
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": 8000,
+        "price_secondary_ps4": 4600,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "sonic x shadow generations": {
+        "price_primary": 14300,
+        "price_secondary": 8300,
+        "price_primary_ps4": 14300,
+        "price_secondary_ps4": 8300,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "sonic superstars": {
+        "price_primary": 19200,
+        "price_secondary": 11100,
+        "price_primary_ps4": 19200,
+        "price_secondary_ps4": 11100,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "sniper elite 5": {
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "581__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2116/59jHCjMBRhuRhPUKUUy2gkNd.png"
+            },
+            {
+                "id": "581__complete",
+                "key": "complete",
+                "name": "Complete Edition",
+                "pricePrimary": 28200,
+                "priceSecondary": 16400,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/956739611c65cb2e57aa6a87b0cea02b9293f5018a2f67f8.png"
+            }
+        ]
+    },
+    "subnautica": {
+        "price_primary": 9300,
+        "price_secondary": 5400,
+        "price_primary_ps4": 9300,
+        "price_secondary_ps4": 5400,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "injustice 2": {
+        "price_primary": 7000,
+        "price_secondary": 4100,
+        "price_primary_ps4": 7000,
+        "price_secondary_ps4": 4100,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "like a dragon infinite wealth": {
+        "price_primary": 15600,
+        "price_secondary": 9000,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "558__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 15600,
+                "priceSecondary": 9000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2906/6f49857e453aaebe72a7b32f07d2ae999be69fac5bbda1ea.png"
+            },
+            {
+                "id": "558__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 22200,
+                "priceSecondary": 16000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0521/b6a1c3a05915412cc9f41d8c46aebdcd496e70a2b8a4f928.png"
+            }
+        ]
+    },
+    "like a dragon pirate yakuza in hawaii": {
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "id": "559__standard",
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png"
+            },
+            {
+                "id": "559__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 18900,
+                "priceSecondary": 13600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2002/1bd8838ee5dbd6e83af7427dd3dea692b4ca5561d9469b79.png"
+            }
+        ]
+    },
+    "assassin s creed odyssey": {
+        "price_primary": 13900,
+        "price_secondary": 8100,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/cdn/UP0001/CUSA09311_00/2XEenNH5pD4Ro375xwOG8tBwC9xMfEAE.png",
+                "id": "426__standard"
+            },
+            {
+                "id": "426__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 7600,
+                "priceSecondary": 4400,
+                "image": "https://image.api.playstation.com/cdn/EP0001/CUSA12041_00/GVmA6CvvOJfjkQsXB7bbhnMQsfNfJfgp.png"
+            }
+        ]
+    },
+    "back 4 blood": {
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "back-4-blood-ultimate.jpg",
+                "id": "78__standard"
+            },
+            {
+                "id": "78__ultimate",
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 6100,
+                "priceSecondary": 3500,
+                "image": "back-4-blood-ultimate.jpg"
+            }
+        ]
+    },
+    "borderlands 3": {
+        "price_primary": 4500,
+        "price_secondary": 2600,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 4500,
+                "priceSecondary": 2600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
+                "id": "108__standard"
+            },
+            {
+                "key": "super_deluxe",
+                "name": "Super Deluxe Edition",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2322/4hbCDBET2tJsBEszKxO8o33c.png",
+                "id": "108__super_deluxe"
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "dying light the beast": {
+        "price_primary": 30500,
+        "price_secondary": 17700,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/5e2a5dac13684c40c91545ab3a6fee50711e4e9eab9ed39e.png",
+                "id": "256__standard"
+            },
+            {
+                "id": "256__definitive",
+                "key": "definitive",
+                "name": "Definitive Edition",
+                "pricePrimary": 44800,
+                "priceSecondary": 26000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1710/756ea11bae4aa2e1af95b779079a58e1d56b6d3fd106789d.png"
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "final fantasy vii remake": {
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307-dNapclgq_VqNtQ98Xp_LxovvAdjd5AknZhd_-k2Cckq9FPtKDXAHk-ODCfvDKChH6hkEO0VLtj7Vk4E-Z8G707oe0N.png",
+                "id": "512__standard"
+            },
+            {
+                "id": "512__deluxe",
+                "key": "deluxe",
+                "name": "Digital Deluxe Edition",
+                "pricePrimary": 11600,
+                "priceSecondary": 6700,
+                "image": "https://image.api.playstation.com/vulcan/img/cfn/11307T0vPiiGfDpR_Ni5Un5FbQVxwIajUBC9pqjcdLh9pMc8bG6HiVSuqpR8SdJ-_6AiJMKhnX2j6QenTHzFrxWKIJ0X4Sdx.png"
+            },
+            {
+                "id": "512__intergrade",
+                "key": "intergrade",
+                "name": "INTERGRADE (PS5)",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/0GxrqnoNV8rIHsGCE1hjAKSF.png"
+            },
+            {
+                "id": "512__intergrade_deluxe",
+                "key": "intergrade_deluxe",
+                "name": "INTERGRADE Deluxe (PS5)",
+                "pricePrimary": 13900,
+                "priceSecondary": 8100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1804/Cr3MBavGa1JoZnnfzZ8Urzej.png"
+            }
+        ]
+    },
+    "forza horizon 5": {
+        "price_primary": 25100,
+        "price_secondary": 14600,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 25100,
+                "priceSecondary": 14600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
+                "id": "51__standard"
+            },
+            {
+                "key": "premium",
+                "name": "Premium Edition",
+                "pricePrimary": 39900,
+                "priceSecondary": 23100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0323/d808653f2c2453e79433628e31f673ef3976c6771d39228a.png",
+                "id": "51__premium"
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "lego star wars the skywalker saga": {
+        "price_primary": 8000,
+        "price_secondary": 4600,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 8000,
+                "priceSecondary": 4600,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
+                "id": "300__standard"
+            },
+            {
+                "key": "galactic",
+                "name": "Galactic Edition",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/nsr5lNmBzoKtqx8SkzagdRKF.png",
+                "id": "300__galactic"
+            }
+        ],
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
+    },
+    "naruto x boruto ultimate ninja storm connections": {
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "price_primary": 16500,
+        "price_secondary": 9600,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 16500,
+                "priceSecondary": 9600,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg",
+                "id": "446__standard"
+            },
+            {
+                "id": "446__deluxe",
+                "key": "deluxe",
+                "name": "Deluxe Edition",
+                "pricePrimary": 26500,
+                "priceSecondary": 15400,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1020790/header.jpg"
+            }
+        ]
+    },
+    "robocop rogue city": {
+        "price_primary": 9800,
+        "price_secondary": 5700,
+        "price_primary_ps4": null,
+        "price_secondary_ps4": null,
+        "availability": "disponible",
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false,
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 9800,
+                "priceSecondary": 5700,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/YQbnDNnMNAkVx5CFdOvNyaXH.png",
+                "id": "149__standard"
+            },
+            {
+                "id": "149__collection",
+                "key": "collection",
+                "name": "Collection",
+                "pricePrimary": 21000,
+                "priceSecondary": 12200,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2014/464a4d7b4ec33c958e8c6649331687c94b21c1315544a60f.png"
+            }
+        ]
+    },
+    "atomic heart": {
+        "price_primary": 19398,
+        "price_secondary": 14000,
+        "availability": "disponible",
+        "has_editions": true,
+        "editions_list": [
+            {
+                "key": "standard",
+                "name": "Standard Edition",
+                "pricePrimary": 19398,
+                "priceSecondary": 14000,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2815/SSru3b0CYWviMXfW6bYgaWlX.png",
+                "id": "99__standard"
+            },
+            {
+                "key": "ultimate",
+                "name": "Ultimate Edition",
+                "pricePrimary": 34874,
+                "priceSecondary": 25100,
+                "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0713/3c4732ba6bad2bc03e092fa09fa450ae405039fe8bf88ab5.png",
+                "id": "99__ultimate"
+            },
+            {
+                "id": "99__gold",
+                "key": "gold",
+                "name": "Gold Edition",
+                "pricePrimary": 30500,
+                "priceSecondary": 17700,
+                "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg"
+            }
+        ],
+        "price_primary_ps4": 30500,
+        "price_secondary_ps4": 17700,
+        "out_of_stock_visibility": "mostrar",
+        "deleted": false
     }
 };
 
@@ -13074,22 +15731,6 @@ const FEATURED_NEW_CAROUSEL_OFFERS = [
             "PS5"
         ],
         "offerUid": "463__standard"
-    },
-    {
-        "id": 541,
-        "title": "Cuphead & The Delicious Last Course",
-        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/YtVQxeryHysv6WmGGAaIZnx5.png",
-        "price": 19100,
-        "newPrice": 19100,
-        "oldPrice": 25000,
-        "discount": "-24%",
-        "tag": "OFERTA DESTACADA",
-        "platform": "PS4 / PS5",
-        "platforms": [
-            "PS4",
-            "PS5"
-        ],
-        "offerUid": "541__standard"
     }
 ];
 
@@ -13099,7 +15740,7 @@ if (typeof window !== 'undefined') {
     window.MASTER_TITLE_OVERRIDES = MASTER_TITLE_OVERRIDES;
     window.BF2_PRICE_AND_EDITION_OVERRIDES = BF2_PRICE_AND_EDITION_OVERRIDES;
     window.FEATURED_NEW_CAROUSEL_OFFERS = FEATURED_NEW_CAROUSEL_OFFERS;
-    window.RESTORED_CATALOG_TITLES = ['ea sports fc 25', 'gran turismo 7', 'ea sports fc 26', 'call of duty wwii', 'persona 5 royal', 'ride 5'];
+    window.RESTORED_CATALOG_TITLES = ["black myth wukong","baldur s gate 3","ghost of yotei complete edition","elden ring nightreign","call of duty black ops 6","call of duty black ops 7","metal gear solid snake eater","minecraft","hollow knight silksong","starfield","armored core vi fires of rubicon","ark survival ascended","silent hill townfall","mortal kombat elder god bundle","mafia definitive edition","sonic x shadow generations","sonic superstars","sniper elite 5","subnautica","injustice 2","ea sports fc 27","red dead redemption 2","mortal kombat 1","a way out","crash team racing nitro fueled spyro game bundle","need for speed heat","gran turismo 7","grand theft auto v","marvel s spider man miles morales ultimate edition","assassin s creed valhalla","assassin s creed mirage","assassin s creed origins","avatar frontiers of pandora","dragon ball fighterz","demon slayer kimetsu no yaiba the hinokami chronicles","demon slayer kimetsu no yaiba the hinokami chronicles 2","devil may cry 5","dragon s dogma 2","dead rising deluxe remaster","dirt rally 2 0","far cry new dawn","final fantasy vii rebirth","immortals fenyx rising","like a dragon infinite wealth","like a dragon infinite wealth ultimate edition","like a dragon pirate yakuza in hawaii","like a dragon pirate yakuza in hawaii deluxe edition","lords of the fallen","monster hunter rise sunbreak","monster hunter stories 3 twisted reflection","monster hunter wilds","monster hunter world iceborne master edition","need for speed payback","need for speed rivals complete edition","onimusha way of the sword","pragmata","prince of persia the lost crown","plants vs zombies battle for neighborville","resident evil 2","resident evil 3","resident evil 4 remake","resident evil 7 biohazard","resident evil 7 gold edition village gold edition","resident evil remake trilogy","resident evil requiem","resident evil village","sackboy a big adventure","sonic racing crossworlds","star wars outlaws","street fighter 6","a plague tale innocence","a plague tale requiem","assassin s creed black flag resynced","assassin s creed iii remastered","assassin s creed shadows","assassin s creed triple pack black flag unity syndicate","assassin s creed odyssey","assassin s creed odyssey gold edition","assassin s creed syndicate","atomic heart gold edition","back 4 blood","back 4 blood edicion ultimate","batman arkham collection","battlefield 1","battlefield 4 premium edition","battlefield v definitive edition","battlefield 2042","battlefield 6","borderlands 3","borderlands 3 ultimate edition","borderlands 4","bully canis canem edit","call of duty black ops 3 con zombis","call of duty modern warfare 4","control resonant","control ultimate edition","crash bandicoot bundle n sane trilogy ctr nitro fueled","cyberpunk 2077","days gone remastered","dead by daylight","dead space digital deluxe edition","demon s souls digital deluxe edition","diablo iv standard edition","doom eternal deluxe edition","doom the dark ages","dragon ball sparking zero","dying light essentials edition","dying light 2 stay human digital extras edition","dying light the beast","dying light the beast deluxe edition","ea star wars triple bundle","elden ring shadow of the erdtree edition","formula 1 25 pack 2026","fallout 4","far cry 4 gold edition","far cry 5","far cry primal","final fantasy vii remake","final fantasy vii remake digital deluxe edition","final fantasy xvi complete edition","forza horizon 5","forza horizon 5 edicion deluxe","god of war edicion digital deluxe","god of war ragnarok","god of war sons of sparta","grand theft auto the trilogy definitive edition","hitman world of assassination","hogwarts legacy","horizon forbidden west","indiana jones and the great circle premium edition","it takes two","kingdom come deliverance royal edition","kingdom come deliverance ii royal edition","kingdom hearts all in one package","l a noire","lego batman el legado del caballero de la noche","lego harry potter collection","lego marvel collection","lego star wars the skywalker saga","lego star wars the skywalker saga deluxe edition","lies of p overture bundle","little nightmares ii","little nightmares iii","marvel s guardians of the galaxy","marvel s spider man game of the year edition","mass effect legendary edition","metal gear solid v the definitive experience","metal gear solid master collection vol 1","metro exodus gold edition","motogp 26","naruto shippuden ultimate ninja storm legacy","naruto x boruto ultimate ninja storm connections","naruto x boruto ultimate ninja storm connections deluxe edition","nba 2k27","need for speed hot pursuit remastered","need for speed unbound","nier automata game of the yorha edition","ninja gaiden 2 black","ninja gaiden 4","nioh 3","one piece pirate warriors 4 legendary edition","persona 3 reload","plants vs zombies garden warfare 2","red dead redemption","resident evil 6","resonance a plague tale legacy","rise of the tomb raider 20 aniversario","robocop rogue city","robocop rogue city alex murphy edition","sekiro shadows die twice game of the year edition","shadow of the tomb raider definitive edition","silent hill 2","silent hill f","sonic frontiers","split fiction","star wars battlefront 2","star wars jedi fallen order deluxe edition","star wars jedi survivor deluxe edition","stellar blade edicion completa","grand theft auto vi","the last of us parte 2","mortal kombat 11 ultimate","call of duty modern warfare","uncharted coleccion legado de ladrones","ghost of tsushima director s cut","hello neighbor 2","detroit become human","uncharted the nathan drake collection","ea sports fc 26","ea sports fc 25","call of duty wwii"];
 }
 
 // Configuración general de la tienda

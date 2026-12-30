@@ -13,18 +13,36 @@
 
     const CHRISTMAS_EVENT_CONFIG = {
         enabled: true,
-        // Fecha automática de fin del evento navideño (7 de enero de 2027)
+        // Fecha automática de fin por defecto si no hay ajuste guardado en /admin
         endDate: '2027-01-07T23:59:59-03:00',
-        // Duración de la animación de bienvenida con Papá Noel (ms)
+        // Duración de la animación de bienvenida (ms)
         introDurationMs: 4200,
         // Intervalo entre vuelos de Papá Noel por toda la pantalla (ms)
         flybyIntervalMs: 18000
     };
     window.CHRISTMAS_EVENT_CONFIG = CHRISTMAS_EVENT_CONFIG;
 
-    if (!CHRISTMAS_EVENT_CONFIG.enabled) return;
-    const endTime = new Date(CHRISTMAS_EVENT_CONFIG.endDate).getTime();
-    if (!Number.isNaN(endTime) && Date.now() > endTime) return;
+    function getConfiguredEventTheme() {
+        if (window.ZD_SITE_SETTINGS && typeof window.ZD_SITE_SETTINGS.eventTheme === 'string') {
+            return window.ZD_SITE_SETTINGS.eventTheme;
+        }
+        try {
+            const raw = localStorage.getItem('zd_site_settings');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed.eventTheme === 'string') return parsed.eventTheme;
+            }
+        } catch (_) {}
+        if (!CHRISTMAS_EVENT_CONFIG.enabled) return 'none';
+        const endTime = new Date(CHRISTMAS_EVENT_CONFIG.endDate).getTime();
+        if (!Number.isNaN(endTime) && Date.now() > endTime) return 'none';
+        return 'christmas';
+    }
+
+    let activeEventTheme = getConfiguredEventTheme();
+    let flybyTimerId = null;
+    let ambientAnimFrameId = null;
+    let ambientBootedForTheme = null;
 
     const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let effectsPaused = false;
@@ -207,9 +225,31 @@
         }
     }
 
-    // 1. Aplicar tema navideño y montar decoraciones en header, hero y footer
+    function teardownAllSeasonalElements() {
+        document.body.classList.remove('xmas-theme-active', 'ny-theme-active', 'xmas-effects-paused');
+        if (flybyTimerId) { clearInterval(flybyTimerId); flybyTimerId = null; }
+        if (ambientAnimFrameId) { cancelAnimationFrame(ambientAnimFrameId); ambientAnimFrameId = null; }
+        [
+            '#christmasSnowCanvas',
+            '.xmas-garland',
+            '.xmas-santa-hat',
+            '.xmas-corner-ornament',
+            '.xmas-hero-ribbon',
+            '.xmas-footer-scene',
+            '.xmas-ambient-sleigh-layer',
+            '#xmasToggleBtn',
+            '#xmasIntroOverlay'
+        ].forEach(sel => {
+            document.querySelectorAll(sel).forEach(el => el.remove());
+        });
+        ambientBootedForTheme = null;
+    }
+
+    // 1. Aplicar tema navideño o de Año Nuevo y montar decoraciones
     function mountChristmasDecorations() {
-        document.body.classList.toggle('xmas-theme-active', !effectsPaused);
+        const isNY = activeEventTheme === 'newyear';
+        document.body.classList.toggle('xmas-theme-active', !isNY && !effectsPaused);
+        document.body.classList.toggle('ny-theme-active', isNY && !effectsPaused);
 
         // Guirnalda de luces debajo del header
         const header = document.getElementById('header');
@@ -218,7 +258,7 @@
             garland.className = 'xmas-garland';
             garland.setAttribute('aria-hidden', 'true');
             const bulbCount = window.innerWidth <= 768 ? 16 : 36;
-            const colors = ['gold', 'red', 'green', 'ice'];
+            const colors = isNY ? ['gold', 'purple', 'ice', 'gold'] : ['gold', 'red', 'green', 'ice'];
             let html = '';
             for (let i = 0; i < bulbCount; i++) {
                 const c = colors[i % colors.length];
@@ -229,17 +269,17 @@
             header.appendChild(garland);
         }
 
-        // Gorrito de Papá Noel en el logo ZD
+        // Gorrito de Papá Noel solo en modo Navidad
         const logo = document.getElementById('mainLogo');
-        if (logo && !logo.querySelector('.xmas-santa-hat')) {
+        if (!isNY && logo && !logo.querySelector('.xmas-santa-hat')) {
             const hat = document.createElement('span');
             hat.className = 'xmas-santa-hat';
             hat.innerHTML = SANTA_HAT_SVG;
             logo.appendChild(hat);
         }
 
-        // Ramitas con esferas en las dos esquinas superiores
-        if (!document.querySelector('.xmas-corner-ornament--left')) {
+        // Ramitas con esferas solo en modo Navidad
+        if (!isNY && !document.querySelector('.xmas-corner-ornament--left')) {
             const leftOrn = document.createElement('div');
             leftOrn.className = 'xmas-corner-ornament xmas-corner-ornament--left';
             leftOrn.setAttribute('aria-hidden', 'true');
@@ -253,18 +293,20 @@
             document.body.appendChild(rightOrn);
         }
 
-        // Cinta festiva navideña en el Hero
+        // Cinta festiva en el Hero
         const heroContent = document.querySelector('.hero-content');
         if (heroContent && !heroContent.querySelector('.xmas-hero-ribbon')) {
             const ribbon = document.createElement('div');
             ribbon.className = 'xmas-hero-ribbon';
-            ribbon.innerHTML = '<span>🎄</span><span>¡Felices Fiestas! Especial Navidad Zona Digitalarg</span><span>🎁</span>';
+            ribbon.innerHTML = isNY
+                ? '<span>🎆</span><span>¡Feliz Año Nuevo 2027! Especial Fiestas Zona Digitalarg</span><span>🥂</span>'
+                : '<span>🎄</span><span>¡Felices Fiestas! Especial Navidad Zona Digitalarg</span><span>🎁</span>';
             heroContent.insertBefore(ribbon, heroContent.firstChild);
         }
 
-        // Escena festiva de árboles y regalos en el footer
+        // Escena festiva de árboles solo en Navidad
         const footer = document.querySelector('.site-footer');
-        if (footer && !footer.querySelector('.xmas-footer-scene')) {
+        if (!isNY && footer && !footer.querySelector('.xmas-footer-scene')) {
             const scene = document.createElement('div');
             scene.className = 'xmas-footer-scene';
             scene.setAttribute('aria-hidden', 'true');
@@ -310,31 +352,67 @@
         resize();
         window.addEventListener('resize', resize);
 
+        let nyBurstTick = 0;
+        function spawnNewYearBurst() {
+            const bx = w * (0.15 + Math.random() * 0.7);
+            const by = h * (0.15 + Math.random() * 0.45);
+            const palette = ['253, 224, 71', '192, 132, 252', '56, 189, 248', '255, 255, 255', '251, 146, 60'];
+            const col = palette[Math.floor(Math.random() * palette.length)];
+            for (let k = 0; k < 22; k++) {
+                const ang = (Math.PI * 2 * k) / 22 + (Math.random() * 0.15);
+                const spd = 1.2 + Math.random() * 2.4;
+                ambientSparkles.push({
+                    x: bx,
+                    y: by,
+                    vx: Math.cos(ang) * spd,
+                    vy: Math.sin(ang) * spd,
+                    size: Math.random() * 2.5 + 1.2,
+                    life: 1,
+                    decay: 0.016 + Math.random() * 0.014,
+                    color: col
+                });
+            }
+        }
+
         function tick() {
+            if (activeEventTheme === 'none') return;
+            const isNY = activeEventTheme === 'newyear';
             if (!effectsPaused && document.visibilityState !== 'hidden') {
                 ctx.clearRect(0, 0, w, h);
-                // Copos de nieve
+                // Copos de nieve (Navidad) o destellos dorados ascendentes (Año Nuevo)
                 for (let i = 0; i < flakes.length; i++) {
                     const f = flakes[i];
                     f.swayPhase += f.swaySpeed;
-                    f.y += f.vy;
-                    f.x += f.vx + Math.sin(f.swayPhase) * 0.38;
-
-                    if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
+                    if (isNY) {
+                        f.y -= f.vy * 0.75;
+                        f.x += Math.sin(f.swayPhase) * 0.42;
+                        if (f.y < -8) { f.y = h + 8; f.x = Math.random() * w; }
+                    } else {
+                        f.y += f.vy;
+                        f.x += f.vx + Math.sin(f.swayPhase) * 0.38;
+                        if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
+                    }
                     if (f.x > w + 10) f.x = -10;
                     if (f.x < -10) f.x = w + 10;
 
                     ctx.beginPath();
                     ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-                    ctx.fillStyle = `rgba(${f.tint}, ${f.alpha})`;
+                    const tint = isNY ? (i % 3 === 0 ? '192, 132, 252' : '253, 224, 71') : f.tint;
+                    ctx.fillStyle = `rgba(${tint}, ${f.alpha})`;
                     ctx.fill();
                 }
 
-                // Chispas doradas de la estela de Papá Noel por toda la pantalla
+                if (isNY) {
+                    nyBurstTick++;
+                    if (nyBurstTick % 140 === 0) spawnNewYearBurst();
+                }
+
+                // Chispas doradas / fuegos artificiales
                 for (let j = ambientSparkles.length - 1; j >= 0; j--) {
                     const sp = ambientSparkles[j];
                     sp.x += sp.vx;
                     sp.y += sp.vy;
+                    if (isNY) sp.vy += 0.025;
                     sp.life -= sp.decay;
                     if (sp.life <= 0) {
                         ambientSparkles.splice(j, 1);
@@ -348,20 +426,41 @@
             } else {
                 ctx.clearRect(0, 0, w, h);
             }
-            requestAnimationFrame(tick);
+            ambientAnimFrameId = requestAnimationFrame(tick);
         }
 
-        requestAnimationFrame(tick);
+        ambientAnimFrameId = requestAnimationFrame(tick);
     }
 
-    // 3. Animación de bienvenida navideña (SIN mención a catálogo + Papá Noel cruzando en diagonal completa)
+    // 3. Animación de bienvenida (Navidad con Papá Noel O Año Nuevo con Fuegos Artificiales)
     function playChristmasIntro() {
         if (effectsPaused || prefersReducedMotion) return;
+        const isNY = activeEventTheme === 'newyear';
 
         const overlay = document.createElement('div');
-        overlay.className = 'xmas-intro-overlay';
+        overlay.className = isNY ? 'xmas-intro-overlay is-newyear' : 'xmas-intro-overlay';
         overlay.id = 'xmasIntroOverlay';
-        overlay.innerHTML = `
+        overlay.innerHTML = isNY ? `
+            <div class="xmas-intro-stars"></div>
+            <canvas id="xmasIntroSparkleCanvas" aria-hidden="true"></canvas>
+            <div class="xmas-intro-card">
+                <div class="xmas-intro-icons">🎆 ✨ 🥂 ✨ 🎇</div>
+                <div class="xmas-intro-pill">
+                    <span>✨</span>
+                    <span>Especial Año Nuevo 2027</span>
+                    <span>✨</span>
+                </div>
+                <h2 class="xmas-intro-title">¡Bienvenido y Feliz Año Nuevo!</h2>
+                <p class="xmas-intro-subtitle">
+                    Gracias por elegir <strong>Zona Digitalarg</strong>.<br>
+                    ¡Te deseamos un 2027 increíble lleno de grandes partidas! 🎆🎮
+                </p>
+                <button type="button" class="xmas-intro-skip" id="xmasIntroSkipBtn">
+                    <span>¡Entrar!</span>
+                    <i class="fa-solid fa-sparkles"></i>
+                </button>
+            </div>
+        ` : `
             <div class="xmas-intro-stars"></div>
             <div class="xmas-intro-moon"></div>
             <div class="xmas-intro-ground" aria-hidden="true">
@@ -458,19 +557,33 @@
             }
 
             if (sCtx && p < 0.96) {
-                const trailX = curX + sleighW * 0.14;
-                const trailY = curY + sleighH * 0.62;
-                for (let k = 0; k < 4; k++) {
-                    sparkles.push({
-                        x: trailX + (Math.random() - 0.5) * 18,
-                        y: trailY + (Math.random() - 0.5) * 16,
-                        vx: -(Math.random() * 1.6 + 0.5),
-                        vy: Math.random() * 1.2 - 0.3,
-                        size: Math.random() * 3.2 + 1.2,
-                        life: 1,
-                        decay: Math.random() * 0.024 + 0.016,
-                        color: Math.random() > 0.35 ? '255, 229, 80' : '255, 255, 255'
-                    });
+                if (isNY) {
+                    if (Math.random() < 0.14) {
+                        const bx = cw * (0.12 + Math.random() * 0.76);
+                        const by = ch * (0.12 + Math.random() * 0.55);
+                        const cols = ['253, 224, 71', '192, 132, 252', '56, 189, 248', '255, 255, 255'];
+                        const c = cols[Math.floor(Math.random() * cols.length)];
+                        for (let k = 0; k < 20; k++) {
+                            const ang = (Math.PI * 2 * k) / 20;
+                            const spd = 1.4 + Math.random() * 2.5;
+                            sparkles.push({ x: bx, y: by, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd, size: Math.random() * 3 + 1.2, life: 1, decay: 0.022, color: c });
+                        }
+                    }
+                } else {
+                    const trailX = curX + sleighW * 0.14;
+                    const trailY = curY + sleighH * 0.62;
+                    for (let k = 0; k < 4; k++) {
+                        sparkles.push({
+                            x: trailX + (Math.random() - 0.5) * 18,
+                            y: trailY + (Math.random() - 0.5) * 16,
+                            vx: -(Math.random() * 1.6 + 0.5),
+                            vy: Math.random() * 1.2 - 0.3,
+                            size: Math.random() * 3.2 + 1.2,
+                            life: 1,
+                            decay: Math.random() * 0.024 + 0.016,
+                            color: Math.random() > 0.35 ? '255, 229, 80' : '255, 255, 255'
+                        });
+                    }
                 }
 
                 sCtx.clearRect(0, 0, cw, ch);
@@ -585,11 +698,11 @@
             requestAnimationFrame(step);
         }
 
-        setInterval(launchFlyby, CHRISTMAS_EVENT_CONFIG.flybyIntervalMs);
+        flybyTimerId = setInterval(launchFlyby, CHRISTMAS_EVENT_CONFIG.flybyIntervalMs);
         window.launchChristmasSantaFlyby = launchFlyby;
     }
 
-    // 5. Botón discreto flotante (esquina inferior izquierda) para pausar/activar Navidad
+    // 5. Botón discreto flotante (esquina inferior izquierda) para pausar/activar evento
     function mountToggleButton() {
         if (document.getElementById('xmasToggleBtn')) return;
         const btn = document.createElement('button');
@@ -598,18 +711,22 @@
         btn.className = 'xmas-toggle-btn';
 
         function syncBtnUI() {
+            const isNY = activeEventTheme === 'newyear';
             document.body.classList.toggle('xmas-effects-paused', effectsPaused);
-            document.body.classList.toggle('xmas-theme-active', !effectsPaused);
-            btn.title = effectsPaused ? 'Activar modo Navidad' : 'Pausar modo Navidad';
+            document.body.classList.toggle('xmas-theme-active', !isNY && !effectsPaused);
+            document.body.classList.toggle('ny-theme-active', isNY && !effectsPaused);
+            btn.title = isNY
+                ? (effectsPaused ? 'Activar modo Año Nuevo' : 'Pausar modo Año Nuevo')
+                : (effectsPaused ? 'Activar modo Navidad' : 'Pausar modo Navidad');
             btn.setAttribute('aria-label', btn.title);
-            btn.textContent = effectsPaused ? '🎄' : '❄️';
+            btn.textContent = isNY ? (effectsPaused ? '🎆' : '✨') : (effectsPaused ? '🎄' : '❄️');
         }
 
         btn.addEventListener('click', () => {
             effectsPaused = !effectsPaused;
             try { localStorage.setItem('zd_xmas_paused', effectsPaused ? '1' : '0'); } catch (_) {}
             syncBtnUI();
-            if (!effectsPaused && typeof window.launchChristmasSantaFlyby === 'function') {
+            if (!effectsPaused && activeEventTheme === 'christmas' && typeof window.launchChristmasSantaFlyby === 'function') {
                 window.launchChristmasSantaFlyby();
             }
         });
@@ -618,17 +735,42 @@
         document.body.appendChild(btn);
     }
 
-    function boot() {
+    function boot(skipIntro = false) {
+        if (activeEventTheme === 'none') {
+            teardownAllSeasonalElements();
+            return;
+        }
+        if (ambientBootedForTheme === activeEventTheme) return;
+        teardownAllSeasonalElements();
+        ambientBootedForTheme = activeEventTheme;
+
         mountChristmasDecorations();
         mountToggleButton();
         startAmbientSnow();
-        setupAmbientSantaFlyby();
-        playChristmasIntro();
+        if (activeEventTheme === 'christmas') {
+            setupAmbientSantaFlyby();
+        }
+        if (!skipIntro) {
+            playChristmasIntro();
+        }
     }
 
+    window.applySeasonalEventSetting = function applySeasonalEventSetting(newTheme) {
+        const normalized = (newTheme === 'none' || newTheme === 'newyear' || newTheme === 'christmas') ? newTheme : 'christmas';
+        if (normalized === activeEventTheme && (normalized === 'none' ? !document.getElementById('christmasSnowCanvas') : ambientBootedForTheme === normalized)) {
+            return;
+        }
+        activeEventTheme = normalized;
+        if (activeEventTheme === 'none') {
+            teardownAllSeasonalElements();
+        } else {
+            boot(true);
+        }
+    };
+
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
+        document.addEventListener('DOMContentLoaded', () => boot(false));
     } else {
-        boot();
+        boot(false);
     }
 })();

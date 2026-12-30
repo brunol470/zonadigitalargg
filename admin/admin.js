@@ -802,6 +802,15 @@ async function loadGames() {
                         } catch(e) {}
                     }
                 } catch(e) {}
+            } else if (g.title === '__site_settings__' || g.category === 'site_settings') {
+                try {
+                    const parsedCfg = JSON.parse(g.description);
+                    if (parsedCfg && typeof parsedCfg === 'object') {
+                        window.ZD_ADMIN_SITE_SETTINGS = { ...(window.ZD_ADMIN_SITE_SETTINGS || {}), ...parsedCfg };
+                        try { localStorage.setItem('zd_site_settings', JSON.stringify(window.ZD_ADMIN_SITE_SETTINGS)); } catch(e) {}
+                        if (typeof renderAdminSiteSettingsForm === 'function') renderAdminSiteSettingsForm();
+                    }
+                } catch(e) {}
             } else if (g.category === 'deleted_game' || g.availability === 'eliminado') {
                 if (!Array.isArray(window.DELETED_GAMES_LIST)) window.DELETED_GAMES_LIST = [];
                 if (g.title && !window.DELETED_GAMES_LIST.some(t => normalizeCatalogKey(t) === normalizeCatalogKey(g.title))) {
@@ -1347,6 +1356,9 @@ function renderGamesTable(games) {
                 </td>
                 <td style="text-align: right;">
                     <div class="action-buttons" style="justify-content: flex-end;">
+                        <button type="button" class="btn-action-icon" onclick="copyAdminGameShareLink(${game.id})" title="Copiar link directo de este juego" style="color: #38BDF8;">
+                            <i class="fa-solid fa-link"></i>
+                        </button>
                         <button type="button" class="btn-action-icon edit" onclick="openGameModal(${game.id})" title="Editar juego">
                             <i class="fa-solid fa-pen-to-square"></i>
                         </button>
@@ -2491,17 +2503,21 @@ function switchAdminSection(tabName) {
     const tabCat = document.getElementById('btnTabCatalog');
     const tabOffers = document.getElementById('btnTabOffers');
     const tabPs = document.getElementById('btnTabPsPlus');
+    const tabTools = document.getElementById('btnTabTools');
     const viewCat = document.getElementById('sectionCatalogView');
     const viewOffers = document.getElementById('sectionOffersView');
     const viewPs = document.getElementById('sectionPsPlusView');
+    const viewTools = document.getElementById('sectionToolsView');
 
     if (tabCat) tabCat.classList.remove('active');
     if (tabOffers) tabOffers.classList.remove('active');
     if (tabPs) tabPs.classList.remove('active');
+    if (tabTools) tabTools.classList.remove('active');
 
     if (viewCat) viewCat.style.display = 'none';
     if (viewOffers) viewOffers.style.display = 'none';
     if (viewPs) viewPs.style.display = 'none';
+    if (viewTools) viewTools.style.display = 'none';
 
     if (tabName === 'offers') {
         if (tabOffers) tabOffers.classList.add('active');
@@ -2512,6 +2528,10 @@ function switchAdminSection(tabName) {
         if (tabPs) tabPs.classList.add('active');
         if (viewPs) viewPs.style.display = 'block';
         renderAdminPsPlus();
+    } else if (tabName === 'tools') {
+        if (tabTools) tabTools.classList.add('active');
+        if (viewTools) viewTools.style.display = 'block';
+        if (typeof renderAdminSiteSettingsForm === 'function') renderAdminSiteSettingsForm();
     } else {
         if (tabCat) tabCat.classList.add('active');
         if (viewCat) viewCat.style.display = 'block';

@@ -69,7 +69,7 @@ function loadLocalAdminState() {
                 window.ADMIN_CUSTOM_PRICES = parsed;
             }
         }
-    } catch (_) {}
+    } catch (_) { }
     try {
         const savedDeleted = localStorage.getItem('zd_deleted_games');
         if (savedDeleted) {
@@ -78,7 +78,7 @@ function loadLocalAdminState() {
                 window.DELETED_GAMES_LIST = parsedDel;
             }
         }
-    } catch (_) {}
+    } catch (_) { }
     try {
         const savedShowcase = localStorage.getItem('zd_offers_showcase');
         if (savedShowcase) {
@@ -87,7 +87,7 @@ function loadLocalAdminState() {
                 OFERTAS_SHOWCASE_DATA = parsedShowcase;
             }
         }
-    } catch (_) {}
+    } catch (_) { }
 }
 loadLocalAdminState();
 
@@ -720,7 +720,7 @@ async function syncCatalogWithSupabase() {
                         });
                         if (typeof renderPsPlusSection === 'function') renderPsPlusSection();
                     }
-                } catch(e) {}
+                } catch (e) { }
             } else if (g.title === '__admin_overrides__' || g.category === 'prices_config') {
                 if (processedAdminOverrides) return;
                 processedAdminOverrides = true;
@@ -729,9 +729,9 @@ async function syncCatalogWithSupabase() {
                     const customPrices = JSON.parse(g.description);
                     if (customPrices && typeof customPrices === 'object') {
                         window.ADMIN_CUSTOM_PRICES = customPrices;
-                        try { localStorage.setItem('zd_admin_prices', g.description); } catch(e) {}
+                        try { localStorage.setItem('zd_admin_prices', g.description); } catch (e) { }
                     }
-                } catch(e) {}
+                } catch (e) { }
             } else if (g.title === '__deleted_games__' || g.category === 'deleted_config') {
                 if (processedDeletedGames) return;
                 processedDeletedGames = true;
@@ -740,9 +740,9 @@ async function syncCatalogWithSupabase() {
                     if (Array.isArray(deleted)) {
                         const mergedDel = Array.from(new Set([...(window.DELETED_GAMES_LIST || []), ...deleted]));
                         window.DELETED_GAMES_LIST = mergedDel;
-                        try { localStorage.setItem('zd_deleted_games', JSON.stringify(mergedDel)); } catch(e) {}
+                        try { localStorage.setItem('zd_deleted_games', JSON.stringify(mergedDel)); } catch (e) { }
                     }
-                } catch(e) {}
+                } catch (e) { }
             } else if (g.title === '__offers_showcase__' || g.category === 'offers_config') {
                 if (processedOffersShowcase) return;
                 processedOffersShowcase = true;
@@ -751,9 +751,21 @@ async function syncCatalogWithSupabase() {
                     const customShowcase = JSON.parse(g.description);
                     if (Array.isArray(customShowcase)) {
                         OFERTAS_SHOWCASE_DATA = customShowcase;
-                        try { localStorage.setItem('zd_offers_showcase', JSON.stringify(customShowcase)); } catch(e) {}
+                        try { localStorage.setItem('zd_offers_showcase', JSON.stringify(customShowcase)); } catch (e) { }
                     }
-                } catch(e) {}
+                } catch (e) { }
+            } else if (g.title === '__site_settings__' || g.category === 'site_settings') {
+                try {
+                    const parsedCfg = JSON.parse(g.description);
+                    if (parsedCfg && typeof parsedCfg === 'object') {
+                        window.ZD_SITE_SETTINGS = { ...(window.ZD_SITE_SETTINGS || {}), ...parsedCfg };
+                        try { localStorage.setItem('zd_site_settings', JSON.stringify(window.ZD_SITE_SETTINGS)); } catch (e) { }
+                        if (typeof startOffersCountdown === 'function') startOffersCountdown();
+                        if (typeof window.applySeasonalEventSetting === 'function') {
+                            window.applySeasonalEventSetting(window.ZD_SITE_SETTINGS.eventTheme);
+                        }
+                    }
+                } catch (e) { }
             } else if (g.category === 'deleted_game' || g.availability === 'eliminado') {
                 if (!Array.isArray(window.DELETED_GAMES_LIST)) window.DELETED_GAMES_LIST = [];
                 if (g.title && !window.DELETED_GAMES_LIST.some(t => normalizeCatalogKey(t) === normalizeCatalogKey(g.title))) {
@@ -840,6 +852,7 @@ async function syncCatalogWithSupabase() {
                 g.title === '__admin_overrides__' || g.category === 'prices_config' ||
                 g.title === '__deleted_games__' || g.category === 'deleted_config' ||
                 g.title === '__offers_showcase__' || g.category === 'offers_config' ||
+                g.title === '__site_settings__' || g.category === 'site_settings' ||
                 g.category === 'deleted_game' || g.availability === 'eliminado'
             ) {
                 return;
@@ -995,6 +1008,8 @@ async function syncCatalogWithSupabase() {
             applyAdminOverridesToLocalGames();
             renderOffers();
             applyFiltersAndRender(false);
+            if (typeof syncCardCartButtons === 'function') syncCardCartButtons();
+            if (typeof tryOpenGameFromUrlParam === 'function') tryOpenGameFromUrlParam();
         }
 
         // Actualizamos PS3_GAMES_DATA de la misma forma
@@ -1030,7 +1045,7 @@ function initSupabaseRealtime() {
                 syncCatalogWithSupabase();
             })
             .subscribe();
-    } catch (_) {}
+    } catch (_) { }
 }
 
 
@@ -1042,7 +1057,7 @@ function initStoreConfigLinks() {
     const generalMsg = encodeURIComponent("Hola, quiero hacer una consulta sobre los juegos digitales 🎮");
     const waGeneralUrl = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${generalMsg}`;
     const igUrl = `https://www.instagram.com/${STORE_CONFIG.instagramUser}/`;
-    
+
     // Botón flotante de WhatsApp
     const floatingWa = document.getElementById('floatingWaBtn');
     if (floatingWa) floatingWa.href = waGeneralUrl;
@@ -1154,10 +1169,15 @@ function applyFiltersAndRender(resetPagination = true) {
         filtered = filtered.filter(game => game.isOffer);
     }
 
+    // Filtros Rápidos (Hasta $10.000, De a 2, Deportes, Estrenos, Favoritos)
+    if (typeof matchesQuickFilter === 'function') {
+        filtered = filtered.filter(matchesQuickFilter);
+    }
+
     // Filtro por Buscador (nombre o género)
     if (currentSearchQuery.trim() !== '') {
         const query = currentSearchQuery.toLowerCase().trim();
-        filtered = filtered.filter(game => 
+        filtered = filtered.filter(game =>
             game.title.toLowerCase().includes(query) ||
             game.genre.toLowerCase().includes(query) ||
             game.category.toLowerCase().includes(query)
@@ -1205,6 +1225,7 @@ function applyFiltersAndRender(resetPagination = true) {
     } else {
         const visibleSlice = filtered.slice(0, currentDisplayedGamesCount);
         gamesGrid.innerHTML = visibleSlice.map(game => createGameCardHtml(game)).join('');
+        if (typeof syncCardCartButtons === 'function') syncCardCartButtons();
 
         if (loadMoreContainer) {
             if (filtered.length > currentDisplayedGamesCount) {
@@ -1268,13 +1289,13 @@ function createGameCardHtml(game) {
     }).join('');
 
     // Badge de Descuento si está en oferta
-    const discountBadgeHtml = game.isOffer && game.discount 
-        ? `<span class="badge-discount">${game.discount} OFF</span>` 
+    const discountBadgeHtml = game.isOffer && game.discount
+        ? `<span class="badge-discount">${game.discount} OFF</span>`
         : '';
 
     // Precio anterior tachado si corresponde
-    const oldPriceHtml = game.isOffer && game.oldPricePrimary 
-        ? `<span class="old-price">${formatPrice(game.oldPricePrimary)}</span>` 
+    const oldPriceHtml = game.isOffer && game.oldPricePrimary
+        ? `<span class="old-price">${formatPrice(game.oldPricePrimary)}</span>`
         : '';
 
     // Estado de disponibilidad efectivo
@@ -1299,12 +1320,12 @@ function createGameCardHtml(game) {
     const editionSelectorCardHtml = hasEditions ? `
         <div class="card-edition-selector" id="cardEdSelector_${game.id}" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px;">
             ${editionsList.map((ed, idx) => {
-                const isAct = ed.key === activeEditionKey;
-                const iconHtml = idx > 0 ? '<i class="fa-solid fa-star" style="font-size: 0.65rem;"></i> ' : '';
-                return `<button type="button" data-ed-key="${escapeHtml(ed.key)}" onclick="selectCardEdition(${game.id}, '${escapeHtml(ed.key)}')" style="flex: 1 1 auto; min-width: 44%; padding: 5px 6px; border-radius: 6px; border: 1.5px solid ${isAct ? 'var(--color-primary)' : 'rgba(255,255,255,0.16)'}; background: ${isAct ? 'rgba(255,229,0,0.14)' : 'rgba(255,255,255,0.04)'}; color: ${isAct ? 'var(--color-primary)' : 'var(--text-muted)'}; font-weight: 800; font-size: 0.72rem; cursor: pointer; transition: all 0.2s; text-transform: uppercase;">
+        const isAct = ed.key === activeEditionKey;
+        const iconHtml = idx > 0 ? '<i class="fa-solid fa-star" style="font-size: 0.65rem;"></i> ' : '';
+        return `<button type="button" data-ed-key="${escapeHtml(ed.key)}" onclick="selectCardEdition(${game.id}, '${escapeHtml(ed.key)}')" style="flex: 1 1 auto; min-width: 44%; padding: 5px 6px; border-radius: 6px; border: 1.5px solid ${isAct ? 'var(--color-primary)' : 'rgba(255,255,255,0.16)'}; background: ${isAct ? 'rgba(255,229,0,0.14)' : 'rgba(255,255,255,0.04)'}; color: ${isAct ? 'var(--color-primary)' : 'var(--text-muted)'}; font-weight: 800; font-size: 0.72rem; cursor: pointer; transition: all 0.2s; text-transform: uppercase;">
                     ${iconHtml}${escapeHtml(ed.name)}
                 </button>`;
-            }).join('')}
+    }).join('')}
         </div>
     ` : '';
 
@@ -1324,6 +1345,12 @@ function createGameCardHtml(game) {
     }
 
     const activeCardCover = (activeEd && activeEd.image) ? activeEd.image : game.image;
+    const isFav = typeof isGameFavorite === 'function' && isGameFavorite(game.id);
+    const addCartCardBtnHtml = !isOutOfStock ? `
+        <button type="button" class="btn-card-add-cart" data-cart-game-id="${game.id}" onclick="addGameToCart(${game.id})" title="Sumar al carrito (5% OFF en 2+ juegos)">
+            <i class="fa-solid fa-cart-plus"></i> + Carrito
+        </button>
+    ` : '';
 
     return `
         <article class="game-card" data-id="${game.id}">
@@ -1335,6 +1362,9 @@ function createGameCardHtml(game) {
                     </div>
                     ${discountBadgeHtml}
                 </div>
+                <button type="button" class="card-fav-btn ${isFav ? 'is-fav' : ''}" data-fav-id="${game.id}" onclick="toggleGameFavorite(${game.id}, event)" title="${isFav ? 'Quitar de Favoritos' : 'Guardar en Favoritos'}" aria-label="Guardar en Favoritos">
+                    <i class="fa-${isFav ? 'solid' : 'regular'} fa-heart"></i>
+                </button>
                 <img class="card-img" id="cardCoverImg_${game.id}" src="${activeCardCover}" alt="${escapeHtml(game.title)}" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80';">
             </div>
 
@@ -1351,20 +1381,20 @@ function createGameCardHtml(game) {
                         <span class="price-amount-group">
                             ${oldPriceHtml}
                             ${(() => {
-                                if (hasEditions && activeEd) {
-                                    return `<span class="price-value highlight" id="cardPrimPrice_${game.id}">${formatPrice(activeEd.pricePrimary)}</span>`;
-                                }
-                                if (game.pricePrimaryPS4) {
-                                    if (currentPlatformFilter === 'PS4') {
-                                        return `<span class="price-value highlight">${formatPrice(game.pricePrimaryPS4)}</span>`;
-                                    } else if (currentPlatformFilter === 'PS5') {
-                                        return `<span class="price-value highlight">${formatPrice(game.pricePrimary)}</span>`;
-                                    } else {
-                                        return `<span class="price-value highlight">${formatPrice(game.pricePrimaryPS4)}</span>`;
-                                    }
-                                }
-                                return `<span class="price-value highlight">${formatPrice(game.pricePrimary)}</span>`;
-                            })()}
+            if (hasEditions && activeEd) {
+                return `<span class="price-value highlight" id="cardPrimPrice_${game.id}">${formatPrice(activeEd.pricePrimary)}</span>`;
+            }
+            if (game.pricePrimaryPS4) {
+                if (currentPlatformFilter === 'PS4') {
+                    return `<span class="price-value highlight">${formatPrice(game.pricePrimaryPS4)}</span>`;
+                } else if (currentPlatformFilter === 'PS5') {
+                    return `<span class="price-value highlight">${formatPrice(game.pricePrimary)}</span>`;
+                } else {
+                    return `<span class="price-value highlight">${formatPrice(game.pricePrimaryPS4)}</span>`;
+                }
+            }
+            return `<span class="price-value highlight">${formatPrice(game.pricePrimary)}</span>`;
+        })()}
                         </span>
                     </div>
                     <div class="price-row">
@@ -1372,20 +1402,20 @@ function createGameCardHtml(game) {
                             <i class="fa-solid fa-user"></i> Secundaria:
                         </span>
                         <span class="price-value" id="cardSecPrice_${game.id}">${(() => {
-                            if (hasEditions && activeEd) {
-                                return activeEd.priceSecondary ? formatPrice(activeEd.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
-                            }
-                            if (game.pricePrimaryPS4) {
-                                if (currentPlatformFilter === 'PS4') {
-                                    return game.priceSecondaryPS4 ? formatPrice(game.priceSecondaryPS4) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
-                                } else if (currentPlatformFilter === 'PS5') {
-                                    return game.priceSecondary ? formatPrice(game.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
-                                } else {
-                                    return (game.priceSecondaryPS4 || game.priceSecondary) ? formatPrice(game.priceSecondaryPS4 || game.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
-                                }
-                            }
-                            return game.priceSecondary ? formatPrice(game.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
-                        })()}</span>
+            if (hasEditions && activeEd) {
+                return activeEd.priceSecondary ? formatPrice(activeEd.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
+            }
+            if (game.pricePrimaryPS4) {
+                if (currentPlatformFilter === 'PS4') {
+                    return game.priceSecondaryPS4 ? formatPrice(game.priceSecondaryPS4) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
+                } else if (currentPlatformFilter === 'PS5') {
+                    return game.priceSecondary ? formatPrice(game.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
+                } else {
+                    return (game.priceSecondaryPS4 || game.priceSecondary) ? formatPrice(game.priceSecondaryPS4 || game.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
+                }
+            }
+            return game.priceSecondary ? formatPrice(game.priceSecondary) : '<span style="color: var(--text-muted); font-size: 0.85rem; font-weight: normal;">Sin stock</span>';
+        })()}</span>
                     </div>
                 </div>
 
@@ -1395,6 +1425,7 @@ function createGameCardHtml(game) {
                     </button>
                     ${buyBtnHtml}
                 </div>
+                ${addCartCardBtnHtml}
             </div>
         </article>
     `;
@@ -1531,12 +1562,15 @@ function openGameModal(gameId) {
         modalBuyBtn.parentNode.appendChild(modalNotice);
     }
 
+    const modalAddCartBtn = document.getElementById('modalAddCartBtn');
     if (modalBuyBtn) {
         if (isOutOfStock) {
             modalBuyBtn.style.display = 'none';
+            if (modalAddCartBtn) modalAddCartBtn.style.display = 'none';
             if (modalNotice) modalNotice.style.display = 'inline-flex';
         } else {
             modalBuyBtn.style.display = 'inline-flex';
+            if (modalAddCartBtn) modalAddCartBtn.style.display = 'inline-flex';
             if (modalNotice) modalNotice.style.display = 'none';
             const btnSpan = modalBuyBtn.querySelector('span');
             if (btnSpan) {
@@ -1544,6 +1578,7 @@ function openGameModal(gameId) {
             }
         }
     }
+    if (typeof syncModalFavoriteButton === 'function') syncModalFavoriteButton();
 
     // Actualizamos selector de cuenta y precio
     const tabSecondaryEl = document.getElementById('tabSecondary');
@@ -1875,7 +1910,14 @@ function openCheckoutModal(gameId, type = 'catalog', preselectedAccount = 'prima
         currentCheckoutPlatform = 'PS5';
     }
 
-    // Renderizar datos en el DOM del checkout
+    // Renderizar datos en el DOM del checkout (restaurando filas si antes se usó Carrito)
+    const cartListBox = document.getElementById('checkoutCartListBox');
+    const platformRow = document.getElementById('checkoutPlatformRow');
+    const relatedSec = document.getElementById('checkoutRelatedSection');
+    if (cartListBox) { cartListBox.style.display = 'none'; cartListBox.innerHTML = ''; }
+    if (platformRow) platformRow.style.display = 'flex';
+    if (relatedSec) relatedSec.style.display = '';
+
     const modalImg = document.getElementById('checkoutGameImg');
     const modalTitle = document.getElementById('checkoutGameTitle');
     const modalCat = document.getElementById('checkoutGameCat');
@@ -2340,6 +2382,9 @@ function fallbackCopy(text, callback) {
  * Genera el formato de mensaje exacto para WhatsApp
  */
 function buildWhatsAppOrderMessage() {
+    if (currentCheckoutType === 'cart' && typeof buildCartWhatsAppMessage === 'function') {
+        return buildCartWhatsAppMessage();
+    }
     const orderNum = currentCheckoutOrderNumber || 'ZD-1047';
 
     if (currentCheckoutType === 'psplus') {
@@ -2403,6 +2448,11 @@ function submitTransferOrder() {
 
     // Abre directamente WhatsApp
     window.open(waUrl, '_blank');
+
+    // Si era un pedido múltiple del carrito, vaciar carrito al enviar
+    if (currentCheckoutType === 'cart' && typeof clearCart === 'function') {
+        clearCart();
+    }
 
     // Muestra el banner informativo de estado pendiente (sin marcar pagado ni entregar juego)
     const transferContent = document.getElementById('transferSectionContent');
@@ -2563,7 +2613,14 @@ function openCheckoutForPsPlus(tierKey, consoleKey, durationMonths) {
     if (orderNumEl) orderNumEl.textContent = currentCheckoutOrderNumber;
     if (aliasEl && STORE_CONFIG.transferAlias) aliasEl.textContent = STORE_CONFIG.transferAlias;
 
-    // Selector de Consola (PS5 vs PS4)
+    // Selector de Consola (PS5 vs PS4) y limpieza de vista de carrito
+    const cartListBox = document.getElementById('checkoutCartListBox');
+    const platformRow = document.getElementById('checkoutPlatformRow');
+    const relatedSec = document.getElementById('checkoutRelatedSection');
+    if (cartListBox) { cartListBox.style.display = 'none'; cartListBox.innerHTML = ''; }
+    if (platformRow) platformRow.style.display = 'flex';
+    if (relatedSec) relatedSec.style.display = '';
+
     const platformPillsContainer = document.getElementById('checkoutPlatformPills');
     if (platformPillsContainer) {
         platformPillsContainer.innerHTML = ['PS5', 'PS4'].map(plat => `
@@ -2926,7 +2983,7 @@ function initFaqAccordion() {
         if (questionBtn) {
             questionBtn.addEventListener('click', () => {
                 const isOpen = item.classList.contains('open');
-                
+
                 // Cerramos los demás
                 faqItems.forEach(i => i.classList.remove('open'));
 
@@ -2995,6 +3052,8 @@ function resetSearchAndFilters() {
     currentPlatformFilter = 'all';
     currentCategoryFilter = 'all';
     currentSortOption = 'featured';
+    window.currentQuickFilter = 'none';
+    document.querySelectorAll('#quickFiltersBar .quick-chip-btn').forEach(btn => btn.classList.remove('active'));
 
     if (sortSelect) sortSelect.value = 'featured';
 
@@ -3081,7 +3140,7 @@ function renderHeroSearchDropdown(query) {
     }
 
     const gamesList = typeof GAMES_DATA !== 'undefined' ? GAMES_DATA : [];
-    const matches = gamesList.filter(g => 
+    const matches = gamesList.filter(g =>
         !isGameHiddenFromCatalog(g) && (
             (g.title || '').toLowerCase().includes(trimmed) ||
             (g.genre || '').toLowerCase().includes(trimmed) ||
@@ -3102,7 +3161,7 @@ function renderHeroSearchDropdown(query) {
             const cover = resolveGameCover(game.image, game.title);
             const minPrice = game.priceSecondary || game.pricePrimary;
             const priceStr = formatPrice(minPrice);
-            const platformsHtml = (game.platforms || ['PS4', 'PS5']).map(p => 
+            const platformsHtml = (game.platforms || ['PS4', 'PS5']).map(p =>
                 `<span class="${p === 'PS5' ? 'badge-ps5' : 'badge-ps4'}" style="font-size: 0.65rem; padding: 2px 6px;">${p}</span>`
             ).join('');
 

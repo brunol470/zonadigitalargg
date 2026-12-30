@@ -669,3 +669,84 @@ body.xmas-effects-paused .xmas-toggle-btn {
         animation: none !important;
     }
 }
+
+/* ==========================================================================
+   7. MODO AÑO NUEVO (body.ny-theme-active) - ACTIVABLE DESDE /ADMIN
+   ========================================================================== */
+body.ny-theme-active {
+    background-color: #070a14 !important;
+    background-image:
+        radial-gradient(ellipse at 18% 10%, rgba(250, 204, 21, 0.16) 0%, transparent 46%),
+        radial-gradient(ellipse at 82% 14%, rgba(168, 85, 247, 0.16) 0%, transparent 46%),
+        radial-gradient(ellipse at 50% 52%, rgba(245, 158, 11, 0.08) 0%, transparent 56%),
+        radial-gradient(ellipse at 80% 88%, rgba(56, 189, 248, 0.12) 0%, transparent 48%) !important;
+    background-attachment: fixed;
+}
+
+body.ny-theme-active .site-header {
+    background: linear-gradient(180deg, rgba(14, 12, 26, 0.95) 0%, rgba(9, 13, 24, 0.92) 100%) !important;
+    border-bottom: 1px solid rgba(250, 204, 21, 0.42) !important;
+    box-shadow: 0 4px 24px rgba(250, 204, 21, 0.14), 0 0 18px rgba(168, 85, 247, 0.14);
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+body.ny-theme-active .logo-zd-badge {
+    border-color: #FDE047 !important;
+    box-shadow: 0 0 16px rgba(250, 204, 21, 0.5), 0 0 22px rgba(168, 85, 247, 0.25) !important;
+}
+
+body.ny-theme-active .xmas-hero-ribbon {
+    background: linear-gradient(135deg, rgba(120, 53, 15, 0.85), rgba(88, 28, 135, 0.78), rgba(180, 83, 9, 0.85));
+    border-color: rgba(253, 224, 71, 0.75);
+    color: #FEF9C3;
+    box-shadow: 0 6px 26px rgba(250, 204, 21, 0.28), 0 0 18px rgba(168, 85, 247, 0.24);
+}
+
+body.ny-theme-active .xmas-garland::before {
+    background: linear-gradient(90deg, #92400E, #FACC15, #C084FC, #FDE047, #38BDF8, #FACC15, #92400E);
+}
+
+.xmas-bulb--purple {
+    background: #C084FC;
+    box-shadow: 0 0 10px 2.5px rgba(192, 132, 252, 0.82);
+}
+
+body.ny-theme-active .game-card {
+    border-color: rgba(250, 204, 21, 0.22) !important;
+}
+
+body.ny-theme-active .game-card:hover {
+    border-color: rgba(250, 204, 21, 0.62) !important;
+    box-shadow: 0 14px 32px rgba(250, 204, 21, 0.16), 0 0 18px rgba(168, 85, 247, 0.18) !important;
+}
+
+body.ny-theme-active .xmas-toggle-btn {
+    background: linear-gradient(135deg, rgba(120, 53, 15, 0.92), rgba(59, 7, 100, 0.92));
+    border-color: rgba(253, 224, 71, 0.65);
+}
+
+.xmas-intro-overlay.is-newyear {
+    background:
+        radial-gradient(ellipse at 50% 24%, rgba(250, 204, 21, 0.20) 0%, transparent 56%),
+        radial-gradient(ellipse at 20% 80%, rgba(168, 85, 247, 0.22) 0%, transparent 55%),
+        radial-gradient(ellipse at 82% 76%, rgba(56, 189, 248, 0.16) 0%, transparent 54%),
+        linear-gradient(180deg, rgba(6, 9, 22, 0.96) 0%, rgba(18, 12, 32, 0.95) 55%, rgba(10, 14, 26, 0.97) 100%);
+}
+
+.xmas-intro-overlay.is-newyear .xmas-intro-card {
+    background: linear-gradient(155deg, rgba(28, 20, 10, 0.88) 0%, rgba(14, 16, 32, 0.92) 55%, rgba(26, 12, 40, 0.90) 100%);
+    border-color: rgba(253, 224, 71, 0.62);
+}
+
+.xmas-intro-overlay.is-newyear .xmas-intro-title {
+    background: linear-gradient(135deg, #FFFFFF 0%, #FDE047 50%, #C084FC 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.xmas-intro-overlay.is-newyear .xmas-intro-skip {
+    background: linear-gradient(135deg, #F59E0B, #7C3AED);
+    border-color: rgba(253, 224, 71, 0.72);
+}
